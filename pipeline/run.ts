@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { z } from 'zod';
 import { runSchema, type Run } from '../src/core/schemas.ts';
 import { claudeTransport, createAsk, findClaude, MODELS, type Ask } from './claude.ts';
@@ -70,6 +70,8 @@ if (import.meta.main) {
   const directory = set === 'dev' ? 'data/dev' : 'eval/holdout';
   const run = await runPipeline(set, directory, createAsk(claudeTransport, `.cache/${set}`), version);
   mkdirSync(`runs/${set}`, { recursive: true });
-  writeFileSync(target, `${JSON.stringify(run, null, 1)}\n`);
+  // A half-written file at the target would block the holdout from ever being saved.
+  writeFileSync(`${target}.tmp`, `${JSON.stringify(run, null, 1)}\n`);
+  renameSync(`${target}.tmp`, target);
   console.log(`${set}: ${run.requirements.length} requirements, ${run.facts.length} facts, ${run.drops.length} dropped. Saved to ${target}`);
 }

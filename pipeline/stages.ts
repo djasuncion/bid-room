@@ -182,7 +182,7 @@ export async function writeDraft({ ask, drops }: Context, requirements: Requirem
     chunk(proven, ITEMS_PER_BATCH).map(async (batch) => {
       const input = JSON.stringify(batch.map((r) => ({ id: r.id, requirement: r.quote, facts: r.evidence.map((id) => ({ id, quote: byId.get(id)!.quote })) })));
       try {
-        const out = await ask({ name: 'draft', model: MODELS.work, system: prompt('draft'), input, schema: draftSchema });
+        const out = await ask({ name: 'draft', model: MODELS.work, system: prompt('draft'), input, schema: draftSchema, validate: (value) => requireAll(batch, value.answers) });
         for (const a of out.answers) answers.set(a.id, a.sentences);
       } catch (error) {
         if (!(error instanceof CallFailed)) throw error;

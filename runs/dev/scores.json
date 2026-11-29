@@ -8,12 +8,10 @@
  },
  {
   "name": "Planted gaps caught",
-  "value": "14/15 (93.3%)",
+  "value": "15/15 (100.0%)",
   "target": "100%",
-  "pass": false,
-  "misses": [
-   "project-too-old (R24): The tenderer must show a clinic cleaning contract completed no more than three years before the closing date."
-  ]
+  "pass": true,
+  "misses": []
  },
  {
   "name": "False alarms",
@@ -33,19 +31,17 @@
  },
  {
   "name": "Unsupported claims",
-  "value": "0/59 (0.0%)",
+  "value": "0/60 (0.0%)",
   "target": "0",
   "pass": true,
   "misses": []
  },
  {
   "name": "Over-cautious",
-  "value": "1/58 (1.7%)",
+  "value": "0/58 (0.0%)",
   "target": "at most 15%",
   "pass": true,
-  "misses": [
-   "R23: The tenderer must show a school cleaning contract completed no more than three years before the closing date."
-  ]
+  "misses": []
  },
  {
   "name": "Judge check",

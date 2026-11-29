@@ -6,8 +6,8 @@
    "judge": "claude-sonnet-5-5"
   },
   "claudeVersion": "2.1.332 (Claude Code)",
-  "startedAt": "2026-11-29T09:37:37.212Z",
-  "finishedAt": "2026-11-29T09:38:29.029Z",
+  "startedAt": "2026-11-29T09:43:10.491Z",
+  "finishedAt": "2026-11-29T09:43:12.453Z",
   "inputHashes": {
    "tender.pdf": "24cff2c10d80f58b09c1ba9776d3b38ba612b3aa5db5211d73b4a7b7dd558e68",
    "company/01-registration.pdf": "2ed6f5aee690b9e7882fe0460629006803fc00c8a085c493499e621e69fcd79c",
@@ -23,7 +23,7 @@
    "company/11-supplier-letter.docx": "3b0c8049dcc9d864bf64506661b42e3cc9ca9e0f45387078ec88e67af5986607",
    "company/12-equipment.docx": "657c355071eaf7734a87a4d7a1abecf1cbc75c5c872c2b0333944226e9da5b18"
   },
-  "pipelineHash": "d04fe6b77186c4f74f0f289968816d941d51af916f5ce7bf6c8befa576d19c78"
+  "pipelineHash": "076d4ca836be777414bcb10c0ac4c8a49b717ed49212a11bf38005ecddbb60ca"
  },
  "deadline": "2027-06-15T17:00:00+01:00",
  "facts": [
@@ -1076,8 +1076,8 @@
     "f50"
    ],
    "conflict": false,
-   "status": "ask",
-   "reason": "The requirement does not clearly state the figure or date to compare with."
+   "status": "proven",
+   "reason": "1 of 1 needed."
   },
   {
    "id": "r27",
@@ -1094,8 +1094,8 @@
     "f51"
    ],
    "conflict": false,
-   "status": "ask",
-   "reason": "The requirement does not clearly state the figure or date to compare with."
+   "status": "missing",
+   "reason": "0 of 1 needed."
   },
   {
    "id": "r28",
@@ -2107,12 +2107,20 @@
   },
   {
    "requirementId": "r26",
-   "placeholder": "No answer: a person needs to decide.",
-   "sentences": []
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r26.1",
+     "text": "We present our contract for the Northgate School campus, daily cleaning of 12,100 square metres, completed on 19 June 2024.",
+     "factIds": [
+      "f50"
+     ]
+    }
+   ]
   },
   {
    "requirementId": "r27",
-   "placeholder": "No answer: a person needs to decide.",
+   "placeholder": "No answer: the proof is missing.",
    "sentences": []
   },
   {
@@ -2126,7 +2134,7 @@
    "sentences": [
     {
      "id": "r29.1",
-     "text": "We present the contract for external stone cleaning at Old Mint arcade, completed on 12 April 2024.",
+     "text": "We present our contract for the Old Mint arcade, external stone cleaning, completed on 12 April 2024.",
      "factIds": [
       "f53"
      ]
@@ -2170,7 +2178,7 @@
    "sentences": [
     {
      "id": "r33.1",
-     "text": "At Harrowmere Central Library our average inspection score was 96 percent.",
+     "text": "At Harrowmere Central Library the average inspection score was 96 percent.",
      "factIds": [
       "f57"
      ]
@@ -2209,7 +2217,7 @@
    "sentences": [
     {
      "id": "r36.1",
-     "text": "All our site supervisors hold a supervisor qualification at level 3.",
+     "text": "All site supervisors hold a supervisor qualification at level 3.",
      "factIds": [
       "f40"
      ]
@@ -2240,7 +2248,7 @@
    "sentences": [
     {
      "id": "r39.1",
-     "text": "Every cleaner we employ passes an identity check before their first shift.",
+     "text": "Every cleaner passes an identity check before their first shift.",
      "factIds": [
       "f37"
      ]
@@ -2253,7 +2261,7 @@
    "sentences": [
     {
      "id": "r40.1",
-     "text": "Every cleaner we employ passes an identity check and a criminal record check before their first shift.",
+     "text": "Every cleaner passes an identity check and a criminal record check before their first shift.",
      "factIds": [
       "f37"
      ]
@@ -2266,7 +2274,7 @@
    "sentences": [
     {
      "id": "r41.1",
-     "text": "All 64 of our cleaning staff completed induction training.",
+     "text": "All 64 cleaning staff completed induction training.",
      "factIds": [
       "f83"
      ]
@@ -2292,7 +2300,7 @@
    "sentences": [
     {
      "id": "r43.1",
-     "text": "We have 9 members of staff who hold a first aid certificate.",
+     "text": "9 of our members of staff hold a first aid certificate.",
      "factIds": [
       "f85"
      ]
@@ -2310,7 +2318,7 @@
    "sentences": [
     {
      "id": "r45.1",
-     "text": "We hold safeguarding training certificate SG-118 for the site team, which is valid until 31 March 2028.",
+     "text": "Our safeguarding training certificate SG-118 for the site team is valid until 31 March 2028.",
      "factIds": [
       "f87"
      ]
@@ -2375,7 +2383,7 @@
    "sentences": [
     {
      "id": "r50.1",
-     "text": "We have a customer telephone line, which a supervisor answers 24 hours a day.",
+     "text": "A supervisor answers our customer telephone line 24 hours a day.",
      "factIds": [
       "f41"
      ]
@@ -2414,7 +2422,7 @@
    "sentences": [
     {
      "id": "r53.1",
-     "text": "We have every floor machine inspected and tested electrically each year.",
+     "text": "Every floor machine is inspected and tested electrically each year.",
      "factIds": [
       "f60"
      ]
@@ -2549,7 +2557,7 @@
    "sentences": [
     {
      "id": "r64.1",
-     "text": "A continuity plan covers staff absence, supply failure and loss of access, and it is tested every year.",
+     "text": "We have a continuity plan that covers staff absence, supply failure and loss of access, and it is tested every year.",
      "factIds": [
       "f71"
      ]
@@ -2675,7 +2683,7 @@
    "sentences": [
     {
      "id": "r75.1",
-     "text": "We confirm that the permit is valid until 30 September 2027.",
+     "text": "We state that the permit is valid until 30 September 2027.",
      "factIds": [
       "f10"
      ]
@@ -2690,114 +2698,94 @@
     "weight": 35,
     "maxPoints": 10,
     "points": 5,
-    "reason": "All core service standards are answered (daily hours, washroom checks, 30-minute spills, 24-hour line, complaints, relief team of 6, continuity plan), but most answers only restate the requirement without method, and the mobilisation plan is not set out. Equipment (r38), local presence (r14) and most past contract evidence (r26, r27, r28, r30) are unanswered."
+    "reason": "Core service levels are all confirmed (18:00-22:00 cleaning, 30-minute spill response, 24-hour line, 4-hour complaints, relief team of 6, 8-week mobilisation plan), but most answers restate the requirement without method. Evidence is missing for the clinic, museum and three daily cleaning contracts, battery vacuums and local presence."
    },
    {
     "name": "People and training",
     "weight": 25,
     "maxPoints": 10,
-    "points": 7,
-    "reason": "Strong specific figures: named manager with 11 years of experience, 64 cleaners all trained, 7 supervisors at level 3, 9 window cleaners, 9 first aiders, and identity and criminal record checks. The fire warden certificate (r44), agreement to manager changes (r5) and fair labour statement (r13) are unanswered, and the deputy is named without any experience."
+    "points": 6,
+    "reason": "Gives a named manager with 11 years' experience, a named deputy, 64 cleaners, 7 level 3 supervisors, 9 window cleaners, 9 first aiders, full induction and manual handling training, and vetting. The fire warden certificate, manager change commitment and fair labour statement are unanswered, and the deputy's experience is not described."
    },
    {
     "name": "Safety and environment",
     "weight": 20,
     "maxPoints": 10,
     "points": 5,
-    "reason": "Risk assessments, safety data sheets, accident reporting, recycled fibre, waste separation and a dated environmental certificate are covered, but mostly as restatements without process. The waste carrier licence (r63), chemical handling certificate (r74) and environmental clean-up cover (r24) are unanswered."
+    "reason": "Covers risk assessments, safety data sheets, 24-hour accident reporting, 80 percent recycled paper and five-way waste separation, mostly by restating the requirement. The chemical handling certificate, waste carrier licence and environmental clean-up cover are unanswered, and the environmental certificate ends on 20 June 2027, before the contract starts."
    },
    {
     "name": "Social value",
     "weight": 10,
     "maxPoints": 10,
     "points": 1,
-    "reason": "The only local support answer is a general statement of care and intent with no activity, commitment or measure, and local presence (r14) and the fair labour statement (r13) are unanswered."
+    "reason": "The only local support answer is a general statement of care with no activities, commitments, figures or local examples. Local presence and the fair labour statement are unanswered; only a directors-approved equal opportunities policy adds some support."
    },
    {
     "name": "Price",
     "weight": 10,
     "maxPoints": 10,
-    "points": 4,
-    "reason": "Consumables total USD 39,960.00, within the USD 40,000.00 limit, prices are fixed for 24 months and the call-out rate is USD 46.00. The main yearly total for cleaning, window cleaning and floor care (r70) is missing, so most of the price cannot be assessed."
+    "points": 5,
+    "reason": "Consumables total USD 39,960.00, within the USD 40,000.00 limit, prices are fixed for 24 months and emergency call-out is USD 46.00 per hour. The main yearly total for daily cleaning, window cleaning and floor care is missing, so most of the price cannot be assessed."
    }
   ],
-  "total": 50,
+  "total": 48.5,
   "weak": [
    {
     "requirementId": "r69",
-    "reason": "It states only that the company cares and tries to support the local area, with no activities, figures or commitments."
-   },
-   {
-    "requirementId": "r66",
-    "reason": "It mentions 8 weeks of activity but gives no tasks, milestones or responsibilities, and the plan itself is not set out."
+    "reason": "It says only that the company cares and tries to support the local area, with no actions, figures, partners or examples."
    },
    {
     "requirementId": "r4",
-    "reason": "It names the deputy contract manager but gives no experience, qualifications or role."
-   },
-   {
-    "requirementId": "r64",
-    "reason": "It lists the risks covered but does not describe the measures, the last test date or the results."
-   },
-   {
-    "requirementId": "r58",
-    "reason": "It restates the requirement without saying who prepares the risk assessment, what it covers or how it is reviewed."
-   },
-   {
-    "requirementId": "r60",
-    "reason": "It restates the 24-hour limit without saying who reports accidents, how, or what follow-up takes place."
-   },
-   {
-    "requirementId": "r62",
-    "reason": "It repeats the waste streams without explaining how separation is done, checked or monitored."
-   },
-   {
-    "requirementId": "r59",
-    "reason": "It confirms data sheets are kept on site but does not say how they are held and updated, or that no chemical is brought in without one."
-   },
-   {
-    "requirementId": "r61",
-    "reason": "It repeats the 80 percent minimum without naming products or giving evidence of the recycled content."
-   },
-   {
-    "requirementId": "r57",
-    "reason": "It restates the 4-hour limit without describing how complaints are logged, handled or escalated."
-   },
-   {
-    "requirementId": "r56",
-    "reason": "It confirms monthly meetings without saying who attends, what measures are reviewed or how actions are tracked."
-   },
-   {
-    "requirementId": "r49",
-    "reason": "It restates the 30-minute limit without explaining who responds or how the time is met and recorded."
-   },
-   {
-    "requirementId": "r47",
-    "reason": "It confirms three checks a day without saying when they happen, who signs off or how they are recorded."
+    "reason": "It names the deputy but gives no experience, qualifications or role."
    },
    {
     "requirementId": "r46",
-    "reason": "It repeats the cleaning hours without describing staffing, tasks or supervision during the shift."
+    "reason": "It repeats the required hours without describing tasks, staffing or how the work is supervised."
    },
    {
-    "requirementId": "r48",
-    "reason": "It mentions colour coded cloths and mops but does not give the colour for each area or how use is controlled."
+    "requirementId": "r47",
+    "reason": "It repeats the required frequency without check times, responsible staff or how sign-off is recorded."
+   },
+   {
+    "requirementId": "r49",
+    "reason": "It repeats the 30-minute target without explaining who responds, how they are sent or how response is recorded."
    },
    {
     "requirementId": "r51",
-    "reason": "It restates the quarterly frequency without describing the method, equipment or access arrangements."
+    "reason": "It repeats the quarterly frequency without method, equipment or areas covered."
    },
    {
     "requirementId": "r52",
-    "reason": "It restates the twice-yearly frequency without describing the cleaning method, equipment or scheduling."
+    "reason": "It repeats the twice-yearly frequency without the cleaning method, equipment or timing."
    },
    {
-    "requirementId": "r53",
-    "reason": "It confirms yearly inspection and testing without saying who tests the machines or how results are recorded."
+    "requirementId": "r56",
+    "reason": "It commits to a monthly meeting without attendees, agenda, performance measures or follow-up of actions."
    },
    {
-    "requirementId": "r67",
-    "reason": "It confirms keys are logged, sealed and locked away without saying who holds access or how issue and return are controlled."
+    "requirementId": "r57",
+    "reason": "It repeats the 4-hour target without saying who answers, how complaints are logged or how they are escalated."
+   },
+   {
+    "requirementId": "r58",
+    "reason": "It repeats the requirement without saying who prepares the assessment, what it covers or how it is reviewed."
+   },
+   {
+    "requirementId": "r59",
+    "reason": "It says data sheets are kept on site but does not explain how chemicals without one are kept out or how sheets are maintained."
+   },
+   {
+    "requirementId": "r60",
+    "reason": "It repeats the 24-hour limit without a reporting route, responsible person or investigation process."
+   },
+   {
+    "requirementId": "r62",
+    "reason": "It repeats the five waste streams without describing containers, collection, monitoring or staff instruction."
+   },
+   {
+    "requirementId": "r66",
+    "reason": "It gives an 8-week duration but no activities, milestones, responsibilities or handover details."
    }
   ]
  },
@@ -2873,6 +2861,10 @@
    },
    {
     "id": "r23.1",
+    "supported": true
+   },
+   {
+    "id": "r26.1",
     "supported": true
    },
    {

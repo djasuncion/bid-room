@@ -167,12 +167,13 @@ The hidden run ended with 43 proven, 19 missing and 27 for a person. The reviewe
 - **Release and final merge:** blocked by the failed mark. Pull request 3 stays a draft.
 - **Hosting:** Vercel is not connected. Its Hobby terms, read 2026-11-29, limit use to "personal or non-commercial use"; the owner chose it knowing this. Until a run is merged, the live site would show the "no saved run" page.
 
-## What the owner can decide
+## Owner decision
 
-1. **Recommended:** keep this as V1's honest result, with the pull request open and 0.1.0 unreleased. Showing the demo publicly would need the owner to change the release rule, with both failed results still shown.
-2. Or plan a V2 with a new spec and a new hidden test.
+On 2026-11-29 the owner chose to keep this as V1's result. Pull request 3 stays an open draft, 0.1.0 is not released, and work on V1 stops here.
 
 ## What a person should check
+
+The owner looked through the demo on 2026-11-29 and said it was ok. They did not report on each item below separately.
 
 - Click through the demo: highlights on table pages and the page 35 footnote, and how Word proof files open.
 - Whether the review score and the "weak" answers read well to a newcomer. Many answers only restate the requirement.

@@ -19,17 +19,17 @@ Each task: tests pass, `npm run verify` passes, then commit. Details in [plan.md
 - [x] 8. Claude adapter. Accept: flags, limits, cache and failures work with a fake. Verify: unit tests. After 2
 - [x] 9. Extract, confirm and match stages. Accept: produces statuses for dev. Verify: unit tests, `npm run pipeline -- --set dev`. After 3, 6, 7, 8
 - [x] 10. Draft, check, review, total and judge stages. Accept: complete saved run. Verify: unit tests, dev run. After 9
-- [ ] 11. Tune on dev only. Accept: every mark met on dev. Verify: `npm run score`. After 4, 10
+- [x] 11. Tune on dev only. Accept: every mark met on dev. Verify: `npm run score`. After 4, 10
 
 ### Checkpoint: pipeline reviewed by a fresh subagent
 
 ## Phase 3: App
 
-- [ ] 12. Theme, shell and replay. Accept: document desk style, labels always visible, skippable. Verify: browser. After 10
-- [ ] 13. Requirements and document view. Accept: page 47 within two clicks, highlight, calculation. Verify: Playwright. After 12
-- [ ] 14. Draft and review views. Accept: every sentence links to its source. Verify: Playwright. After 13
-- [ ] 15. Approval. Accept: stale, reset, blocked storage. Verify: unit tests, Playwright. After 14
-- [ ] 16. About page, accessibility and phone layout. Accept: axe clean, 375px and 1440px, no outside requests. Verify: `npm run e2e`. After 15
+- [x] 12. Theme, shell and replay. Accept: document desk style, labels always visible, skippable. Verify: browser. After 10
+- [x] 13. Requirements and document view. Accept: page 47 within two clicks, highlight, calculation. Verify: Playwright. After 12
+- [x] 14. Draft and review views. Accept: every sentence links to its source. Verify: Playwright. After 13
+- [x] 15. Approval. Accept: stale, reset, blocked storage. Verify: unit tests, Playwright. After 14
+- [x] 16. About page, accessibility and phone layout. Accept: axe clean, 375px and 1440px, no outside requests. Verify: `npm run e2e`. After 15
 
 ### Checkpoint: whole app reviewed by fresh subagents, fixes merged
 

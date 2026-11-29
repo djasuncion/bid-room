@@ -7,13 +7,16 @@
     "node": ">=24"
   },
   "scripts": {
+    "predev": "node scripts/prepare-demo.mjs",
     "dev": "next dev -p 4110",
+    "prebuild": "node scripts/prepare-demo.mjs",
     "build": "next build",
     "lint": "eslint . --max-warnings 0",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run --coverage",
     "verify": "npm run lint && npm run typecheck && npm run test && npm run build",
     "pipeline": "node pipeline/run.ts",
+    "e2e": "npm run build && playwright test",
     "score": "node score/cli.ts"
   },
   "dependencies": {
@@ -29,8 +32,10 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
     "@fontsource/source-sans-3": "5.3.1",
     "@fontsource/source-serif-4": "5.3.1",
+    "@playwright/test": "1.65.1",
     "@tailwindcss/turbopack": "4.3.5",
     "@types/node": "24.19.4",
     "@types/react": "19.3.3",

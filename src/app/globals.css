@@ -1,1 +1,70 @@
 @import "tailwindcss";
+
+/* The shadcn components expect these. Radix reports state through data attributes. */
+@custom-variant data-active (&[data-state="active"]);
+@custom-variant data-horizontal (&[data-orientation="horizontal"]);
+@custom-variant data-vertical (&[data-orientation="vertical"]);
+
+/* Document desk: paper, ink and one green. Red and amber only mark problems. */
+:root {
+  --desk: #e9e6dd;
+  --background: #fbfaf6;
+  --foreground: #1c1b17;
+  --card: #ffffff;
+  --muted: #f0ede4;
+  --muted-foreground: #55524a;
+  --primary: #14503a;
+  --primary-foreground: #fbfaf6;
+  --secondary: #f0ede4;
+  --secondary-foreground: #1c1b17;
+  --accent: #e5ece6;
+  --accent-foreground: #14503a;
+  --destructive: #9b1c1c;
+  --missing-wash: #f9e7e4;
+  --ask: #7a4a00;
+  --ask-wash: #fbeed3;
+  --highlight: #ffe27a;
+  --border: #d6d1c3;
+  --input: #8f897a;
+  --ring: #14503a;
+  --radius: 0.1875rem;
+}
+
+@theme inline {
+  --color-desk: var(--desk);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-missing-wash: var(--missing-wash);
+  --color-ask: var(--ask);
+  --color-ask-wash: var(--ask-wash);
+  --color-highlight: var(--highlight);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius);
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4", ui-serif, Georgia, serif;
+}
+
+@layer base {
+  * { border-color: var(--border); }
+  body { background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+  :focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+  .figures { font-variant-numeric: tabular-nums; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

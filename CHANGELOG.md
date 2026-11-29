@@ -11,3 +11,4 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Scorer with the spec's pass marks, structure checks, and a hidden test set the builder does not read.
 - Claude pipeline run locally through Claude Code, with call limits and a cache.
 - Invented dev tender of 48 pages with company files and an answer key.
+- App that replays a saved run: requirements on the highlighted tender page, sourced draft, buyer review, approval and an about page.

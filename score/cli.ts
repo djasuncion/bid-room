@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { inputHashes, pipelineHash } from '../pipeline/hash.ts';
 import { readSet } from '../pipeline/ingest.ts';
 import { runSchema } from '../src/core/schemas.ts';
@@ -10,6 +10,8 @@ const SETS = [
   { name: 'holdout', directory: 'eval/holdout' },
 ];
 const final = process.argv.includes('--final');
+// Saves the marks beside each run, for the About page.
+const write = process.argv.includes('--write');
 let failed = false;
 
 function fail(message: string) {
@@ -51,7 +53,13 @@ async function scoreSet(name: string, directory: string) {
   if (!key || !cases) return fail(`${label} cannot be scored without a valid key`);
 
   report(checkRun(run.data, set, key, { name, inputHashes: inputHashes(directory), pipelineHash: pipelineHash() }), false);
-  for (const mark of scoreRun(key, cases, run.data)) {
+  const marks = scoreRun(key, cases, run.data);
+  const scoresPath = `runs/${name}/scores.json`;
+  const scores = JSON.stringify(marks, null, 1);
+  if (write) writeFileSync(scoresPath, scores);
+  else if (existsSync(scoresPath) && JSON.stringify(readJson(scoresPath), null, 1) !== scores)
+    fail(`  FAIL ${scoresPath} does not match this run. Rerun with --write.`);
+  for (const mark of marks) {
     const line = `  ${mark.pass ? 'pass' : 'FAIL'} ${mark.name}: ${mark.value}, target ${mark.target}`;
     if (mark.pass) console.log(line);
     else fail(line);

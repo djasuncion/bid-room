@@ -1,26 +1,27 @@
 [
  {
   "name": "Requirements found",
-  "value": "67/67 (100.0%)",
+  "value": "73/73 (100.0%)",
   "target": "at least 95%",
   "pass": true,
   "misses": []
  },
  {
   "name": "Planted gaps caught",
-  "value": "12/12 (100.0%)",
+  "value": "15/15 (100.0%)",
   "target": "100%",
   "pass": true,
   "misses": []
  },
  {
   "name": "False alarms",
-  "value": "3/71 (4.2%)",
+  "value": "4/79 (5.1%)",
   "target": "at most 5%",
-  "pass": true,
+  "pass": false,
   "misses": [
-   "not in key: p9: A change of manager after\naward needs the agreement of the contract officer, which the Office will not\nwithhold without reason.",
+   "not in key: p9: A change of manager after\naward needs the agreement of the contract officer",
    "not in key: p16: The\nauditor shall be told in advance that such a call might come.",
+   "not in key: p29: Washrooms must be checked",
    "wrongly missing: R62: Tenders will include a description of how the company supports the local area."
   ]
  },
@@ -33,17 +34,20 @@
  },
  {
   "name": "Unsupported claims",
-  "value": "0/58 (0.0%)",
+  "value": "0/61 (0.0%)",
   "target": "0",
   "pass": true,
   "misses": []
  },
  {
   "name": "Over-cautious",
-  "value": "0/55 (0.0%)",
+  "value": "2/58 (3.4%)",
   "target": "at most 15%",
   "pass": true,
-  "misses": []
+  "misses": [
+   "R26: A signed reference from a library customer must be provided.",
+   "R27: A signed reference from a school customer must be provided."
+  ]
  },
  {
   "name": "Judge check",

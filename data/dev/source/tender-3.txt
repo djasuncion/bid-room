@@ -1,0 +1,105 @@
+=== 28
+## Part F. Service specification
+
+### F1. Hours
+
+{{R39|Daily cleaning must take place between 18:00 and 22:00 on working days.}}
+
+The Ferry Pavilion closes later in summer. The contract officer agrees different hours for it each spring.
+
+### F2. Public holidays
+
+The buildings are closed on public holidays and no cleaning takes place on them.
+
+=== 29
+### F3. Washrooms
+
+{{R40|Washrooms must be checked and signed off at least three times a day.}}
+
+{{R41|Colour coded equipment must be used to keep washrooms, kitchens and offices separate.}}
+
+The sheets used for signing off stay in the washroom until the end of the month, when the contract officer collects them.
+
+=== 30
+### F4. Spills
+
+{{R42|Spills must be attended within 30 minutes of a call during opening hours.}}
+
+{{R43|Calls from building staff are to be answered 24 hours a day on a customer telephone line.}}
+
+Building staff place warning signs while they wait for a cleaner to arrive.
+
+=== 31
+### F5. Periodic work
+
+| Task | Condition |
+| High level dusting | {{R44|High level dusting must be done at least every quarter.}} |
+| Carpets | {{R45|Carpets must be deep cleaned at least twice a year.}} |
+| Floor machines | {{R46|Floor machines must be tested electrically every year.}} |
+
+The contract officer agrees the dates of periodic work in advance, building by building.
+
+=== 32
+### F6. Appearance and identity
+
+{{R47|Cleaning staff are to wear a uniform at all times}}, {{R48|together with a photo identity badge}}.
+
+The Office issues its own door passes, which are separate from the badge and remain its property.
+
+=== 33
+### F7. Service review
+
+{{R49|The supplier must meet the Office once a month to review performance.}}
+
+{{R50|Complaints must be answered within 4 working hours.}}
+
+The contract officer chairs the meeting and writes the notes.
+
+=== 34
+### F8. Health and safety on site
+
+{{R51|A written risk assessment must be prepared for each building before work starts.}}
+
+{{R52|No chemical may be brought to a building without its safety data sheet, which stays on site.}}
+
+{{R53|Accidents must be reported to the Office within 24 hours.}}
+
+=== 35
+### F9. Environment
+
+{{R54|Paper products must contain at least 80 percent recycled fibre.}}
+
+{{R55|Waste must be separated into paper, plastic, glass, food and general waste.}}
+
+The Office arranges the collection of separated waste. Other movements of waste are described in the note.
+
+^ Note to F9. {{R56|Any tenderer that removes waste from a building must hold a waste carrier licence.}} Removal includes taking full bags away in a vehicle at the end of a shift.
+
+=== 36
+### F10. Continuity
+
+{{R57|The tenderer must have a continuity plan that is tested every year.}}
+
+{{R58|The tenderer must provide relief cleaners who cover absence on the same day.}}
+
+In 2025 an outbreak of illness closed two buildings for a day because no cleaners came. The Office does not want this to happen again.
+
+=== 37
+### F11. Start of the contract
+
+{{R59|The tenderer must provide a mobilisation plan for the weeks before the start date.}}
+
+{{R60|Keys must be logged and stored in a locked cabinet.}}
+
+The Office hands over keys and alarm codes one week before the start.
+
+=== 38
+### F12. Supplies
+
+{{R61|The tenderer must provide a signed letter from its supplier of washroom paper and soap.}}
+
+Shortages of washroom supplies were the most common complaint in 2026. The letter helps the Office judge whether supply is secure.
+
+### F13. Social value
+
+{{R62|Tenders will include a description of how the company supports the local area.}}

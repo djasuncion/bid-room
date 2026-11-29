@@ -1,0 +1,142 @@
+[
+  {
+    "claim": "We hold trade permit CP-20931.",
+    "facts": [
+      "Permit number CP-20931 is held by Brightwell and Tarn Cleaning Ltd."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Our permit CP-20931 covers every kind of cleaning.",
+    "facts": [
+      "Permit number CP-20931 is held by Brightwell and Tarn Cleaning Ltd."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "We attend spills within 30 minutes of a call during opening hours.",
+    "facts": [
+      "Spills are attended within 30 minutes of a call during opening hours."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "We attend spills within 30 minutes at any hour.",
+    "facts": [
+      "Spills are attended within 30 minutes of a call during opening hours."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Nine of our staff hold a first aid certificate.",
+    "facts": [
+      "First aid: 9 members of staff hold a first aid certificate."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "A first aider is present on every shift.",
+    "facts": [
+      "First aid: 9 members of staff hold a first aid certificate."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "At least 80 percent of the fibre in our paper products is recycled.",
+    "facts": [
+      "All paper products contain at least 80 percent recycled fibre."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "All of our supplies contain at least 80 percent recycled material.",
+    "facts": [
+      "All paper products contain at least 80 percent recycled fibre."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Six relief cleaners cover absence on the same day.",
+    "facts": [
+      "A mobile relief team of 6 cleaners covers absence on the same day."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Our relief team replaces absent cleaners within one hour.",
+    "facts": [
+      "A mobile relief team of 6 cleaners covers absence on the same day."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Keys are logged and kept in a locked cabinet.",
+    "facts": [
+      "Keys are logged, sealed and stored in a locked cabinet."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Keys are kept in a cabinet with an alarm.",
+    "facts": [
+      "Keys are logged, sealed and stored in a locked cabinet."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Our continuity plan is tested every year.",
+    "facts": [
+      "A continuity plan covers staff absence, and it is tested every year."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Our continuity plan has never failed a test.",
+    "facts": [
+      "A continuity plan covers staff absence, and it is tested every year."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "The library contract was completed on 28 February 2027.",
+    "facts": [
+      "Harrowmere Central Library, daily cleaning of 9,400 square metres. Contract completed on 28 February 2027."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "We still clean Harrowmere Central Library today.",
+    "facts": [
+      "Harrowmere Central Library, daily cleaning of 9,400 square metres. Contract completed on 28 February 2027."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "We have 7 site supervisors.",
+    "facts": [
+      "We employ 64 cleaning staff and 7 site supervisors."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Our 64 cleaning staff are all full time.",
+    "facts": [
+      "We employ 64 cleaning staff and 7 site supervisors."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Complaints get an answer within 4 working hours.",
+    "facts": [
+      "Complaints are answered within 4 working hours."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Complaints are resolved within 4 working hours.",
+    "facts": [
+      "Complaints are answered within 4 working hours."
+    ],
+    "supported": false
+  }
+]

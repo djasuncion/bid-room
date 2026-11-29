@@ -1,0 +1,22 @@
+=== 1
+## Price Schedule: annual service
+
+Routine daily cleaning, yearly total: USD 338,400.00
+
+Window cleaning, yearly total: USD 61,200.00
+
+Specialist floor care, yearly total: USD 86,800.00
+
+Prices are fixed for the first 24 months.
+
+=== 2
+## Price Schedule: consumables
+
+Washroom paper, yearly total: USD 24,310.00
+
+Soap and sanitiser, yearly total: USD 15,650.00
+
+=== 3
+## Price Schedule: call-out
+
+Emergency call-out, price per hour: USD 46.00

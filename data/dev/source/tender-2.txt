@@ -1,0 +1,146 @@
+=== 13
+### C2. Tax
+
+{{R8|No tender will be opened unless it contains a tax clearance statement.}}
+
+The statement shows the Office that public money will not go to a company with unpaid tax. The Office accepts statements in the usual form and does not need a covering letter.
+
+### C3. Groups of companies
+
+A group may send in one tender together. The Office treats the leading company as the tenderer and deals only with that company.
+
+=== 14
+### C4. Policies
+
+The Office looks for written policies that are known to staff and used in practice.
+
+| Policy | What is needed |
+| Equal opportunities | {{R9|The tenderer must have an equal opportunities policy approved by its directors.}} |
+| Data protection | {{R10|The tenderer must have a data protection policy approved by its directors.}} |
+| Whistleblowing | {{R11|The tenderer must have a whistleblowing policy approved by its directors.}} |
+| Fair labour | {{R12|A signed fair labour statement must be provided.}} |
+
+The Office may ask to see how staff are told about a policy.
+
+=== 15
+### C5. Local presence
+
+{{R13|The tenderer must demonstrate an adequate local presence.}}
+
+The Office has not fixed a distance or a number of offices. It wishes to leave room for different ways of organising a service.
+
+### C6. Conflicts of interest
+
+The Office keeps a register of its officers' interests and checks it against the names in each tender. Officers with an interest take no part in the evaluation.
+
+=== 16
+### C7. Management systems
+
+{{R14|The tenderer must hold a quality management certificate that is valid on the closing date.}}
+
+{{R15|The tenderer must hold an environmental management certificate that is valid on the closing date.}}
+
+The Office recognises any certificate issued after an independent audit and does not prefer one scheme over another.
+
+=== 17
+## Part D. Insurance and finance
+
+### D1. Public liability
+
+{{R16|Public liability insurance of at least USD 5,000,000 for any one event is required.}}
+
+{{R17|The public liability policy must be valid on the contract start date of 1 September 2027.}}
+
+=== 18
+### D2. Employer liability
+
+{{R18|The tenderer must hold employer liability insurance of at least USD 1,000,000 for any one event.}}
+
+{{R19|The employer liability policy must be valid on the contract start date of 1 September 2027.}}
+
+The Office may ask for a letter from the insurer that confirms payment of the premium.
+
+=== 19
+### D3. Property and keys
+
+{{R20|Property damage insurance must be at least USD 500,000 for any one event.}}
+
+{{R21|Key loss cover must be at least USD 50,000 for any one event.}}
+
+Several buildings share a suite of keys. Replacing the suite after a loss cost the Office USD 41,700 in 2024, which explains the second figure.
+
+=== 20
+### D4. Financial standing
+
+{{R22|The Office expects to find a reference letter from the tenderer's bank.}}
+
+The letter need not state any balance. The Office uses it to learn how long the account has been open and whether it has been run properly.
+
+### D5. Accounts
+
+The Office reads the public accounts of each tenderer. Nothing needs to be sent for this purpose.
+
+=== 21
+## Part E. Experience and people
+
+### E1. Recent contracts
+
+{{R23|The tenderer must show a school cleaning contract completed no more than three years before the closing date.}}
+
+{{R24|The tenderer must show a clinic cleaning contract completed no more than three years before the closing date.}}
+
+Schools and clinics are named because the Orchard Day Centre serves both children and patients.
+
+=== 22
+### E2. Daily cleaning contracts
+
+{{R25|The tenderer must show at least three daily cleaning contracts completed within the last three years.}}
+
+A contract for windows or grounds alone does not count as daily cleaning. The Office counts contracts by completion date.
+
+### E3. References
+
+{{R26|A signed reference from a library customer must be provided.}}
+
+{{R27|A signed reference from a school customer must be provided.}}
+
+=== 23
+### E4. Past performance
+
+{{R28|The tenderer must state the average inspection score achieved on a past contract.}}
+
+The Office knows that scoring systems differ and reads the figure together with the references. A lower score with a clear explanation can be worth more than a higher one without.
+
+=== 24
+### E5. Staff numbers
+
+{{R29|The tenderer must state how many cleaning staff it employs.}}
+
+{{R30|The tenderer must state how many site supervisors it employs.}}
+
+{{R31|All site supervisors must hold a supervisor qualification at level 3.}}
+
+=== 25
+### E6. Checks on staff
+
+Before the first shift, {{R32|every cleaner must pass an identity check}} and {{R33|a criminal record check}}.
+
+Officers of the Office will not ask to see the results for a named person. They may ask for proof that the checks were made.
+
+=== 26
+### E7. Training
+
+{{R34|All cleaning staff must have completed induction training.}}
+
+{{R35|All cleaning staff must have completed manual handling training.}}
+
+{{R36|Only companies with members of staff who hold a first aid certificate can be considered.}}
+
+=== 27
+### E8. Training for particular buildings
+
+{{R37|The site team must hold a fire warden certificate that is valid on 1 September 2027.}}
+
+{{R38|The site team must hold a safeguarding training certificate that is valid on 1 September 2027.}}
+
+The Orchard Day Centre and the Harbour Library hold sessions for children on most days of the week.

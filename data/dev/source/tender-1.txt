@@ -1,0 +1,162 @@
+=== 1
+# Cleaning Services for Twelve Public Buildings
+
+**Invitation to Tender HEO-2027-014**
+
+Harrowmere Estates Office
+
+Closing date and time: 15 June 2027, 17:00 (UTC+01:00)
+
+This tender, the buyer, the buildings and every person named in it are invented for a software demonstration.
+
+=== 2
+## Contents
+
+| Part | Subject | Pages |
+| A | About this tender | 3 to 6 |
+| B | Instructions for tenderers | 7 to 11 |
+| C | Standing and legal status | 12 to 16 |
+| D | Insurance and finance | 17 to 20 |
+| E | Experience and people | 21 to 27 |
+| F | Service specification | 28 to 38 |
+| G | Price | 39 to 42 |
+| H | Evaluation | 43 to 45 |
+| I | Safety documents and annexes | 46 to 48 |
+
+=== 3
+## Part A. About this tender
+
+### A1. The buyer
+
+The Harrowmere Estates Office looks after public buildings on behalf of the town. It owns seven of the buildings in this tender and leases the other five. The Office has bought cleaning services under separate arrangements for each building until now.
+
+Those arrangements end during the summer of 2027. The Office has decided to replace them with one contract so that standards, supervision and reporting are the same everywhere.
+
+### A2. The aim
+
+People who visit the buildings should find them clean, safe and welcoming at any hour. The Office expects a steady service from a settled team, and it values early warning of problems more than explanations afterwards.
+
+=== 4
+### A3. The buildings
+
+| Building | Floors | Area in square metres | Visitors per day |
+| Town Hall | 4 | 6,200 | 450 |
+| Records House | 3 | 4,850 | 60 |
+| Harbour Library | 2 | 3,100 | 520 |
+| Quayside Centre | 2 | 2,750 | 310 |
+| Weir Street Offices | 3 | 3,980 | 140 |
+| Lantern Gallery | 2 | 1,640 | 230 |
+| Orchard Day Centre | 1 | 1,120 | 95 |
+| Mill Annexe | 2 | 1,890 | 40 |
+| Ferry Pavilion | 1 | 760 | 410 |
+| Priory Rooms | 2 | 1,310 | 75 |
+| Bridge Depot | 1 | 2,240 | 35 |
+| Garden House | 2 | 980 | 60 |
+
+Areas come from the survey of 2026 and include stairs and washrooms. The Office believes them to be accurate and will correct any error that affects price.
+
+=== 5
+### A4. The contract
+
+The contract starts on 1 September 2027 and runs for three years. The Office may extend it once, by one year.
+
+The Office will provide water, electricity, lockable storage in each building and a waste collection point. It will name one contract officer who speaks for the Office on every matter under the contract.
+
+### A5. Payment
+
+The Office pays monthly, thirty days after it receives a correct invoice. It may hold back part of a payment when a service level is missed, as described in Part F.
+
+### A6. Definitions
+
+"Tenderer" means the company that sends in a tender. "Tender" means the full set of answers and documents. "Closing date" means 15 June 2027 at 17:00.
+
+=== 6
+!columns
+### A7. Background to the service levels
+
+During 2026 the Office asked visitors about the condition of the buildings. Four in ten remarked on washrooms, and two in ten on entrance floors in wet weather. Staff in the leased buildings reported that nobody knew whom to call when something was spilled.
+
+The service levels in Part F respond to those answers. They put most weight on washrooms, entrances and a fast response to spills.
+
+### A8. Current staff
+
+The present suppliers employ about fifty people on these buildings. The Office cannot say how many will wish to move to a new supplier. Details that can be shared lawfully will be given to the successful tenderer.
+
+### A9. Site visits
+
+The Office held open days at all buildings in April 2027. Notes of the questions asked there, and the answers given, were sent to everyone who registered an interest. No further visits are planned.
+
+=== 7
+## Part B. Instructions for tenderers
+
+### B1. Timetable
+
+| Step | Date |
+| Tender published | 12 April 2027 |
+| Last day for questions | 21 May 2027 |
+| Answers published | 28 May 2027 |
+| Closing date | 15 June 2027 |
+| Decision expected | 16 July 2027 |
+| Contract start | 1 September 2027 |
+
+The Office may change any of these dates and will tell every registered company at the same time.
+
+### B2. Questions
+
+The Office answers questions in writing only. It removes the name of the company that asked before it shares an answer.
+
+=== 8
+### B3. Identity of the tenderer
+
+{{R1|The tenderer must provide a current certificate of business registration that is valid on the closing date.}}
+
+{{R2|The registration number given in the company profile must be the same as the number on the certificate of business registration.}}
+
+The Office checks numbers against the public register. A difference does not lead to automatic rejection, but the Office will ask for an explanation before it goes further.
+
+### B4. Language and currency
+
+The Office works in English and in US dollars (USD).
+
+=== 9
+### B5. People named in the tender
+
+{{R3|The tenderer must name the contract manager who will lead the service.}}
+
+{{R4|The same applies to a deputy contract manager, who must also be named.}}
+
+The Office may meet both people during evaluation. A change of manager after award needs the agreement of the contract officer, which the Office will not withhold without reason.
+
+=== 10
+!columns
+### B6. Clarifications by the Office
+
+The Office may ask a tenderer to explain part of a tender. It will not accept new documents in place of ones that were absent on the closing date.
+
+### B7. Costs
+
+The Office does not pay for the preparation of tenders. It may end this procedure at any time before a contract is signed.
+
+### B8. Publication
+
+After the decision the Office publishes the name of the winner and the total price. It does not publish answers about methods or people.
+
+=== 11
+### B9. How this document is organised
+
+Conditions that decide whether a tender can be accepted are in Parts C, D, E and I. Conditions about the service are in Part F. Price conditions are in Part G.
+
+Part H explains the scoring. Tables and notes are part of the tender and have the same force as the paragraphs around them.
+
+=== 12
+## Part C. Standing and legal status
+
+### C1. Permits
+
+{{R5|The tenderer must hold a commercial cleaning trade permit that is valid on the closing date.}}
+
+{{R6|Window cleaning up to four floors has to fall within the scope of that permit.}}
+
+{{R7|An endorsement for work from mobile platforms, valid on the closing date, is required.}}
+
+The Town Hall has four floors and an inner court that can be reached only with a mobile platform.

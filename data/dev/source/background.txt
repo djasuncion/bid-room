@@ -1,0 +1,164 @@
+@@ 3
+### A2a. How the Office works
+
+The Office has a staff of nineteen. Three of them deal with cleaning, and they must answer every message from a supplier within two working days. The Office is expected to inspect each building twice a year and shall publish the results on its notice board.
+
+The Office learned from its last contracts that small faults grow when nobody owns them. It therefore names one person for each building who will walk the rooms with the supplier in the first week.
+
+@@ 5
+### A6a. Changes during the contract
+
+A building may be added or removed with three months of notice. The Office must consult the supplier first and shall pay for any work already ordered. Where the area changes by less than five percent, the price stays as it is.
+
+Either party may propose an improvement at any time. An improvement that saves money is shared equally between them.
+
+@@ 8
+### B4a. Formatting
+
+Answers may be given in any layout. The Office does not count words and does not give credit for design. Pages may be numbered or not, as the tenderer prefers. Photographs are welcome but are not needed.
+
+Tenderers sometimes ask whether a cover letter is expected. It is not.
+
+@@ 9
+### B5a. What the Office does with names
+
+Names are used only to arrange meetings. They are removed from the Office's records twelve months after the decision. The Office shall not pass them to anyone else, and it must tell the person concerned if it ever makes a mistake with them.
+
+Some tenderers have proposed two managers of equal rank in the past. The Office found this confusing and now speaks of a manager and a deputy.
+
+@@ 11
+### B10. Earlier versions
+
+A shorter draft of this document was shown to local companies in February 2027. It said that tenderers had to hold a window safety diploma. That condition was removed and does not apply.
+
+The draft also asked for five references. The present document asks for fewer, as Part E explains.
+
+@@ 12
+### C1a. Why permits matter
+
+In 2022 a company without a permit cleaned the skylights of the Lantern Gallery and broke two of them. The repair closed the gallery for nine days. The town council then asked the Office to look at permits before anything else.
+
+A permit is issued by the permit desk of the town in which the company has its registered office. The desk must decide on a renewal within thirty days.
+
+@@ 13
+### C2a. Payment of wages tax
+
+Companies that are new to public work often ask whether the Office deducts wages tax from its payments. It does not. The tax desk and the Office do not share information about amounts.
+
+@@ 15
+### C5a. Remarks on local presence
+
+The Office has worked well with companies from the next valley and badly with one from the next street. It is the speed of a visit that matters to building staff. During the open days several companies asked for a figure, and the Office explained that it would weigh each description on its merits.
+
+@@ 16
+### C7a. Remarks on systems
+
+A management system is worth what people do with it. The evaluators have all been trained to read audit reports, and they may telephone the auditor. The auditor shall be told in advance that such a call might come.
+
+@@ 17
+### D1a. Remarks on cover
+
+The limit reflects the value of the paintings in the Lantern Gallery, which were valued at USD 3,900,000 in 2025, with some room for growth. The Office carries its own insurance for the buildings and must renew it every April.
+
+@@ 18
+### D2a. Remarks on employer liability
+
+Claims by cleaners against earlier suppliers amounted to USD 18,200 over six years. Most concerned slips on wet stairs. The Office shall fit new stair edges in the Town Hall before the contract starts.
+
+@@ 20
+### D5a. Payment of subcontractors
+
+The Office does not object to subcontractors for window cleaning. A subcontractor may be named later. The supplier remains the only company that the Office pays.
+
+@@ 21
+### E1a. Remarks on experience
+
+Contracts of any size can show experience. The Office looks at how problems were handled rather than at how large a building was. A contract that was ended early may still be named, with a word on the reason.
+
+@@ 23
+### E4a. Inspection by the Office
+
+The Office scores its own inspections from 0 to 100 percent. In 2026 the average for the twelve buildings was 81 percent. The Office must share the scores for a building with the supplier within a week and shall discuss any score below 75 percent.
+
+@@ 24
+### E5a. Remarks on staffing
+
+Earlier suppliers used between forty and sixty people on these buildings. The Office does not set a number. Cleaners who work alone in the Records House are given a telephone by the building, and the building must replace it when it fails.
+
+@@ 26
+### E7a. Training offered by the Office
+
+The Office runs a short introduction to the buildings each September. Cleaners may attend it free of charge. It lasts two hours and covers alarms, exits and the handling of found property.
+
+@@ 28
+### F2a. Events
+
+The Quayside Centre hosts about thirty evening events a year. The Office shall send a calendar each month. Cleaning after an event is ordered separately and paid for at the call-out price, unless the event ends before 20:00.
+
+@@ 29
+### F3a. Remarks on washrooms
+
+There are 74 washrooms, of which 31 are open to visitors. The Office must repair a fault in a washroom within three days of a report. Building staff refill soap when no cleaner is present.
+
+@@ 30
+### F4a. Remarks on response
+
+In 2026 the buildings recorded 412 spills, of which 260 happened in wet weather. Response took 55 minutes on average. Visitors told the Office that half that time would be reasonable.
+
+@@ 32
+### F6a. Passes
+
+A pass opens only the doors that its holder needs. The Office shall cancel a lost pass within an hour. Passes may be shared by a team in the Bridge Depot, where there is only one door.
+
+@@ 33
+### F7a. Deductions
+
+Where a service level is missed twice in one quarter, the Office may hold back up to two percent of the payment for that building. It must explain the reason in writing and shall pay the amount when the level is met again.
+
+@@ 34
+### F8a. Safety duties of the Office
+
+The Office must keep stairs lit and floors in repair. It shall tell the supplier about asbestos, lead paint and weak ceilings before anyone works near them. The register of such places was brought up to date in March 2027.
+
+@@ 36
+### F10a. Remarks on continuity
+
+The Office has its own plan for floods and must test it every second year. In a flood the buildings on the quay close first. Cleaners are then asked to help elsewhere if they are willing.
+
+@@ 37
+### F11a. Handover by the Office
+
+The Office shall arrange a tour of every building and must hand over drawings, alarm notes and the list of fragile surfaces. Former suppliers are expected to leave the store rooms empty.
+
+@@ 39
+### G1a. Remarks on the figure
+
+The Office paid USD 462,900.00 for the same work in 2026. Some of that sum was for repairs to machines, which the Office will no longer pay for. The figure in G1 does not include tax.
+
+@@ 41
+### G4a. Remarks on call-out
+
+Storm water enters the Ferry Pavilion about six times a year. The Office must telephone first and shall confirm each call-out by message. Time starts when a cleaner arrives and is counted in quarters of an hour.
+
+@@ 43
+### H1a. Who evaluates
+
+The evaluators are the contract officer, the manager of the Harbour Library and an adviser from outside the town. Each must sign a statement that no family member works for a tenderer.
+
+@@ 46
+### I2a. Earlier damage
+
+In 2023 a strong alkaline product was used on the stone floor of the Records House. The surface turned white within a day. Conservators needed five weeks to bring the colour back, and part of the floor will never recover.
+
+Since then the Office has looked closely at how companies handle chemicals. A company may use any product on the list and can propose another at any time. The Office shall answer such a proposal within ten working days.
+
+@@ 47
+### I3a. Remarks on chemical handling
+
+Certificates of this kind usually run for two years. The Office knows that audit dates slip, and it has asked the issuing body to publish its calendar. During the last tender, in 2024, two companies were rejected because their certificates had ended a few weeks earlier. Both said that a renewal was on its way.
+
+Cleaners who do not handle chemicals need no certificate of their own. The Office keeps spill kits in the Records House and the Lantern Gallery and must check them every month. Waste chemicals from the Office's own workshop are collected under another contract.
+
+### I3b. Questions asked at the open days
+
+Several companies asked whether a letter from the issuing body would do. The answer was no, for the reason given above. Another company asked whether the scope had to name each product. The answer was that it did not.

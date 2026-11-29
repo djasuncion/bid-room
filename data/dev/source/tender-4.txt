@@ -1,0 +1,102 @@
+=== 39
+## Part G. Price
+
+### G1. Annual service
+
+{{R63|The yearly total for routine daily cleaning, window cleaning and specialist floor care must not exceed USD 480,000.00.}}
+
+The figure is the amount the Office has set aside for the first year. It was set after the Office studied what it pays now and the prices published by other towns.
+
+=== 40
+### G2. Consumables
+
+{{R64|The yearly total for washroom paper, soap and sanitiser must not exceed USD 40,000.00.}}
+
+Supplies for events are ordered and paid for separately.
+
+### G3. Fixed prices
+
+{{R65|It is a condition that prices stay fixed for at least the first 24 months.}}
+
+=== 41
+### G4. Call-out
+
+{{R66|The tenderer must state a price per hour for emergency call-out.}}
+
+The Office expects about forty hours of call-out each year, most of it after storms. It does not promise any number of hours.
+
+=== 42
+!columns
+### G5. How prices are compared
+
+The Office adds the annual service and consumables to reach the price it compares. The lowest price receives all the points for price. Every other price receives points in proportion.
+
+### G6. Unusually low prices
+
+When a price looks too low to deliver the service, the Office asks the tenderer how it was worked out. It considers wages, travel, equipment and supplies before it decides.
+
+=== 43
+## Part H. Evaluation
+
+### H1. Criteria
+
+| Criterion | Weight | Highest points |
+| Service method | 35 | 10 |
+| People and training | 25 | 10 |
+| Safety and environment | 20 | 10 |
+| Social value | 10 | 10 |
+| Price | 10 | 10 |
+
+The weights add up to 100. Points are multiplied by the weight and divided by the highest points.
+
+=== 44
+### H2. What the points mean
+
+| Points | Meaning |
+| 9 to 10 | Complete, specific and supported by proof |
+| 7 to 8 | Complete, with small gaps in detail |
+| 5 to 6 | Acceptable, but general in places |
+| 3 to 4 | Weak, with little detail or proof |
+| 0 to 2 | Absent or not relevant |
+
+Three evaluators score each tender alone and then agree a final score together.
+
+=== 45
+### H3. Decision
+
+The tender with the highest total score wins, provided that it meets the conditions in Parts C, D, E and I. When two totals are equal, the higher score for service method decides.
+
+### H4. Feedback
+
+The Office offers every tenderer a short meeting after the decision. It explains the points given and answers questions about them.
+
+=== 46
+## Part I. Safety documents and annexes
+
+### I1. Purpose of this part
+
+Some safety documents cannot be replaced after the closing date, because the evaluators rely on them. They are gathered here so that they can be found easily.
+
+### I2. Chemicals in the buildings
+
+The Records House holds paper from four centuries, and the Lantern Gallery holds textiles and paintings. Vapour from the wrong product can harm both. The Office keeps a list of the products that its conservators have accepted.
+
+=== 47
+### I3. Chemical handling
+
+{{R67|The tenderer must hold a chemical handling safety certificate that is still valid on the closing date.}}
+
+The certificate shows that chemicals are stored, diluted, used and thrown away safely. A certificate that ends before the closing date cannot be accepted, even when a renewal has been requested.
+
+=== 48
+### I4. Annex: how to read the conditions
+
+Conditions marked in tables count in the same way as those in paragraphs. The Office reads each condition on its own and then the tender as a whole.
+
+### I5. Annex: reminder about permits
+
+For ease of reference, {{R5a|the tenderer must hold a valid commercial cleaning trade permit on the closing date}} as set out in Part C.
+
+### I6. End of the tender
+
+Harrowmere Estates Office, April 2027. Invented for demonstration.

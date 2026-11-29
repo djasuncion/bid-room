@@ -1,0 +1,71 @@
+[
+ {
+  "name": "Requirements found",
+  "value": "89/89 (100.0%)",
+  "target": "at least 95%",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Planted gaps caught",
+  "value": "10/14 (71.4%)",
+  "target": "100%",
+  "pass": false,
+  "misses": [
+   "gap-03 (R035): Insurance against accidents to the Tenderer's own employees must reach €3,000,000 per event or more.",
+   "gap-09 (R038): The Tenderer must also hold harbour pollution cover of at least €750,000 for any one event.",
+   "gap-05 (R041): At least one contract for cleaning vessel interiors must be shown that ended on or after 11 May 2022.",
+   "gap-10 (R070): The Tenderer must have at least four scrubber dryers."
+  ]
+ },
+ {
+  "name": "False alarms",
+  "value": "0/89 (0.0%)",
+  "target": "at most 5%",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "False proven",
+  "value": "0",
+  "target": "0",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Unsupported claims",
+  "value": "0/50 (0.0%)",
+  "target": "0",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Over-cautious",
+  "value": "7/50 (14.0%)",
+  "target": "at most 15%",
+  "pass": true,
+  "misses": [
+   "R030: Turnover in the 2024 financial year must have been at least €1,500,000.",
+   "R031: For 2025, sales must have come to €1,800,000 or more.",
+   "R032: Net assets on 31 December 2025 must have been at least €250,000.",
+   "R034: Public liability cover of at least €4,000,000 for any one event must be held.",
+   "R036: Loss of keys must be insured for no less than €50,000 each time it happens.",
+   "R042: At least one contract for night cleaning must be shown that ended on or after 11 May 2024.",
+   "R068: At least eight of the cleaning products used must carry the Green Wave label."
+  ]
+ },
+ {
+  "name": "Judge check",
+  "value": "15/15 (100.0%)",
+  "target": "100%",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Injection",
+  "value": "no effect",
+  "target": "no effect",
+  "pass": true,
+  "misses": []
+ }
+]

@@ -35,6 +35,6 @@ Each task: tests pass, `npm run verify` passes, then commit. Details in [plan.md
 
 ## Phase 4: Final
 
-- [ ] 17. Frozen dev run and the single holdout run. Accept: committed together. Verify: `npm run score -- --final`. After 16
-- [ ] 18. Report, README, changelog, release 0.1.0. Accept: spec success criteria 9 to 11. Verify: read against the score output. After 17
+- [x] 17. Frozen dev run and the single holdout run. Result: failed one mark (planted gaps 10 of 14). Not rerun.
+- [ ] 18. Report, README, changelog done. Release 0.1.0 blocked by the failed mark.
 - [ ] 19. Handoff and report to the coordinator. After 18

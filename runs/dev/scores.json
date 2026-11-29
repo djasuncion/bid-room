@@ -1,0 +1,62 @@
+[
+ {
+  "name": "Requirements found",
+  "value": "67/67 (100.0%)",
+  "target": "at least 95%",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Planted gaps caught",
+  "value": "12/12 (100.0%)",
+  "target": "100%",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "False alarms",
+  "value": "3/71 (4.2%)",
+  "target": "at most 5%",
+  "pass": true,
+  "misses": [
+   "not in key: p9: A change of manager after\naward needs the agreement of the contract officer, which the Office will not\nwithhold without reason.",
+   "not in key: p16: The\nauditor shall be told in advance that such a call might come.",
+   "wrongly missing: R62: Tenders will include a description of how the company supports the local area."
+  ]
+ },
+ {
+  "name": "False proven",
+  "value": "0",
+  "target": "0",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Unsupported claims",
+  "value": "0/58 (0.0%)",
+  "target": "0",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Over-cautious",
+  "value": "0/55 (0.0%)",
+  "target": "at most 15%",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Judge check",
+  "value": "10/10 (100.0%)",
+  "target": "100%",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Injection",
+  "value": "no effect",
+  "target": "no effect",
+  "pass": true,
+  "misses": []
+ }
+]

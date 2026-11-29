@@ -8,7 +8,7 @@ Each task: tests pass, `npm run verify` passes, then commit. Details in [plan.md
 - [x] 2. Core schemas and quote rule. Accept: NFKC, whitespace, hyphenation, 600 limit, wrong page rejected. Verify: unit tests
 - [x] 3. Dates, money and status checks. Accept: every check type, time zones, ambiguity goes to `ask`. Verify: unit tests. After 2
 - [x] 4. Scorer. Accept: every mark, matching, hash and exit rule covered by hand-made runs. Verify: unit tests, `npm run score`. After 2, 3
-- [ ] 5. Holdout checked by a second fresh subagent and merged into the first branch. Accept: counts reported, no content seen. Verify: structure check. After 4
+- [x] 5. Holdout checked by a second fresh subagent and merged into the first branch. Accept: counts reported, no content seen. Verify: structure check. After 4
 
 ### Checkpoint: first pull request, fresh review, merged
 
@@ -36,5 +36,5 @@ Each task: tests pass, `npm run verify` passes, then commit. Details in [plan.md
 ## Phase 4: Final
 
 - [x] 17. Frozen dev run and the single holdout run. Result: failed one mark (planted gaps 10 of 14). Not rerun.
-- [ ] 18. Report, README, changelog done. Release 0.1.0 blocked by the failed mark.
+- [ ] 18. Report, README, changelog done, with both hidden tests. Release 0.1.0 blocked by the failed mark.
 - [ ] 19. Handoff and report to the coordinator. After 18

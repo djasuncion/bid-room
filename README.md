@@ -2,7 +2,7 @@
 
 Helps a company answer a tender without missing a requirement.
 
-**Status:** working demo, V1 **not released**. On its hidden test it found 89 of 89 requirements but caught 10 of 14 planted gaps, below the 100% mark. See [the report](docs/REPORT.md). All data is invented. Not legal or procurement advice.
+**Status:** working demo, V1 **not released**. Two hidden tests each ran once and both failed the same mark, planted gaps caught (target 100%): 10 of 14, then 9 of 11 on a different test after fixes. The other seven marks passed both times, and nothing was wrongly marked proven. See [the report](docs/REPORT.md). All data is invented. Not legal or procurement advice.
 
 ## Problem
 Tenders are long, and one missed requirement or expired document can get a bid rejected.
@@ -28,7 +28,7 @@ List every requirement with its page and quote, check it against the company fil
 npm run dev                # http://localhost:4110
 npm run verify             # lint, typecheck, tests, build
 npm run score              # scores the committed runs
-npm run score -- --final   # also requires both runs
+npm run score -- --final   # also requires the dev and hidden runs
 npm run e2e                # browser tests against the static build, needs installed Chrome
 ```
 
@@ -36,4 +36,4 @@ npm run e2e                # browser tests against the static build, needs insta
 [Semantic Versioning](https://semver.org/), with changes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Project Guidelines for AI Contributors
-Follow [AGENTS.md](AGENTS.md) and [docs/SPEC.md](docs/SPEC.md). Primary goal: it catches that page 47 asks for a certificate that expires before the deadline. AI never sets a status or calculates a total. `src/core/` stays free of React, file access and pipeline code. Never open `eval/holdout/` or tune on it; its saved run is final.
+Follow [AGENTS.md](AGENTS.md) and [docs/SPEC.md](docs/SPEC.md). Primary goal: it catches that page 47 asks for a certificate that expires before the deadline. AI never sets a status or calculates a total. `src/core/` stays free of React, file access and pipeline code. Never open `eval/holdout/` or `eval/holdout-2/` or tune on them; their saved runs are final.

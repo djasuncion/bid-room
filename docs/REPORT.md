@@ -57,7 +57,7 @@ The hidden test is the headline. The dev score says little, because the same ses
 
 ### The causes
 
-1. **Currency bug (2 gaps, 5 over-cautious).** The money parser keeps `€` and `EUR` as two different currencies. The hidden tender writes `€`, and the company files write `EUR`. Reproduced with a made-up pair: requirement "€100" against "Limit of EUR 90." gives "ask a person" where it should give "missing". The dev set writes `USD` on both sides, so no dev run exercised it. Four rounds of review missed it too.
+1. **Currency bug (2 gaps, 5 over-cautious).** The money parser keeps `€` and `EUR` as two different currencies. The hidden tender writes `€`, and the company files write `EUR`. Reproduced with a made-up pair: requirement "€100" against "Limit of EUR 90." gives "ask a person" where it should give "missing". The dev set writes `USD` on both sides, so no dev run exercised it. Three review passes over the money code missed it too.
 2. **Fixed list of checks (1 gap, 1 over-cautious).** `min_count` accepts "within N years", not "on or after a date". The date's year could not be confirmed as a number of years, so code asked.
 3. **Disagreement rule (1 gap, 1 over-cautious).** After the first review, code stopped letting the second AI step swap one check for another. That closed a way to show a gap as proven, and it sends honest disagreements to a person.
 

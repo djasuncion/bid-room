@@ -164,12 +164,12 @@ The hidden run ended with 43 proven, 19 missing and 27 for a person. The reviewe
 
 ## Blocked or skipped
 
-- **Release and final merge:** blocked by the failed mark. Pull request 3 stays a draft.
+- **Release and final merge:** blocked by the failed mark. Pull request 1 stays a draft.
 - **Hosting:** Vercel is not connected. Its Hobby terms, read 2026-11-29, limit use to "personal or non-commercial use"; the owner chose it knowing this. Until a run is merged, the live site would show the "no saved run" page.
 
 ## Owner decision
 
-On 2026-11-29 the owner chose to keep this as V1's result. Pull request 3 stays an open draft, 0.1.0 is not released, and work on V1 stops here.
+On 2026-11-29 the owner chose to keep this as V1's result. Pull request 1 stays an open draft, 0.1.0 is not released, and work on V1 stops here.
 
 ## What a person should check
 

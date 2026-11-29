@@ -1,8 +1,8 @@
 # Spec: Bid Room, V1
 
-Status: Draft
+Status: Approved
 
-Source: [BRIEF.md](BRIEF.md). Build only after the owner changes the line above to `Status: Approved`.
+Source: [BRIEF.md](BRIEF.md). Approved by the owner on 2026-11-29.
 
 ## Objective
 

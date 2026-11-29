@@ -7,6 +7,7 @@ For each requirement return its id and:
   - price_total_max: every price line that belongs to the total, and no other.
   - not_older_than: the one fact with the date of the most suitable item.
   - min_count: one fact for each separate item of the right kind.
+  - min_number: the one fact that states the total number of the thing required. It is for a total given as one figure. min_count is for items listed one by one.
 - check: the check to apply. Repeat the one given unless it does not fit the requirement.
 - conflict: true only if facts contradict each other on what this requirement needs, such as two different numbers for the same thing, or a value that must agree with another and does not.
 

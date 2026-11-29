@@ -15,6 +15,7 @@ const PROJECTS = '07-past-projects.docx';
 const METHOD = '08-method-statement.docx';
 const PRICES = '09-prices.pdf';
 const TRAINING = '10-training.pdf';
+const EQUIPMENT = '12-equipment.docx';
 
 const proven = (...evidence: Evidence[]): Expectation => ({ expected: 'proven', gap: null, evidence });
 const gap = (name: string, expected: 'missing' | 'ask', ...evidence: Evidence[]): Expectation => ({ expected, gap: name, evidence });
@@ -94,6 +95,12 @@ export const EXPECTATIONS: Record<string, Expectation> = {
   R64: proven([PRICES, 'p2', 'Washroom paper, yearly total: USD 24,310.00'], [PRICES, 'p2', 'Soap and sanitiser, yearly total: USD 15,650.00']),
   R65: proven([PRICES, 'p1', 'Prices are fixed for the first 24 months.']),
   R66: proven([PRICES, 'p3', 'Emergency call-out, price per hour: USD 46.00']),
+  R68: proven([INSURANCE, 'p2', 'Damage to boats limit: EUR 750,000 for any one event.']),
+  R69: gap('amount-below-euro', 'missing', [INSURANCE, 'p2', 'Environmental clean-up limit: EUR 600,000 for any one event.']),
+  R70: proven(word(PROJECTS, 'Old Mint arcade, external stone cleaning. Contract completed on 12 April 2024.')),
+  R71: gap('ended-too-early', 'missing', word(PROJECTS, 'Fell Museum, museum cleaning. Contract completed on 18 May 2022.')),
+  R72: proven(word(EQUIPMENT, 'Trained window cleaners employed: 9.')),
+  R73: gap('too-few-owned', 'missing', word(EQUIPMENT, 'Battery vacuum cleaners owned: 3.')),
   R67: gap('expires-before-deadline', 'missing', [CHEMICAL, 'p1', 'This certificate expires on 1 June 2027.']),
 };
 

@@ -129,15 +129,20 @@ function toMinor(raw: string, zeros: number): number | null {
   return Number.isSafeInteger(minor) ? minor : null;
 }
 
+const CODES: Record<string, string> = { '€': 'EUR', '£': 'GBP' };
+
 export function parseMoney(raw: string): Parsed<Money> {
-  const text = normalizeText(raw);
+  const text = normalizeText(raw).replace(/(\d)\s?(?:euros?\b|€(?!\s?\d))/gi, '$1 EUR');
   if (BRACKETED_SCALE.test(text)) return { kind: 'ambiguous' };
   const found = new Map<string, Money>();
   let unreadable = false;
   const add = (currency: string, raw: string, zeros: number | null) => {
     const minor = zeros === null ? null : toMinor(raw, zeros);
     if (minor === null) unreadable = true;
-    else found.set(`${currency} ${minor}`, { minor, currency });
+    else {
+      const code = CODES[currency] ?? currency;
+      found.set(`${code} ${minor}`, { minor, currency: code });
+    }
   };
   const before = new RegExp(`${CURRENCY}\\s?${NUMBER}${SUFFIX}`, 'g');
   for (const m of text.matchAll(before)) add(m[1], m[2], scaleOf(m[3], m[4]));

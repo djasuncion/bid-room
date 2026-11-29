@@ -6,9 +6,10 @@ import { scoreRun } from './metrics.ts';
 import { checkRun, checkStructure, type Problem } from './structure.ts';
 
 const SETS = [
-  { name: 'dev', directory: 'data/dev' },
-  { name: 'holdout', directory: 'eval/holdout' },
+  { name: 'dev', directory: 'data/dev', runDirectory: 'runs/dev' },
+  { name: 'holdout', directory: 'eval/holdout-2', runDirectory: 'runs/holdout-2' },
 ];
+const FIRST_ATTEMPT = 'runs/holdout/scores.json';
 const final = process.argv.includes('--final');
 // Saves the marks beside each run, for the About page.
 const write = process.argv.includes('--write');
@@ -26,9 +27,9 @@ function report(problems: Problem[], hideDetails: boolean) {
 
 const readJson = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
 
-async function scoreSet(name: string, directory: string) {
+async function scoreSet(name: string, directory: string, runDirectory: string) {
   const label = name.toUpperCase();
-  const runPath = `runs/${name}/run.json`;
+  const runPath = `${runDirectory}/run.json`;
   const hasRun = existsSync(runPath);
   if (!existsSync(`${directory}/key.json`)) {
     const message = `${label} NOT SCORED: no data yet`;
@@ -54,7 +55,7 @@ async function scoreSet(name: string, directory: string) {
 
   report(checkRun(run.data, set, key, { name, inputHashes: inputHashes(directory), pipelineHash: pipelineHash() }), false);
   const marks = scoreRun(key, cases, run.data);
-  const scoresPath = `runs/${name}/scores.json`;
+  const scoresPath = `${runDirectory}/scores.json`;
   const scores = JSON.stringify(marks, null, 1);
   if (write) writeFileSync(scoresPath, scores);
   else if (existsSync(scoresPath) && JSON.stringify(readJson(scoresPath), null, 1) !== scores)
@@ -67,11 +68,17 @@ async function scoreSet(name: string, directory: string) {
   }
 }
 
-for (const { name, directory } of SETS) {
+if (existsSync(FIRST_ATTEMPT)) {
+  console.log('FIRST HIDDEN TEST, recorded when it ran at 5f3f461. Not rescored: the code has changed since.');
+  for (const mark of readJson(FIRST_ATTEMPT) as { name: string; value: string; target: string; pass: boolean }[])
+    console.log(`  ${mark.pass ? 'passed' : 'failed'} then, ${mark.name}: ${mark.value}, target ${mark.target}`);
+}
+
+for (const { name, directory, runDirectory } of SETS) {
   try {
-    await scoreSet(name, directory);
+    await scoreSet(name, directory, runDirectory);
   } catch (error) {
-    const detail = name === 'holdout' && !existsSync('runs/holdout/run.json') ? '' : `: ${String(error)}`;
+    const detail = name === 'holdout' && !existsSync(`${runDirectory}/run.json`) ? '' : `: ${String(error)}`;
     fail(`${name.toUpperCase()} could not be read${detail}`);
   }
 }

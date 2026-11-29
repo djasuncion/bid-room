@@ -315,6 +315,36 @@
       "gapId": null
     },
     {
+      "id": "R68",
+      "page": 19,
+      "quote": "Cover for damage to boats of at least €500,000 for any one event is required.",
+      "alsoAt": [],
+      "expected": "proven",
+      "evidence": [
+        {
+          "file": "03-insurance.pdf",
+          "locator": "p2",
+          "quote": "Damage to boats limit: EUR 750,000 for any one event."
+        }
+      ],
+      "gapId": null
+    },
+    {
+      "id": "R69",
+      "page": 19,
+      "quote": "Cover for environmental clean-up of at least €1,000,000 for any one event is also required.",
+      "alsoAt": [],
+      "expected": "missing",
+      "evidence": [
+        {
+          "file": "03-insurance.pdf",
+          "locator": "p2",
+          "quote": "Environmental clean-up limit: EUR 600,000 for any one event."
+        }
+      ],
+      "gapId": "amount-below-euro"
+    },
+    {
       "id": "R22",
       "page": 20,
       "quote": "The Office expects to find a reference letter from the tenderer's bank.",
@@ -374,6 +404,36 @@
       "gapId": "too-few-projects"
     },
     {
+      "id": "R70",
+      "page": 22,
+      "quote": "At least one contract for external stone cleaning that ended on or after 1 March 2023 must be shown.",
+      "alsoAt": [],
+      "expected": "proven",
+      "evidence": [
+        {
+          "file": "07-past-projects.docx",
+          "locator": "para6",
+          "quote": "Old Mint arcade, external stone cleaning. Contract completed on 12 April 2024."
+        }
+      ],
+      "gapId": null
+    },
+    {
+      "id": "R71",
+      "page": 22,
+      "quote": "At least one museum cleaning contract that ended on or after 1 January 2024 must be shown.",
+      "alsoAt": [],
+      "expected": "missing",
+      "evidence": [
+        {
+          "file": "07-past-projects.docx",
+          "locator": "para7",
+          "quote": "Fell Museum, museum cleaning. Contract completed on 18 May 2022."
+        }
+      ],
+      "gapId": "ended-too-early"
+    },
+    {
       "id": "R26",
       "page": 22,
       "quote": "A signed reference from a library customer must be provided.",
@@ -382,7 +442,7 @@
       "evidence": [
         {
           "file": "07-past-projects.docx",
-          "locator": "para7",
+          "locator": "para9",
           "quote": "A signed reference from the library manager, Ines Corvane, confirms that all service levels were met."
         }
       ],
@@ -397,7 +457,7 @@
       "evidence": [
         {
           "file": "07-past-projects.docx",
-          "locator": "para8",
+          "locator": "para10",
           "quote": "A signed reference from the school bursar, Rufus Amberley, confirms that the contract ended in good standing."
         }
       ],
@@ -412,7 +472,7 @@
       "evidence": [
         {
           "file": "07-past-projects.docx",
-          "locator": "para10",
+          "locator": "para12",
           "quote": "At Harrowmere Central Library the average inspection score was 96 percent."
         }
       ],
@@ -472,6 +532,36 @@
         }
       ],
       "gapId": null
+    },
+    {
+      "id": "R72",
+      "page": 24,
+      "quote": "The tenderer must have at least six trained window cleaners.",
+      "alsoAt": [],
+      "expected": "proven",
+      "evidence": [
+        {
+          "file": "12-equipment.docx",
+          "locator": "para2",
+          "quote": "Trained window cleaners employed: 9."
+        }
+      ],
+      "gapId": null
+    },
+    {
+      "id": "R73",
+      "page": 24,
+      "quote": "The tenderer must own at least five battery vacuum cleaners.",
+      "alsoAt": [],
+      "expected": "missing",
+      "evidence": [
+        {
+          "file": "12-equipment.docx",
+          "locator": "para3",
+          "quote": "Battery vacuum cleaners owned: 3."
+        }
+      ],
+      "gapId": "too-few-owned"
     },
     {
       "id": "R32",

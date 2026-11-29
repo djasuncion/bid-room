@@ -143,9 +143,11 @@ export async function matchEvidence({ ask, drops }: Context, extracted: Extracte
     }),
   );
   return batches.flat().map(({ r, m }) => {
-    // The match step may hand a check to a person. It may not swap it for another or change its numbers.
-    const check = m?.check.type === 'manual' ? m.check : r.check;
-    const disagree = m !== undefined && m.check.type !== 'manual' && m.check.type !== r.check.type;
+    // The match step may hand a check to a person, or replace a bare "is there a document" with a stricter check,
+    // whose figures are then confirmed against the requirement. It may not otherwise swap a check or change its numbers.
+    const stricter = r.check.type === 'document_present' && m !== undefined && m.check.type !== 'document_present';
+    const check = m !== undefined && (m.check.type === 'manual' || stricter) ? m.check : r.check;
+    const disagree = m !== undefined && check !== m.check && m.check.type !== r.check.type;
     const evidence = [...new Set(m?.factIds ?? [])].filter((id) => byId.has(id));
     const conflict = m?.conflict ?? false;
     const result = disagree
@@ -158,6 +160,7 @@ export async function matchEvidence({ ask, drops }: Context, extracted: Extracte
             deadline,
             conflict,
             stageFailed: m === undefined,
+            requirement: r.quote,
           });
     return { ...r, check, evidence, conflict, ...result };
   });

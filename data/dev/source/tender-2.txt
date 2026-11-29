@@ -67,6 +67,10 @@ The Office may ask for a letter from the insurer that confirms payment of the pr
 
 {{R21|Key loss cover must be at least USD 50,000 for any one event.}}
 
+{{R68|Cover for damage to boats of at least €500,000 for any one event is required.}}
+
+{{R69|Cover for environmental clean-up of at least €1,000,000 for any one event is also required.}}
+
 Several buildings share a suite of keys. Replacing the suite after a loss cost the Office USD 41,700 in 2024, which explains the second figure.
 
 === 20
@@ -98,6 +102,10 @@ Schools and clinics are named because the Orchard Day Centre serves both childre
 
 A contract for windows or grounds alone does not count as daily cleaning. The Office counts contracts by completion date.
 
+{{R70|At least one contract for external stone cleaning that ended on or after 1 March 2023 must be shown.}}
+
+{{R71|At least one museum cleaning contract that ended on or after 1 January 2024 must be shown.}}
+
 ### E3. References
 
 {{R26|A signed reference from a library customer must be provided.}}
@@ -119,6 +127,10 @@ The Office knows that scoring systems differ and reads the figure together with 
 {{R30|The tenderer must state how many site supervisors it employs.}}
 
 {{R31|All site supervisors must hold a supervisor qualification at level 3.}}
+
+{{R72|The tenderer must have at least six trained window cleaners.}}
+
+{{R73|The tenderer must own at least five battery vacuum cleaners.}}
 
 === 25
 ### E6. Checks on staff

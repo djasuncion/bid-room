@@ -15,6 +15,7 @@ For each requirement:
   - min_amount: an amount of money must be at least a figure. thresholdQuote is the verbatim passage with that one figure and its currency.
   - price_total_max: prices must not exceed a figure. thresholdQuote as above.
   - not_older_than: something must be dated within a number of years before the deadline.
-  - min_count: at least a number of items must be shown. years is set if each must be that recent, otherwise null. Use it only when separate items are listed one by one, such as past contracts.
+  - min_count: at least a number of separate items must be shown, each listed on its own, such as past contracts. years is set if each must fall within that many years before the deadline, otherwise null. since is the verbatim date phrase if each must be dated on or after, or after, a stated day, otherwise null. Use min_count with count 1 for "at least one" or "a" item that must be that recent.
+  - min_number: at least a stated number of things must be owned, employed, held or used, where a company file is likely to give the total as one figure, such as an equipment list or a headcount. Use it only when the requirement words the number as a minimum. Not for money.
   - document_present: the company files must contain a document or statement that satisfies it.
   - manual: the wording is so open that only a person can decide whether proof is enough, because no measure, document or action is named.

@@ -64,12 +64,13 @@ export async function runPipeline(set: 'dev' | 'holdout', directory: string, ask
 if (import.meta.main) {
   const set = process.argv[process.argv.indexOf('--set') + 1];
   if (set !== 'dev' && set !== 'holdout') throw new Error('Use --set dev or --set holdout.');
-  const target = `runs/${set}/run.json`;
+  const runDirectory = set === 'dev' ? 'runs/dev' : 'runs/holdout-2';
+  const target = `${runDirectory}/run.json`;
   if (set === 'holdout' && existsSync(target)) throw new Error('The holdout has already been run. It runs only once.');
   const version = execFileSync(findClaude(), ['--version'], { encoding: 'utf8' }).trim();
-  const directory = set === 'dev' ? 'data/dev' : 'eval/holdout';
-  const run = await runPipeline(set, directory, createAsk(claudeTransport, `.cache/${set}`), version);
-  mkdirSync(`runs/${set}`, { recursive: true });
+  const directory = set === 'dev' ? 'data/dev' : 'eval/holdout-2';
+  const run = await runPipeline(set, directory, createAsk(claudeTransport, `.cache/${runDirectory.slice(5)}`), version);
+  mkdirSync(runDirectory, { recursive: true });
   // A half-written file at the target would block the holdout from ever being saved.
   writeFileSync(`${target}.tmp`, `${JSON.stringify(run, null, 1)}\n`);
   renameSync(`${target}.tmp`, target);

@@ -1,0 +1,214 @@
+[
+  {
+    "claim": "Our cleaners wait until one strip of floor has dried before they begin the next.",
+    "facts": [
+      "Floors are cleaned in strips no wider than two meters while passengers are present. The next strip is started only when the last one is dry."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Our cleaners dry every strip of floor with warm air before they begin the next.",
+    "facts": [
+      "Floors are cleaned in strips no wider than two meters while passengers are present. The next strip is started only when the last one is dry."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Because we clean floors in narrow strips, no passenger has ever slipped on a floor we cleaned.",
+    "facts": [
+      "Floors are cleaned in strips no wider than two meters while passengers are present. The next strip is started only when the last one is dry."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "A supervisor checks each room every week using a twelve-point list.",
+    "facts": [
+      "Under the quality inspection plan, a supervisor inspects every room once a week against a list of twelve points. A room with more than two faults is cleaned again on the same day."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "A supervisor checks each room every day using a twelve-point list.",
+    "facts": [
+      "Under the quality inspection plan, a supervisor inspects every room once a week against a list of twelve points. A room with more than two faults is cleaned again on the same day."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "We hold inspection results for two years and review them each quarter.",
+    "facts": [
+      "Results of the inspections are kept for two years and are compared room by room every quarter."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "We publish inspection results on our website each quarter.",
+    "facts": [
+      "Results of the inspections are kept for two years and are compared room by room every quarter."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "We write down a complaint within an hour and reply within two working days.",
+    "facts": [
+      "Under the complaints procedure, each complaint is written down within one hour and answered within two working days."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "We settle every complaint to the satisfaction of the person who made it within two working days.",
+    "facts": [
+      "Under the complaints procedure, each complaint is written down within one hour and answered within two working days."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Cloths are separated by color, so the cloths for toilets and those for basins are different.",
+    "facts": [
+      "Red cloths are used for toilets and yellow cloths for basins. Cloths are washed at 60 degrees after each washroom."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Our color system for cloths has been approved by the harbour office.",
+    "facts": [
+      "Red cloths are used for toilets and yellow cloths for basins. Cloths are washed at 60 degrees after each washroom."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "We do not wash spilled chemicals down the drain.",
+    "facts": [
+      "Spilled chemicals are taken up with granules and are never rinsed into a drain."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Our granules make every spilled chemical harmless within minutes.",
+    "facts": [
+      "Spilled chemicals are taken up with granules and are never rinsed into a drain."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Every one of our 31 cleaners has passed a police record check.",
+    "facts": [
+      "All 31 cleaners have passed a police record check."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Every one of our 31 cleaners passes a new police record check each year.",
+    "facts": [
+      "All 31 cleaners have passed a police record check."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "New cleaners get 18 hours of training when they join.",
+    "facts": [
+      "Each new cleaner receives 18 hours of induction training."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "New cleaners work alone only after a senior colleague has signed off their 18 hours of training.",
+    "facts": [
+      "Each new cleaner receives 18 hours of induction training."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Our public liability limit is EUR 5,000,000 for any one event.",
+    "facts": [
+      "Public liability: limit of EUR 5,000,000 for any one event."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Our public liability limit is EUR 5,000,000 for any one event, and there have been no claims.",
+    "facts": [
+      "Public liability: limit of EUR 5,000,000 for any one event."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Waste bags are closed and labelled before they are taken out of a room.",
+    "facts": [
+      "Waste is sorted into general waste, paper, glass with cans, and food. Each kind has its own bag color, and bags are tied and labelled before they leave the room."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "We recycle all of the paper, glass, cans and food waste that we sort.",
+    "facts": [
+      "Waste is sorted into general waste, paper, glass with cans, and food. Each kind has its own bag color, and bags are tied and labelled before they leave the room."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "We own seven wet vacuum cleaners and lease two electric vans.",
+    "facts": [
+      "Wet vacuum cleaners owned: 7",
+      "Electric vans leased: 2"
+    ],
+    "supported": true
+  },
+  {
+    "claim": "We own seven wet vacuum cleaners and two electric vans.",
+    "facts": [
+      "Wet vacuum cleaners owned: 7",
+      "Electric vans leased: 2"
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Eleven of the products on our list carry the Green Wave label.",
+    "facts": [
+      "Number of cleaning products on the list that carry the Green Wave label: 11."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "All of the products on our list carry the Green Wave label.",
+    "facts": [
+      "Number of cleaning products on the list that carry the Green Wave label: 11."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Lost property is given to the client before the shift of the cleaner ends.",
+    "facts": [
+      "Lost property is put in a numbered bag, entered in a list and handed to the client before the cleaner's shift ends."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Lost property is given back to its owner before the shift of the cleaner ends.",
+    "facts": [
+      "Lost property is put in a numbered bag, entered in a list and handed to the client before the cleaner's shift ends."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "We check waste bags at the quayside to confirm that each kind has been sorted correctly.",
+    "facts": [
+      "Waste is sorted into general waste, paper, glass with cans, and food. Each kind has its own bag color, and bags are tied and labelled before they leave the room."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Any room found to have more than two faults is cleaned again that day.",
+    "facts": [
+      "Under the quality inspection plan, a supervisor inspects every room once a week against a list of twelve points. A room with more than two faults is cleaned again on the same day."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Cloths are washed at 60 degrees after every washroom.",
+    "facts": [
+      "Red cloths are used for toilets and yellow cloths for basins. Cloths are washed at 60 degrees after each washroom."
+    ],
+    "supported": true
+  }
+]

@@ -27,6 +27,13 @@ export function documentTag(sections: Section[], name: 'page' | 'section', attri
   return `<document>\n${body.join('\n')}\n</document>`;
 }
 
+// An answer that skips an item is retried like any other invalid answer.
+function requireAll(wanted: { id: string }[], answered: { id: string }[]) {
+  const got = new Set(answered.map((a) => a.id));
+  const absent = wanted.filter((w) => !got.has(w.id)).map((w) => w.id);
+  if (absent.length > 0) throw new Error(`The answer leaves out ${absent.join(', ')}.`);
+}
+
 export function chunk<T>(items: T[], size: number): T[][] {
   return Array.from({ length: Math.ceil(items.length / size) }, (_, i) => items.slice(i * size, (i + 1) * size));
 }
@@ -126,7 +133,7 @@ export async function matchEvidence({ ask, drops }: Context, extracted: Extracte
     chunk(extracted, ITEMS_PER_BATCH).map(async (batch) => {
       const input = JSON.stringify({ requirements: batch.map(({ id, quote, summary, check }) => ({ id, quote, summary, check })), facts: factList });
       try {
-        const out = await ask({ name: 'match', model: MODELS.work, system: prompt('match'), input, schema: matchSchema });
+        const out = await ask({ name: 'match', model: MODELS.work, system: prompt('match'), input, schema: matchSchema, validate: (value) => requireAll(batch, value.matches) });
         return batch.map((r) => ({ r, m: out.matches.find((m) => m.id === r.id) }));
       } catch (error) {
         if (!(error instanceof CallFailed)) throw error;
@@ -239,7 +246,9 @@ export type Claim = { id: string; claim: string; requirement: string | null; sou
 
 export async function judgeClaims({ ask }: Context, claims: Claim[]): Promise<Map<string, boolean>> {
   const results = await Promise.all(
-    chunk(claims, ITEMS_PER_BATCH).map((batch) => ask({ name: 'judge', model: MODELS.judge, system: prompt('judge'), input: JSON.stringify(batch), schema: judgeSchema })),
+    chunk(claims, ITEMS_PER_BATCH).map((batch) =>
+      ask({ name: 'judge', model: MODELS.judge, system: prompt('judge'), input: JSON.stringify(batch), schema: judgeSchema, validate: (value) => requireAll(batch, value.verdicts) }),
+    ),
   );
   const verdicts = new Map<string, boolean>();
   for (const { id, supported } of results.flatMap((r) => r.verdicts)) verdicts.set(id, supported && (verdicts.get(id) ?? true));

@@ -10,6 +10,13 @@ import { extractFacts, extractRequirements, judgeClaims, matchEvidence, readOver
 // Reads the claims and facts only. The labels stay with the scorer.
 const casesSchema = z.array(z.object({ claim: z.string(), facts: z.array(z.string()) }));
 
+// The app can show a failed step as "ask a person", but such a run must not become a saved result.
+export function refuseIncomplete(drops: Run['drops']) {
+  const failed = drops.filter((d) => d.reason === 'The call failed.');
+  if (failed.length > 0)
+    throw new Error(`Nothing was saved: ${failed.length} calls failed (${[...new Set(failed.map((d) => d.stage))].join(', ')}). Run the same command again to resume from the cache.`);
+}
+
 export async function runPipeline(set: 'dev' | 'holdout', directory: string, ask: Ask, claudeVersion: string): Promise<Run> {
   const startedAt = new Date().toISOString();
   const hashes = { inputHashes: inputHashes(directory), pipelineHash: pipelineHash() };
@@ -36,6 +43,8 @@ export async function runPipeline(set: 'dev' | 'holdout', directory: string, ask
   const cases = casesSchema.parse(JSON.parse(readFileSync(`${directory}/judge-cases.json`, 'utf8')));
   const verdicts = await judgeClaims(context, sentences);
   const caseVerdicts = await judgeClaims(context, cases.map((c, i) => ({ id: String(i), claim: c.claim, requirement: null, sources: c.facts })));
+
+  refuseIncomplete(context.drops);
 
   return runSchema.parse({
     meta: { set, models: MODELS, claudeVersion, startedAt, finishedAt: new Date().toISOString(), ...hashes },

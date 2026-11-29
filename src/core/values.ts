@@ -132,7 +132,7 @@ function toMinor(raw: string, zeros: number): number | null {
 const CODES: Record<string, string> = { '€': 'EUR', '£': 'GBP' };
 
 export function parseMoney(raw: string): Parsed<Money> {
-  const text = normalizeText(raw).replace(/(\d)\s?(?:euros?\b|€(?!\s?\d))/gi, '$1 EUR');
+  const text = normalizeText(raw).replace(/(\d(?:\s?(?:million|thousand|billion|mn|bn|m|k)\b)?)\s?(?:euros?\b|€(?!\s?\d))/gi, '$1 EUR');
   if (BRACKETED_SCALE.test(text)) return { kind: 'ambiguous' };
   const found = new Map<string, Money>();
   let unreadable = false;

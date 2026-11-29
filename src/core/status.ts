@@ -81,6 +81,7 @@ const LOWER_BOUND = /\b(?:on or after|or after|since|after|from|not before|no(?:
 function lowerBound(text: string): { date: string; strict: boolean } | null {
   for (const found of findDates(text).dates) {
     const before = text.slice(0, found.start);
+    if (/^\s*(?:or later|onwards?|or after)\b/i.test(text.slice(found.end))) return { date: found.iso, strict: false };
     if (LOWER_BOUND.test(before)) return { date: found.iso, strict: /\bafter\s*$/i.test(before) && !/\bor after\s*$/i.test(before) };
   }
   return null;
@@ -97,8 +98,12 @@ function checkSince(quote: string, bound: { date: string; strict: boolean }, dea
 
 const UNCOUNTABLE =
   /%|\bpercent\b|\b[A-Za-z]+-?\d|\d[A-Za-z]|\b(?:level|class|grade|type|category|stage|phase|tier|model|ref|annex|page|part|no\.)\s*[:#]?\s*\d|\d\s*(?:years?|months?|weeks?|days?|hours?|minutes?)\b/i;
+// Hedged, partial or future wording is not a total that is held today.
+const NOT_A_TOTAL =
+  /\b(?:one|half|up to|about|around|approximately|roughly|nearly|almost|some|(?:fewer|less) than|plan\w*|will|aim\w*|intend\w*|recruit\w*|hire\w*|can supply|could|may|expect\w*|available to)\b/i;
 const PHRASE_END = new Set(['must', 'shall', 'will', 'are', 'is', 'be', 'to', 'of', 'for', 'on', 'in', 'at', 'with', 'that', 'which', 'who', 'and', 'or', 'used', 'held', 'owned', 'employed', 'required', 'available', 'each', 'per', 'from', 'by']);
 const LEAD_IN = new Set(['of', 'the', 'our', 'its', 'their', 'your']);
+const TIME_UNITS = new Set(['year', 'month', 'week', 'day', 'hour', 'minute']);
 
 // The thing being counted: the last word of the phrase that follows the number, as in "six ladder harnesses".
 function countedThing(requirement: string, count: number): string | null {
@@ -108,8 +113,13 @@ function countedThing(requirement: string, count: number): string | null {
   let next = at + 1;
   while (LEAD_IN.has(words[next])) next++;
   let head: string | null = null;
-  while (next < words.length && /^[a-z]+$/.test(words[next]) && !PHRASE_END.has(words[next])) head = words[next++];
-  return head && (head.length > 3 ? head.replace(/(?:es|s)$/, '') : head);
+  while (next < words.length && /^[a-z]+$/.test(words[next]) && !PHRASE_END.has(words[next])) {
+    // In "cleaners fitted with filters" the thing is the cleaners, not "fitted".
+    if (head && /(?:ed|ing)$/.test(words[next]) && /^(?:in|with|to|for|on|by)$/.test(words[next + 1] ?? '')) break;
+    head = words[next++];
+  }
+  const stem = head && (head.length > 3 ? head.replace(/(?:(?<=ss|ch|sh|x)es|s)$/, '') : head);
+  return stem && !TIME_UNITS.has(stem) ? stem : null;
 }
 
 function statedAsMinimum(requirement: string, count: number): boolean {
@@ -119,15 +129,37 @@ function statedAsMinimum(requirement: string, count: number): boolean {
   return [...text.matchAll(lead), ...text.matchAll(trail)].some((m) => Number(m[1]) === count || numberWords(m[1])[0] === String(count));
 }
 
-// A file may state a quantity as a number. It is read only when the fact holds that one number and names the thing counted.
+// A file may state a quantity as a number. It is read only when the fact holds one number, tied directly to the thing.
 function checkNumber(quote: string, count: number, requirement: string): CheckResult {
   const unreadable = ask('The quoted text does not state one clear number of the thing required.');
   const thing = countedThing(requirement, count);
   let text = quote;
-  for (const found of [...findDates(quote).dates].reverse()) text = `${text.slice(0, found.start)} ${text.slice(found.end)}`;
-  if (!thing || !text.toLowerCase().includes(thing) || UNCOUNTABLE.test(text) || parseMoney(text).kind !== 'none') return unreadable;
-  const numbers = [...(text.replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:\.\d+)?/g) ?? []), ...numberWords(text)].map(Number);
+  for (const found of [...findDates(quote).dates].reverse()) text = `${text.slice(0, found.start)} . ${text.slice(found.end)}`;
+  text = normalizeText(text).replace(/(\d),(?=\d{3})/g, '$1');
+  if (!thing || NOT_A_TOTAL.test(text) || UNCOUNTABLE.test(text) || parseMoney(text).kind !== 'none') return unreadable;
+  const numbers = [...(text.match(/\d+(?:\.\d+)?/g) ?? []), ...numberWords(text)].map(Number);
   if (numbers.length !== 1 || !Number.isInteger(numbers[0])) return unreadable;
+
+  const tokens = text.toLowerCase().match(/[a-z]+|\d+|[^a-z\d\s]/g) ?? [];
+  const at = tokens.findIndex((t) => /^\d+$/.test(t) || numberWords(t).length > 0);
+  const isThing = (t: string | undefined) => t === thing || t === `${thing}s` || t === `${thing}es`;
+  // The word after the thing must not be a further noun, as in "40 cleaner uniforms".
+  const endsPhrase = (t: string | undefined) => t === undefined || !/^[a-z]+$/.test(t) || PHRASE_END.has(t) || /(?:ed|ing)$/.test(t) || t === 'now' || t === 'today' || t === 'as';
+  const plain = (t: string) => /^[a-z]+$/.test(t) && !/^(?:of|in|on|for|with|to|from|by|at|per|and|or|since|during)$/.test(t);
+  const looksLikeYear = numbers[0] >= 1900 && numbers[0] <= 2099 && /^(?:in|since|during|from|of|year|january|february|march|april|may|june|july|august|september|october|november|december)$/.test(tokens[at - 1] ?? '');
+
+  // "9 ladder harnesses": up to three plain words may stand between the number and the thing.
+  let before = false;
+  for (let i = at + 1; i <= at + 4 && i < tokens.length && !before; i++) {
+    if (isThing(tokens[i])) before = endsPhrase(tokens[i + 1]);
+    if (!plain(tokens[i])) break;
+  }
+  // "Ladder harnesses owned: 9": the thing, at most one describing word, a separator, then the number.
+  const separator = /^[:|=\u2013-]$/;
+  const after =
+    separator.test(tokens[at - 1] ?? '') &&
+    (isThing(tokens[at - 2]) || (isThing(tokens[at - 3]) && /(?:ed)$|^total$/.test(tokens[at - 2])));
+  if (looksLikeYear || !(before || after)) return unreadable;
   const reason = `${numbers[0]} stated, at least ${count} needed.`;
   return numbers[0] >= count ? proven(reason) : missing(reason);
 }
@@ -151,7 +183,7 @@ function checkCount(
   const unclear = results.filter((r) => r.status === 'ask').length;
   const limit = bound ? ` dated ${bound.strict ? 'after' : 'on or after'} ${bound.date}` : '';
   // With a single dated item, the comparison itself is the most useful thing to show.
-  if (distinct.length === 1 && count === 1 && bound) return checkSince(distinct[0], bound, deadline);
+  if (distinct.length === 1 && count === 1 && bound && years === null) return checkSince(distinct[0], bound, deadline);
   const reason = `${good} of ${count} needed${limit}.`;
   if (good >= count)
     return places.size >= count ? proven(reason) : ask(`${reason} Some of them come from the same place in a file.`);
@@ -198,7 +230,11 @@ export function confirmCheck(check: Check, requirementQuote: string, deadline: s
     case 'not_older_than':
       return statesYears(requirementQuote, check.years);
     case 'min_count': {
-      const single = check.count === 1 && /\b(?:a|an)\b/i.test(requirementQuote);
+      // "a" or "an" counts as one only when the requirement states no larger number.
+      let rest = requirementQuote;
+      for (const found of [...findDates(requirementQuote).dates].reverse()) rest = `${rest.slice(0, found.start)} ${rest.slice(found.end)}`;
+      rest = rest.replace(/\b(?:last|past|previous)\s+\S+\s+(?:years?|months?)\b/gi, ' ');
+      const single = check.count === 1 && /\b(?:a|an)\b/i.test(requirementQuote) && !statedNumbers(rest).some((n) => n >= 2);
       if (!(states(requirementQuote, check.count) || single)) return false;
       if (check.years !== null && !statesYears(requirementQuote, check.years)) return false;
       // A date or period that the requirement sets may not be left out, or any item would count.

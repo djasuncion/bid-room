@@ -26,6 +26,21 @@ describe('a stated quantity must be tied to the thing counted', () => {
   ])('does not prove %i from: %s / %s', (count, requirement, quote) =>
     expect(status({ type: 'min_number', count }, quote, requirement)).toBe('ask'));
   it.each([
+    'Fleet schedule: Vans - 2026', 'Vans: 2025', 'Our 2026 vans.', '2026 Vans',
+    'We fitted 6 van-mounted pressure washers.', 'We hold 40 van cleaning kits.', 'We completed 12 van servicing visits.', "We replaced 9 vans' tyres.",
+    'We have 8 sites needing vans.', 'We have 15 drivers who share vans.',
+    'Vans required: 6', 'Vans needed: 6', 'Vans ordered: 6', 'Vans retired: 5', 'We do not run 15 vans.', 'We are looking for 15 vans.',
+  ])('does not prove four vans from: %s', (quote) =>
+    expect(status({ type: 'min_number', count: 4 }, quote, 'The bidder must run at least four vans.')).toBe('ask'));
+  it.each([
+    'We issued 40 cleaner training records.', "We bought 30 cleaners' uniforms.", 'We have 30 cleaner-hours spare.',
+    'We have 15 managers who supervise cleaners.', 'We serve 14 schools needing cleaners.', 'We are seeking 15 cleaners.', 'We need 15 cleaners.',
+  ])('does not prove twelve cleaners from: %s', (quote) =>
+    expect(status({ type: 'min_number', count: 12 }, quote, 'The bidder must employ at least 12 cleaners.')).toBe('ask'));
+  it.each([
+    'We own 6 vans.', 'We run a fleet of 6 liveried vans.', 'Number of vans: 6', 'We have 6 vans, all insured.', 'We own 6 small panel vans.', 'Total vans: 6',
+  ])('still reads: %s', (quote) => expect(status({ type: 'min_number', count: 4 }, quote, 'The bidder must run at least four vans.')).toBe('proven'));
+  it.each([
     [4, 'The bidder must run at least four vans.', 'Vans in use: 6', 'ask'],
     [4, 'The bidder must run at least four vans.', 'We run 6 electric vans.', 'proven'],
     [4, 'The bidder must run at least four vans.', 'Vans owned: 6', 'proven'],

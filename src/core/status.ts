@@ -100,7 +100,7 @@ const UNCOUNTABLE =
   /%|\bpercent\b|\b[A-Za-z]+-?\d|\d[A-Za-z]|\b(?:level|class|grade|type|category|stage|phase|tier|model|ref|annex|page|part|no\.)\s*[:#]?\s*\d|\d\s*(?:years?|months?|weeks?|days?|hours?|minutes?)\b/i;
 // Hedged, partial or future wording is not a total that is held today.
 const NOT_A_TOTAL =
-  /\b(?:one|half|up to|about|around|approximately|roughly|nearly|almost|some|(?:fewer|less) than|plan\w*|will|aim\w*|intend\w*|recruit\w*|hire\w*|can supply|could|may|expect\w*|available to)\b/i;
+  /\b(?:one|half|up to|about|around|approximately|roughly|nearly|almost|some|(?:fewer|less) than|plan\w*|will|aim\w*|intend\w*|recruit\w*|hire\w*|can supply|could|may|expect\w*|available to|not|need\w*|requir\w*|seek\w*|looking for|order\w*|vacanc\w*)\b/i;
 const PHRASE_END = new Set(['must', 'shall', 'will', 'are', 'is', 'be', 'to', 'of', 'for', 'on', 'in', 'at', 'with', 'that', 'which', 'who', 'and', 'or', 'used', 'held', 'owned', 'employed', 'required', 'available', 'each', 'per', 'from', 'by']);
 const LEAD_IN = new Set(['of', 'the', 'our', 'its', 'their', 'your']);
 const TIME_UNITS = new Set(['year', 'month', 'week', 'day', 'hour', 'minute']);
@@ -144,22 +144,24 @@ function checkNumber(quote: string, count: number, requirement: string): CheckRe
   const at = tokens.findIndex((t) => /^\d+$/.test(t) || numberWords(t).length > 0);
   const isThing = (t: string | undefined) => t === thing || t === `${thing}s` || t === `${thing}es`;
   // The word after the thing must not be a further noun, as in "40 cleaner uniforms".
-  const endsPhrase = (t: string | undefined) => t === undefined || !/^[a-z]+$/.test(t) || PHRASE_END.has(t) || /(?:ed|ing)$/.test(t) || t === 'now' || t === 'today' || t === 'as';
-  const plain = (t: string) => /^[a-z]+$/.test(t) && !/^(?:of|in|on|for|with|to|from|by|at|per|and|or|since|during)$/.test(t);
+  const stops = (t: string | undefined) => t === undefined || /^[.,;()|]$/.test(t) || PHRASE_END.has(t) || t === 'now' || t === 'today' || t === 'as';
+  const endsPhrase = (i: number) => stops(tokens[i]) || (/(?:ed|ing)$/.test(tokens[i]) && stops(tokens[i + 1]));
+  const plain = (t: string) =>
+    /^[a-z]+$/.test(t) && !/^(?:of|in|on|for|with|to|from|by|at|per|and|or|since|during)$/.test(t) && !PHRASE_END.has(t) && !/(?:s|ing)$/.test(t);
   const looksLikeYear = numbers[0] >= 1900 && numbers[0] <= 2099 && /^(?:in|since|during|from|of|year|january|february|march|april|may|june|july|august|september|october|november|december)$/.test(tokens[at - 1] ?? '');
 
   // "9 ladder harnesses": up to three plain words may stand between the number and the thing.
   let before = false;
   for (let i = at + 1; i <= at + 4 && i < tokens.length && !before; i++) {
-    if (isThing(tokens[i])) before = endsPhrase(tokens[i + 1]);
+    if (isThing(tokens[i])) before = endsPhrase(i + 1);
     if (!plain(tokens[i])) break;
   }
   // "Ladder harnesses owned: 9": the thing, at most one describing word, a separator, then the number.
   const separator = /^[:|=\u2013-]$/;
   const after =
     separator.test(tokens[at - 1] ?? '') &&
-    (isThing(tokens[at - 2]) || (isThing(tokens[at - 3]) && /(?:ed)$|^total$/.test(tokens[at - 2])));
-  if (looksLikeYear || !(before || after)) return unreadable;
+    (isThing(tokens[at - 2]) || (isThing(tokens[at - 3]) && /^(?:owned|held|employed|operated|registered|total)$/.test(tokens[at - 2])));
+  if (looksLikeYear || !(before || after) || (numbers[0] >= 1900 && numbers[0] <= 2099)) return unreadable;
   const reason = `${numbers[0]} stated, at least ${count} needed.`;
   return numbers[0] >= count ? proven(reason) : missing(reason);
 }

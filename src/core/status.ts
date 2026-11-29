@@ -235,7 +235,8 @@ export function confirmCheck(check: Check, requirementQuote: string, deadline: s
       // "a" or "an" counts as one only when the requirement states no larger number.
       let rest = requirementQuote;
       for (const found of [...findDates(requirementQuote).dates].reverse()) rest = `${rest.slice(0, found.start)} ${rest.slice(found.end)}`;
-      rest = rest.replace(/\b(?:last|past|previous)\s+\S+\s+(?:years?|months?)\b/gi, ' ');
+      // A number of years or months is a period, not a number of items.
+      rest = rest.replace(/\S+\s+(?:calendar\s+)?(?:years?|months?)\b/gi, ' ');
       const single = check.count === 1 && /\b(?:a|an)\b/i.test(requirementQuote) && !statedNumbers(rest).some((n) => n >= 2);
       if (!(states(requirementQuote, check.count) || single)) return false;
       if (check.years !== null && !statesYears(requirementQuote, check.years)) return false;

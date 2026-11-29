@@ -58,6 +58,16 @@ describe('"a" or "an" cannot hide a larger number', () => {
     'Provide references from three clients in a similar sector.',
     'Provide a list of at least five reference sites.',
   ])('rejects one item for: %s', (requirement) => expect(confirmCheck(one, requirement, D)).toBe(false));
+  it.each([
+    'Show a clinic contract completed no more than three years before the closing date.',
+    'Show a clinic contract completed within the last 3 calendar years.',
+    'A clinic contract no older than 36 months must be shown.',
+  ])('does not read a period as a count: %s', (requirement) => {
+    const years = 3;
+    expect(confirmCheck({ type: 'min_count', count: 1, years }, requirement, D)).toBe(true);
+  });
+  it('still sees a count beside a period', () =>
+    expect(confirmCheck({ type: 'min_count', count: 1, years: 3 }, 'Show a list of at least two contracts from the last 3 years.', D)).toBe(false));
   it('still accepts a single item', () =>
     expect(confirmCheck({ type: 'min_count', count: 1, years: 3 }, 'Show a contract completed within the last 3 years.', D)).toBe(true));
 });

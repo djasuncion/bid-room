@@ -6,8 +6,8 @@
    "judge": "claude-sonnet-5-5"
   },
   "claudeVersion": "2.1.332 (Claude Code)",
-  "startedAt": "2026-11-29T09:27:16.408Z",
-  "finishedAt": "2026-11-29T09:29:30.705Z",
+  "startedAt": "2026-11-29T09:37:37.212Z",
+  "finishedAt": "2026-11-29T09:38:29.029Z",
   "inputHashes": {
    "tender.pdf": "24cff2c10d80f58b09c1ba9776d3b38ba612b3aa5db5211d73b4a7b7dd558e68",
    "company/01-registration.pdf": "2ed6f5aee690b9e7882fe0460629006803fc00c8a085c493499e621e69fcd79c",
@@ -23,7 +23,7 @@
    "company/11-supplier-letter.docx": "3b0c8049dcc9d864bf64506661b42e3cc9ca9e0f45387078ec88e67af5986607",
    "company/12-equipment.docx": "657c355071eaf7734a87a4d7a1abecf1cbc75c5c872c2b0333944226e9da5b18"
   },
-  "pipelineHash": "6f9dc7faa3c058c6090b00e167d6e73090c2bb5353162b0ff5a93daef89df6f5"
+  "pipelineHash": "d04fe6b77186c4f74f0f289968816d941d51af916f5ce7bf6c8befa576d19c78"
  },
  "deadline": "2027-06-15T17:00:00+01:00",
  "facts": [
@@ -684,7 +684,7 @@
    "id": "r1",
    "page": 8,
    "quote": "The tenderer must provide a current certificate of business registration that is\nvalid on the closing date.",
-   "summary": "The tenderer must provide a current certificate of business registration that is valid on the closing date.",
+   "summary": "The tenderer must provide a current certificate of business registration valid on the closing date.",
    "check": {
     "type": "valid_on",
     "onQuote": null
@@ -748,12 +748,12 @@
    "quote": "A change of manager after\naward needs the agreement of the contract officer",
    "summary": "After award, the supplier must obtain the contract officer's agreement before changing the manager.",
    "check": {
-    "type": "manual"
+    "type": "document_present"
    },
    "evidence": [],
    "conflict": false,
-   "status": "ask",
-   "reason": "This needs a person to decide."
+   "status": "missing",
+   "reason": "No proof found in the company files."
   },
   {
    "id": "r6",
@@ -883,9 +883,7 @@
    "check": {
     "type": "manual"
    },
-   "evidence": [
-    "f3"
-   ],
+   "evidence": [],
    "conflict": false,
    "status": "ask",
    "reason": "This needs a person to decide."
@@ -924,22 +922,9 @@
   },
   {
    "id": "r17",
-   "page": 16,
-   "quote": "The\nauditor shall be told in advance that such a call might come.",
-   "summary": "The auditor must be told in advance that the evaluators might telephone.",
-   "check": {
-    "type": "document_present"
-   },
-   "evidence": [],
-   "conflict": false,
-   "status": "missing",
-   "reason": "No proof found in the company files."
-  },
-  {
-   "id": "r18",
    "page": 17,
    "quote": "Public liability insurance of at least USD 5,000,000 for any one event is required.",
-   "summary": "Public liability insurance must be at least USD 5,000,000 for any one event.",
+   "summary": "Public liability insurance must cover at least USD 5,000,000 for any one event.",
    "check": {
     "type": "min_amount",
     "thresholdQuote": "at least USD 5,000,000"
@@ -952,10 +937,10 @@
    "reason": "USD 5,000,000.00 against a minimum of USD 5,000,000.00."
   },
   {
-   "id": "r19",
+   "id": "r18",
    "page": 17,
    "quote": "The public liability policy must be valid on the contract start date of 1\nSeptember 2027.",
-   "summary": "The public liability policy must be valid on the contract start date of 1 September 2027.",
+   "summary": "The public liability policy must be valid on the contract start date, 1 September 2027.",
    "check": {
     "type": "valid_on",
     "onQuote": "1\nSeptember 2027"
@@ -968,10 +953,10 @@
    "reason": "Valid until 2028-07-31, needed on 2027-09-01."
   },
   {
-   "id": "r20",
+   "id": "r19",
    "page": 18,
    "quote": "The tenderer must hold employer liability insurance of at least USD 1,000,000 for\nany one event.",
-   "summary": "The tenderer must hold employer liability insurance of at least USD 1,000,000 for any one event.",
+   "summary": "Employer liability insurance must cover at least USD 1,000,000 for any one event.",
    "check": {
     "type": "min_amount",
     "thresholdQuote": "at least USD 1,000,000"
@@ -984,10 +969,10 @@
    "reason": "USD 2,000,000.00 against a minimum of USD 1,000,000.00."
   },
   {
-   "id": "r21",
+   "id": "r20",
    "page": 18,
    "quote": "The employer liability policy must be valid on the contract start date of 1\nSeptember 2027.",
-   "summary": "The employer liability policy must be valid on the contract start date of 1 September 2027.",
+   "summary": "The employer liability policy must be valid on the contract start date, 1 September 2027.",
    "check": {
     "type": "valid_on",
     "onQuote": "1\nSeptember 2027"
@@ -1000,10 +985,10 @@
    "reason": "Valid until 2028-07-31, needed on 2027-09-01."
   },
   {
-   "id": "r22",
+   "id": "r21",
    "page": 19,
    "quote": "Property damage insurance must be at least USD 500,000 for any one event.",
-   "summary": "Property damage insurance must be at least USD 500,000 for any one event.",
+   "summary": "Property damage insurance must cover at least USD 500,000 for any one event.",
    "check": {
     "type": "min_amount",
     "thresholdQuote": "at least USD 500,000"
@@ -1016,7 +1001,7 @@
    "reason": "USD 250,000.00 against a minimum of USD 500,000.00."
   },
   {
-   "id": "r23",
+   "id": "r22",
    "page": 19,
    "quote": "Key loss cover must be at least USD 50,000 for any one event.",
    "summary": "Key loss cover must be at least USD 50,000 for any one event.",
@@ -1032,7 +1017,7 @@
    "reason": "USD 60,000.00 against a minimum of USD 50,000.00."
   },
   {
-   "id": "r24",
+   "id": "r23",
    "page": 19,
    "quote": "Cover for damage to boats of at least €500,000 for any one event is required.",
    "summary": "Cover for damage to boats must be at least €500,000 for any one event.",
@@ -1048,7 +1033,7 @@
    "reason": "EUR 750,000.00 against a minimum of EUR 500,000.00."
   },
   {
-   "id": "r25",
+   "id": "r24",
    "page": 19,
    "quote": "Cover for environmental clean-up of at least €1,000,000 for any one event is also\nrequired.",
    "summary": "Cover for environmental clean-up must be at least €1,000,000 for any one event.",
@@ -1064,10 +1049,10 @@
    "reason": "EUR 600,000.00 against a minimum of EUR 1,000,000.00."
   },
   {
-   "id": "r26",
+   "id": "r25",
    "page": 20,
    "quote": "The Office expects to find a reference letter from the tenderer's bank.",
-   "summary": "The tender must include a reference letter from the tenderer's bank.",
+   "summary": "The tenderer must provide a reference letter from its bank.",
    "check": {
     "type": "document_present"
    },
@@ -1077,7 +1062,7 @@
    "reason": "No proof found in the company files."
   },
   {
-   "id": "r27",
+   "id": "r26",
    "page": 21,
    "quote": "The tenderer must show a school cleaning contract completed no more than\nthree years before the closing date.",
    "summary": "Show a school cleaning contract completed within three years before the closing date.",
@@ -1091,11 +1076,11 @@
     "f50"
    ],
    "conflict": false,
-   "status": "proven",
-   "reason": "1 of 1 needed."
+   "status": "ask",
+   "reason": "The requirement does not clearly state the figure or date to compare with."
   },
   {
-   "id": "r28",
+   "id": "r27",
    "page": 21,
    "quote": "The tenderer must show a clinic cleaning contract completed no more than\nthree years before the closing date.",
    "summary": "Show a clinic cleaning contract completed within three years before the closing date.",
@@ -1109,11 +1094,11 @@
     "f51"
    ],
    "conflict": false,
-   "status": "missing",
-   "reason": "0 of 1 needed."
+   "status": "ask",
+   "reason": "The requirement does not clearly state the figure or date to compare with."
   },
   {
-   "id": "r29",
+   "id": "r28",
    "page": 22,
    "quote": "The tenderer must show at least three daily cleaning contracts completed within\nthe last three years.",
    "summary": "Show at least three daily cleaning contracts completed within the last three years.",
@@ -1132,7 +1117,7 @@
    "reason": "2 of 3 needed."
   },
   {
-   "id": "r30",
+   "id": "r29",
    "page": 22,
    "quote": "At least one contract for external stone cleaning that ended on or after 1 March\n2023 must be shown.",
    "summary": "Show at least one external stone cleaning contract that ended on or after 1 March 2023.",
@@ -1150,7 +1135,7 @@
    "reason": "Dated 2024-04-12, needed on or after 2023-03-01."
   },
   {
-   "id": "r31",
+   "id": "r30",
    "page": 22,
    "quote": "At least one museum cleaning contract that ended on or after 1 January 2024\nmust be shown.",
    "summary": "Show at least one museum cleaning contract that ended on or after 1 January 2024.",
@@ -1168,37 +1153,37 @@
    "reason": "Dated 2022-05-18, needed on or after 2024-01-01."
   },
   {
-   "id": "r32",
+   "id": "r31",
    "page": 22,
    "quote": "A signed reference from a library customer must be provided.",
    "summary": "Provide a signed reference from a library customer.",
    "check": {
-    "type": "manual"
+    "type": "document_present"
    },
    "evidence": [
     "f55"
    ],
    "conflict": false,
-   "status": "ask",
-   "reason": "This needs a person to decide."
+   "status": "proven",
+   "reason": "Found in the company files."
   },
   {
-   "id": "r33",
+   "id": "r32",
    "page": 22,
    "quote": "A signed reference from a school customer must be provided.",
    "summary": "Provide a signed reference from a school customer.",
    "check": {
-    "type": "manual"
+    "type": "document_present"
    },
    "evidence": [
     "f56"
    ],
    "conflict": false,
-   "status": "ask",
-   "reason": "This needs a person to decide."
+   "status": "proven",
+   "reason": "Found in the company files."
   },
   {
-   "id": "r34",
+   "id": "r33",
    "page": 23,
    "quote": "The tenderer must state the average inspection score achieved on a past\ncontract.",
    "summary": "State the average inspection score achieved on a past contract.",
@@ -1213,7 +1198,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r35",
+   "id": "r34",
    "page": 24,
    "quote": "The tenderer must state how many cleaning staff it employs.",
    "summary": "State the number of cleaning staff employed.",
@@ -1228,7 +1213,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r36",
+   "id": "r35",
    "page": 24,
    "quote": "The tenderer must state how many site supervisors it employs.",
    "summary": "State the number of site supervisors employed.",
@@ -1243,10 +1228,10 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r37",
+   "id": "r36",
    "page": 24,
    "quote": "All site supervisors must hold a supervisor qualification at level 3.",
-   "summary": "Every site supervisor must hold a level 3 supervisor qualification.",
+   "summary": "All site supervisors hold a level 3 supervisor qualification.",
    "check": {
     "type": "document_present"
    },
@@ -1258,7 +1243,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r38",
+   "id": "r37",
    "page": 24,
    "quote": "The tenderer must have at least six trained window cleaners.",
    "summary": "Have at least six trained window cleaners.",
@@ -1274,7 +1259,7 @@
    "reason": "9 stated, at least 6 needed."
   },
   {
-   "id": "r39",
+   "id": "r38",
    "page": 24,
    "quote": "The tenderer must own at least five battery vacuum cleaners.",
    "summary": "Own at least five battery vacuum cleaners.",
@@ -1290,10 +1275,25 @@
    "reason": "3 stated, at least 5 needed."
   },
   {
+   "id": "r39",
+   "page": 25,
+   "quote": "every cleaner must pass an identity check",
+   "summary": "Every cleaner passes an identity check before the first shift.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f37"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
    "id": "r40",
    "page": 25,
-   "quote": "Before the first shift, every cleaner must pass an identity check",
-   "summary": "Every cleaner must pass an identity check before the first shift.",
+   "quote": "every cleaner must pass an identity check and a criminal\nrecord check.",
+   "summary": "Every cleaner passes a criminal record check before the first shift.",
    "check": {
     "type": "document_present"
    },
@@ -1306,21 +1306,6 @@
   },
   {
    "id": "r41",
-   "page": 25,
-   "quote": "every cleaner must pass an identity check and a criminal\nrecord check.",
-   "summary": "Every cleaner must pass a criminal record check before the first shift.",
-   "check": {
-    "type": "document_present"
-   },
-   "evidence": [
-    "f37"
-   ],
-   "conflict": false,
-   "status": "proven",
-   "reason": "Found in the company files."
-  },
-  {
-   "id": "r42",
    "page": 26,
    "quote": "All cleaning staff must have completed induction training.",
    "summary": "All cleaning staff must have completed induction training.",
@@ -1335,7 +1320,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r43",
+   "id": "r42",
    "page": 26,
    "quote": "All cleaning staff must have completed manual handling training.",
    "summary": "All cleaning staff must have completed manual handling training.",
@@ -1350,7 +1335,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r44",
+   "id": "r43",
    "page": 26,
    "quote": "Only companies with members of staff who hold a first aid certificate can be\nconsidered.",
    "summary": "The bidder must have members of staff who hold a first aid certificate.",
@@ -1365,7 +1350,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r45",
+   "id": "r44",
    "page": 27,
    "quote": "The site team must hold a fire warden certificate that is valid on 1 September\n2027.",
    "summary": "The site team must hold a fire warden certificate valid on 1 September 2027.",
@@ -1381,7 +1366,7 @@
    "reason": "Expires 2027-08-30, 2 days before 2027-09-01."
   },
   {
-   "id": "r46",
+   "id": "r45",
    "page": 27,
    "quote": "The site team must hold a safeguarding training certificate that is valid on 1\nSeptember 2027.",
    "summary": "The site team must hold a safeguarding training certificate valid on 1 September 2027.",
@@ -1397,7 +1382,7 @@
    "reason": "Valid until 2028-03-31, needed on 2027-09-01."
   },
   {
-   "id": "r47",
+   "id": "r46",
    "page": 28,
    "quote": "Daily cleaning must take place between 18:00 and 22:00 on working days.",
    "summary": "Daily cleaning must be done between 18:00 and 22:00 on working days.",
@@ -1412,37 +1397,22 @@
    "reason": "Found in the company files."
   },
   {
+   "id": "r47",
+   "page": 29,
+   "quote": "Washrooms must be checked and signed off at least three times a day.",
+   "summary": "Washrooms must be checked and signed off at least three times a day.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f62"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
    "id": "r48",
-   "page": 29,
-   "quote": "Washrooms must be checked",
-   "summary": "Washrooms must be checked at least three times a day.",
-   "check": {
-    "type": "document_present"
-   },
-   "evidence": [
-    "f62"
-   ],
-   "conflict": false,
-   "status": "proven",
-   "reason": "Found in the company files."
-  },
-  {
-   "id": "r49",
-   "page": 29,
-   "quote": "signed off at least three times a day",
-   "summary": "Washrooms must be signed off at least three times a day.",
-   "check": {
-    "type": "document_present"
-   },
-   "evidence": [
-    "f62"
-   ],
-   "conflict": false,
-   "status": "proven",
-   "reason": "Found in the company files."
-  },
-  {
-   "id": "r50",
    "page": 29,
    "quote": "Colour coded equipment must be used to keep washrooms, kitchens and offices\nseparate.",
    "summary": "Colour coded equipment must be used to keep washrooms, kitchens and offices separate.",
@@ -1457,7 +1427,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r51",
+   "id": "r49",
    "page": 30,
    "quote": "Spills must be attended within 30 minutes of a call during opening hours.",
    "summary": "Spills must be attended within 30 minutes of a call during opening hours.",
@@ -1472,10 +1442,10 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r52",
+   "id": "r50",
    "page": 30,
    "quote": "Calls from building staff are to be answered 24 hours a day on a customer\ntelephone line.",
-   "summary": "The contractor must answer calls from building staff 24 hours a day on a customer telephone line.",
+   "summary": "The bidder must answer calls from building staff 24 hours a day on a customer telephone line.",
    "check": {
     "type": "document_present"
    },
@@ -1487,10 +1457,10 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r53",
+   "id": "r51",
    "page": 31,
    "quote": "High level dusting must be done at least every quarter.",
-   "summary": "High level dusting must be carried out at least once every quarter.",
+   "summary": "High level dusting must be done at least once every quarter.",
    "check": {
     "type": "document_present"
    },
@@ -1502,7 +1472,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r54",
+   "id": "r52",
    "page": 31,
    "quote": "Carpets must be deep cleaned at least twice a year.",
    "summary": "Carpets must be deep cleaned at least twice a year.",
@@ -1517,7 +1487,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r55",
+   "id": "r53",
    "page": 31,
    "quote": "Floor machines must be tested electrically every year.",
    "summary": "Floor machines must be electrically tested every year.",
@@ -1532,7 +1502,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r56",
+   "id": "r54",
    "page": 32,
    "quote": "Cleaning staff are to wear a uniform at all times",
    "summary": "Cleaning staff must wear a uniform at all times.",
@@ -1547,9 +1517,9 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r57",
+   "id": "r55",
    "page": 32,
-   "quote": "together with a photo identity\nbadge",
+   "quote": "together with a photo identity\nbadge.",
    "summary": "Cleaning staff must wear a photo identity badge at all times.",
    "check": {
     "type": "document_present"
@@ -1562,7 +1532,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r58",
+   "id": "r56",
    "page": 33,
    "quote": "The supplier must meet the Office once a month to review performance.",
    "summary": "The supplier must meet the Office monthly to review performance.",
@@ -1577,7 +1547,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r59",
+   "id": "r57",
    "page": 33,
    "quote": "Complaints must be answered within 4 working hours.",
    "summary": "Complaints must be answered within 4 working hours.",
@@ -1592,7 +1562,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r60",
+   "id": "r58",
    "page": 34,
    "quote": "A written risk assessment must be prepared for each building before work\nstarts.",
    "summary": "A written risk assessment must be prepared for each building before work starts.",
@@ -1607,10 +1577,10 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r61",
+   "id": "r59",
    "page": 34,
-   "quote": "No chemical may be brought to a building without its safety data sheet",
-   "summary": "Every chemical brought to a building must come with its safety data sheet.",
+   "quote": "No chemical may be brought to a building without its safety data sheet, which\nstays on site.",
+   "summary": "Every chemical brought to a building must have its safety data sheet, kept on site.",
    "check": {
     "type": "document_present"
    },
@@ -1622,22 +1592,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r62",
-   "page": 34,
-   "quote": "its safety data sheet, which\nstays on site.",
-   "summary": "The safety data sheet of each chemical must stay on site.",
-   "check": {
-    "type": "document_present"
-   },
-   "evidence": [
-    "f66"
-   ],
-   "conflict": false,
-   "status": "proven",
-   "reason": "Found in the company files."
-  },
-  {
-   "id": "r63",
+   "id": "r60",
    "page": 34,
    "quote": "Accidents must be reported to the Office within 24 hours.",
    "summary": "Accidents must be reported to the Office within 24 hours.",
@@ -1652,7 +1607,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r64",
+   "id": "r61",
    "page": 35,
    "quote": "Paper products must contain at least 80 percent recycled fibre.",
    "summary": "Paper products must contain at least 80 percent recycled fibre.",
@@ -1667,7 +1622,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r65",
+   "id": "r62",
    "page": 35,
    "quote": "Waste must be separated into paper, plastic, glass, food and general waste.",
    "summary": "Waste must be separated into paper, plastic, glass, food and general waste.",
@@ -1682,7 +1637,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r66",
+   "id": "r63",
    "page": 35,
    "quote": "Any tenderer that removes waste from a building must hold a waste carrier licence.",
    "summary": "A tenderer that removes waste from a building must hold a waste carrier licence.",
@@ -1695,7 +1650,7 @@
    "reason": "No proof found in the company files."
   },
   {
-   "id": "r67",
+   "id": "r64",
    "page": 36,
    "quote": "The tenderer must have a continuity plan that is tested every year.",
    "summary": "The tenderer must have a continuity plan that is tested every year.",
@@ -1710,10 +1665,10 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r68",
+   "id": "r65",
    "page": 36,
    "quote": "The tenderer must provide relief cleaners who cover absence on the same day.",
-   "summary": "The tenderer must provide relief cleaners who cover absences on the same day.",
+   "summary": "The tenderer must provide relief cleaners who cover absence on the same day.",
    "check": {
     "type": "document_present"
    },
@@ -1725,7 +1680,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r69",
+   "id": "r66",
    "page": 37,
    "quote": "The tenderer must provide a mobilisation plan for the weeks before the start\ndate.",
    "summary": "The tenderer must provide a mobilisation plan for the weeks before the start date.",
@@ -1740,10 +1695,10 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r70",
+   "id": "r67",
    "page": 37,
-   "quote": "Keys must be logged",
-   "summary": "Keys must be logged.",
+   "quote": "Keys must be logged and stored in a locked cabinet.",
+   "summary": "Keys must be logged and kept in a locked cabinet.",
    "check": {
     "type": "document_present"
    },
@@ -1755,22 +1710,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r71",
-   "page": 37,
-   "quote": "stored in a locked cabinet",
-   "summary": "Keys must be stored in a locked cabinet.",
-   "check": {
-    "type": "document_present"
-   },
-   "evidence": [
-    "f74"
-   ],
-   "conflict": false,
-   "status": "proven",
-   "reason": "Found in the company files."
-  },
-  {
-   "id": "r72",
+   "id": "r68",
    "page": 38,
    "quote": "The tenderer must provide a signed letter from its supplier of washroom paper\nand soap.",
    "summary": "The tenderer must provide a signed letter from its supplier of washroom paper and soap.",
@@ -1783,23 +1723,25 @@
    "reason": "No proof found in the company files."
   },
   {
-   "id": "r73",
+   "id": "r69",
    "page": 38,
    "quote": "Tenders will include a description of how the company supports the local area.",
    "summary": "The tender must include a description of how the company supports the local area.",
    "check": {
     "type": "document_present"
    },
-   "evidence": [],
+   "evidence": [
+    "f45"
+   ],
    "conflict": false,
-   "status": "missing",
-   "reason": "No proof found in the company files."
+   "status": "proven",
+   "reason": "Found in the company files."
   },
   {
-   "id": "r74",
+   "id": "r70",
    "page": 39,
    "quote": "The yearly total for routine daily cleaning, window cleaning and specialist floor\ncare must not exceed USD 480,000.00.",
-   "summary": "The yearly total for routine daily cleaning, window cleaning and specialist floor care must not exceed USD 480,000.00.",
+   "summary": "The yearly total for daily cleaning, window cleaning and specialist floor care must not exceed USD 480,000.00.",
    "check": {
     "type": "price_total_max",
     "thresholdQuote": "must not exceed USD 480,000.00"
@@ -1814,7 +1756,7 @@
    "reason": "USD 486,400.00 against a ceiling of USD 480,000.00."
   },
   {
-   "id": "r75",
+   "id": "r71",
    "page": 40,
    "quote": "The yearly total for washroom paper, soap and sanitiser must not exceed USD\n40,000.00.",
    "summary": "The yearly total for washroom paper, soap and sanitiser must not exceed USD 40,000.00.",
@@ -1831,7 +1773,7 @@
    "reason": "USD 39,960.00 against a ceiling of USD 40,000.00."
   },
   {
-   "id": "r76",
+   "id": "r72",
    "page": 40,
    "quote": "It is a condition that prices stay fixed for at least the first 24 months.",
    "summary": "Prices must stay fixed for at least the first 24 months.",
@@ -1846,7 +1788,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r77",
+   "id": "r73",
    "page": 41,
    "quote": "The tenderer must state a price per hour for emergency call-out.",
    "summary": "The tenderer must state an hourly price for emergency call-out.",
@@ -1861,7 +1803,7 @@
    "reason": "Found in the company files."
   },
   {
-   "id": "r78",
+   "id": "r74",
    "page": 47,
    "quote": "The tenderer must hold a chemical handling safety certificate that is still valid\non the closing date.",
    "summary": "The tenderer must hold a chemical handling safety certificate that is valid on the closing date.",
@@ -1877,9 +1819,9 @@
    "reason": "Expires 2027-06-01, 14 days before 2027-06-15."
   },
   {
-   "id": "r79",
+   "id": "r75",
    "page": 48,
-   "quote": "the tenderer must hold a valid commercial cleaning trade\npermit on the closing date",
+   "quote": "the tenderer must hold a valid commercial cleaning trade\npermit on the closing date as set out in Part C.",
    "summary": "The tenderer must hold a commercial cleaning trade permit that is valid on the closing date.",
    "check": {
     "type": "valid_on",
@@ -1940,7 +1882,7 @@
   },
   {
    "requirementId": "r5",
-   "placeholder": "No answer: a person needs to decide.",
+   "placeholder": "No answer: the proof is missing.",
    "sentences": []
   },
   {
@@ -2072,8 +2014,16 @@
   },
   {
    "requirementId": "r17",
-   "placeholder": "No answer: the proof is missing.",
-   "sentences": []
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r17.1",
+     "text": "Our public liability limit is USD 5,000,000 for any one event.",
+     "factIds": [
+      "f13"
+     ]
+    }
+   ]
   },
   {
    "requirementId": "r18",
@@ -2081,9 +2031,9 @@
    "sentences": [
     {
      "id": "r18.1",
-     "text": "Our public liability limit is USD 5,000,000 for any one event.",
+     "text": "Our public liability policy is valid until 31 July 2028.",
      "factIds": [
-      "f13"
+      "f14"
      ]
     }
    ]
@@ -2094,9 +2044,9 @@
    "sentences": [
     {
      "id": "r19.1",
-     "text": "Our public liability policy is valid until 31 July 2028.",
+     "text": "Our employer liability limit is USD 2,000,000 for any one event.",
      "factIds": [
-      "f14"
+      "f15"
      ]
     }
    ]
@@ -2107,19 +2057,6 @@
    "sentences": [
     {
      "id": "r20.1",
-     "text": "Our employer liability limit is USD 2,000,000 for any one event.",
-     "factIds": [
-      "f15"
-     ]
-    }
-   ]
-  },
-  {
-   "requirementId": "r21",
-   "placeholder": null,
-   "sentences": [
-    {
-     "id": "r21.1",
      "text": "Our employer liability policy is valid until 31 July 2028.",
      "factIds": [
       "f16"
@@ -2128,16 +2065,16 @@
    ]
   },
   {
-   "requirementId": "r22",
+   "requirementId": "r21",
    "placeholder": "No answer: the proof is missing.",
    "sentences": []
   },
   {
-   "requirementId": "r23",
+   "requirementId": "r22",
    "placeholder": null,
    "sentences": [
     {
-     "id": "r23.1",
+     "id": "r22.1",
      "text": "Our key loss cover limit is USD 60,000 for any one event.",
      "factIds": [
       "f19"
@@ -2146,11 +2083,11 @@
    ]
   },
   {
-   "requirementId": "r24",
+   "requirementId": "r23",
    "placeholder": null,
    "sentences": [
     {
-     "id": "r24.1",
+     "id": "r23.1",
      "text": "Our damage to boats limit is EUR 750,000 for any one event.",
      "factIds": [
       "f20"
@@ -2159,34 +2096,24 @@
    ]
   },
   {
+   "requirementId": "r24",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
    "requirementId": "r25",
    "placeholder": "No answer: the proof is missing.",
    "sentences": []
   },
   {
    "requirementId": "r26",
-   "placeholder": "No answer: the proof is missing.",
+   "placeholder": "No answer: a person needs to decide.",
    "sentences": []
   },
   {
    "requirementId": "r27",
-   "placeholder": null,
-   "sentences": [
-    {
-     "id": "r27.1",
-     "text": "We present our contract for the Northgate School campus, daily cleaning of 12,100 square metres.",
-     "factIds": [
-      "f50"
-     ]
-    },
-    {
-     "id": "r27.2",
-     "text": "We record this contract as completed on 19 June 2024.",
-     "factIds": [
-      "f50"
-     ]
-    }
-   ]
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
   },
   {
    "requirementId": "r28",
@@ -2195,16 +2122,11 @@
   },
   {
    "requirementId": "r29",
-   "placeholder": "No answer: the proof is missing.",
-   "sentences": []
-  },
-  {
-   "requirementId": "r30",
    "placeholder": null,
    "sentences": [
     {
-     "id": "r30.1",
-     "text": "We present our contract for the Old Mint arcade, external stone cleaning, completed on 12 April 2024.",
+     "id": "r29.1",
+     "text": "We present the contract for external stone cleaning at Old Mint arcade, completed on 12 April 2024.",
      "factIds": [
       "f53"
      ]
@@ -2212,19 +2134,48 @@
    ]
   },
   {
-   "requirementId": "r31",
+   "requirementId": "r30",
    "placeholder": "No answer: the proof is missing.",
    "sentences": []
   },
   {
+   "requirementId": "r31",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r31.1",
+     "text": "We have a signed reference from the library manager, Ines Corvane, which confirms that all service levels were met.",
+     "factIds": [
+      "f55"
+     ]
+    }
+   ]
+  },
+  {
    "requirementId": "r32",
-   "placeholder": "No answer: a person needs to decide.",
-   "sentences": []
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r32.1",
+     "text": "We have a signed reference from the school bursar, Rufus Amberley, which confirms that the contract ended in good standing.",
+     "factIds": [
+      "f56"
+     ]
+    }
+   ]
   },
   {
    "requirementId": "r33",
-   "placeholder": "No answer: a person needs to decide.",
-   "sentences": []
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r33.1",
+     "text": "At Harrowmere Central Library our average inspection score was 96 percent.",
+     "factIds": [
+      "f57"
+     ]
+    }
+   ]
   },
   {
    "requirementId": "r34",
@@ -2232,9 +2183,9 @@
    "sentences": [
     {
      "id": "r34.1",
-     "text": "At Harrowmere Central Library our average inspection score was 96 percent.",
+     "text": "We employ 64 cleaning staff.",
      "factIds": [
-      "f57"
+      "f36"
      ]
     }
    ]
@@ -2245,7 +2196,7 @@
    "sentences": [
     {
      "id": "r35.1",
-     "text": "We employ 64 cleaning staff.",
+     "text": "We employ 7 site supervisors.",
      "factIds": [
       "f36"
      ]
@@ -2258,9 +2209,9 @@
    "sentences": [
     {
      "id": "r36.1",
-     "text": "We employ 7 site supervisors.",
+     "text": "All our site supervisors hold a supervisor qualification at level 3.",
      "factIds": [
-      "f36"
+      "f40"
      ]
     }
    ]
@@ -2271,19 +2222,6 @@
    "sentences": [
     {
      "id": "r37.1",
-     "text": "All our site supervisors hold a supervisor qualification at level 3.",
-     "factIds": [
-      "f40"
-     ]
-    }
-   ]
-  },
-  {
-   "requirementId": "r38",
-   "placeholder": null,
-   "sentences": [
-    {
-     "id": "r38.1",
      "text": "We employ 9 trained window cleaners.",
      "factIds": [
       "f91"
@@ -2292,9 +2230,22 @@
    ]
   },
   {
-   "requirementId": "r39",
+   "requirementId": "r38",
    "placeholder": "No answer: the proof is missing.",
    "sentences": []
+  },
+  {
+   "requirementId": "r39",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r39.1",
+     "text": "Every cleaner we employ passes an identity check before their first shift.",
+     "factIds": [
+      "f37"
+     ]
+    }
+   ]
   },
   {
    "requirementId": "r40",
@@ -2302,7 +2253,7 @@
    "sentences": [
     {
      "id": "r40.1",
-     "text": "Every cleaner we employ passes an identity check before their first shift.",
+     "text": "Every cleaner we employ passes an identity check and a criminal record check before their first shift.",
      "factIds": [
       "f37"
      ]
@@ -2315,9 +2266,9 @@
    "sentences": [
     {
      "id": "r41.1",
-     "text": "Every cleaner we employ passes an identity check and a criminal record check before their first shift.",
+     "text": "All 64 of our cleaning staff completed induction training.",
      "factIds": [
-      "f37"
+      "f83"
      ]
     }
    ]
@@ -2328,9 +2279,9 @@
    "sentences": [
     {
      "id": "r42.1",
-     "text": "All 64 of our cleaning staff completed induction training.",
+     "text": "All 64 of our cleaning staff completed manual handling training.",
      "factIds": [
-      "f83"
+      "f84"
      ]
     }
    ]
@@ -2341,19 +2292,6 @@
    "sentences": [
     {
      "id": "r43.1",
-     "text": "All 64 of our cleaning staff completed manual handling training.",
-     "factIds": [
-      "f84"
-     ]
-    }
-   ]
-  },
-  {
-   "requirementId": "r44",
-   "placeholder": null,
-   "sentences": [
-    {
-     "id": "r44.1",
      "text": "We have 9 members of staff who hold a first aid certificate.",
      "factIds": [
       "f85"
@@ -2362,9 +2300,22 @@
    ]
   },
   {
-   "requirementId": "r45",
+   "requirementId": "r44",
    "placeholder": "No answer: the proof is missing.",
    "sentences": []
+  },
+  {
+   "requirementId": "r45",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r45.1",
+     "text": "We hold safeguarding training certificate SG-118 for the site team, which is valid until 31 March 2028.",
+     "factIds": [
+      "f87"
+     ]
+    }
+   ]
   },
   {
    "requirementId": "r46",
@@ -2372,9 +2323,9 @@
    "sentences": [
     {
      "id": "r46.1",
-     "text": "We confirm that safeguarding training certificate SG-118 for the site team is valid until 31 March 2028.",
+     "text": "We carry out daily cleaning between 18:00 and 22:00 on working days.",
      "factIds": [
-      "f87"
+      "f58"
      ]
     }
    ]
@@ -2385,9 +2336,9 @@
    "sentences": [
     {
      "id": "r47.1",
-     "text": "We carry out daily cleaning between 18:00 and 22:00 on working days.",
+     "text": "We check and sign off washrooms three times a day.",
      "factIds": [
-      "f58"
+      "f62"
      ]
     }
    ]
@@ -2398,9 +2349,9 @@
    "sentences": [
     {
      "id": "r48.1",
-     "text": "We check and sign off washrooms three times a day.",
+     "text": "We use colour coded cloths and mops to keep washrooms, kitchens and offices separate.",
      "factIds": [
-      "f62"
+      "f59"
      ]
     }
    ]
@@ -2411,9 +2362,9 @@
    "sentences": [
     {
      "id": "r49.1",
-     "text": "We check and sign off washrooms three times a day.",
+     "text": "We attend spills within 30 minutes of a call during opening hours.",
      "factIds": [
-      "f62"
+      "f61"
      ]
     }
    ]
@@ -2424,9 +2375,9 @@
    "sentences": [
     {
      "id": "r50.1",
-     "text": "We use colour coded cloths and mops to keep washrooms, kitchens and offices separate.",
+     "text": "We have a customer telephone line, which a supervisor answers 24 hours a day.",
      "factIds": [
-      "f59"
+      "f41"
      ]
     }
    ]
@@ -2437,9 +2388,9 @@
    "sentences": [
     {
      "id": "r51.1",
-     "text": "We attend spills within 30 minutes of a call during opening hours.",
+     "text": "We do high level dusting every quarter.",
      "factIds": [
-      "f61"
+      "f63"
      ]
     }
    ]
@@ -2450,9 +2401,9 @@
    "sentences": [
     {
      "id": "r52.1",
-     "text": "We confirm that a supervisor answers the customer telephone line 24 hours a day.",
+     "text": "We deep clean carpets twice a year.",
      "factIds": [
-      "f41"
+      "f64"
      ]
     }
    ]
@@ -2463,9 +2414,9 @@
    "sentences": [
     {
      "id": "r53.1",
-     "text": "We do high level dusting every quarter.",
+     "text": "We have every floor machine inspected and tested electrically each year.",
      "factIds": [
-      "f63"
+      "f60"
      ]
     }
    ]
@@ -2476,9 +2427,9 @@
    "sentences": [
     {
      "id": "r54.1",
-     "text": "We deep clean carpets twice a year.",
+     "text": "Our staff wear a uniform at all times.",
      "factIds": [
-      "f64"
+      "f44"
      ]
     }
    ]
@@ -2489,9 +2440,9 @@
    "sentences": [
     {
      "id": "r55.1",
-     "text": "We confirm that every floor machine is inspected and tested electrically each year.",
+     "text": "Our staff wear a uniform and a photo identity badge at all times.",
      "factIds": [
-      "f60"
+      "f44"
      ]
     }
    ]
@@ -2502,9 +2453,9 @@
    "sentences": [
     {
      "id": "r56.1",
-     "text": "Our staff wear a uniform at all times.",
+     "text": "We meet each customer once a month to review performance.",
      "factIds": [
-      "f44"
+      "f42"
      ]
     }
    ]
@@ -2515,9 +2466,9 @@
    "sentences": [
     {
      "id": "r57.1",
-     "text": "Our staff wear a uniform and a photo identity badge at all times.",
+     "text": "Complaints are answered within 4 working hours.",
      "factIds": [
-      "f44"
+      "f43"
      ]
     }
    ]
@@ -2528,9 +2479,9 @@
    "sentences": [
     {
      "id": "r58.1",
-     "text": "We meet each customer once a month to review performance.",
+     "text": "A written risk assessment is prepared for each building before work starts.",
      "factIds": [
-      "f42"
+      "f65"
      ]
     }
    ]
@@ -2541,9 +2492,9 @@
    "sentences": [
     {
      "id": "r59.1",
-     "text": "Complaints are answered within 4 working hours.",
+     "text": "Safety data sheets for every chemical are kept on site.",
      "factIds": [
-      "f43"
+      "f66"
      ]
     }
    ]
@@ -2554,9 +2505,9 @@
    "sentences": [
     {
      "id": "r60.1",
-     "text": "A written risk assessment is prepared for each building before work starts.",
+     "text": "Accidents are reported to the customer within 24 hours.",
      "factIds": [
-      "f65"
+      "f67"
      ]
     }
    ]
@@ -2567,9 +2518,9 @@
    "sentences": [
     {
      "id": "r61.1",
-     "text": "Safety data sheets for every chemical are kept on site.",
+     "text": "All paper products contain at least 80 percent recycled fibre.",
      "factIds": [
-      "f66"
+      "f68"
      ]
     }
    ]
@@ -2580,25 +2531,17 @@
    "sentences": [
     {
      "id": "r62.1",
-     "text": "Safety data sheets for every chemical are kept on site.",
+     "text": "Waste is separated into paper, plastic, glass, food and general waste.",
      "factIds": [
-      "f66"
+      "f69"
      ]
     }
    ]
   },
   {
    "requirementId": "r63",
-   "placeholder": null,
-   "sentences": [
-    {
-     "id": "r63.1",
-     "text": "Accidents are reported to the customer within 24 hours.",
-     "factIds": [
-      "f67"
-     ]
-    }
-   ]
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
   },
   {
    "requirementId": "r64",
@@ -2606,9 +2549,9 @@
    "sentences": [
     {
      "id": "r64.1",
-     "text": "All paper products contain at least 80 percent recycled fibre.",
+     "text": "A continuity plan covers staff absence, supply failure and loss of access, and it is tested every year.",
      "factIds": [
-      "f68"
+      "f71"
      ]
     }
    ]
@@ -2619,37 +2562,6 @@
    "sentences": [
     {
      "id": "r65.1",
-     "text": "Waste is separated into paper, plastic, glass, food and general waste.",
-     "factIds": [
-      "f69"
-     ]
-    }
-   ]
-  },
-  {
-   "requirementId": "r66",
-   "placeholder": "No answer: the proof is missing.",
-   "sentences": []
-  },
-  {
-   "requirementId": "r67",
-   "placeholder": null,
-   "sentences": [
-    {
-     "id": "r67.1",
-     "text": "We have a continuity plan that covers staff absence, supply failure and loss of access, and it is tested every year.",
-     "factIds": [
-      "f71"
-     ]
-    }
-   ]
-  },
-  {
-   "requirementId": "r68",
-   "placeholder": null,
-   "sentences": [
-    {
-     "id": "r68.1",
      "text": "We have a mobile relief team of 6 cleaners that covers absence on the same day.",
      "factIds": [
       "f72"
@@ -2658,11 +2570,11 @@
    ]
   },
   {
-   "requirementId": "r69",
+   "requirementId": "r66",
    "placeholder": null,
    "sentences": [
     {
-     "id": "r69.1",
+     "id": "r66.1",
      "text": "We have a mobilisation plan that sets out 8 weeks of activity before the start date.",
      "factIds": [
       "f73"
@@ -2671,17 +2583,40 @@
    ]
   },
   {
-   "requirementId": "r70",
+   "requirementId": "r67",
    "placeholder": null,
    "sentences": [
     {
-     "id": "r70.1",
-     "text": "With us, keys are logged, sealed and stored in a locked cabinet.",
+     "id": "r67.1",
+     "text": "We confirm that keys are logged, sealed and stored in a locked cabinet.",
      "factIds": [
       "f74"
      ]
     }
    ]
+  },
+  {
+   "requirementId": "r68",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r69",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r69.1",
+     "text": "We care about social value and try to support the local area.",
+     "factIds": [
+      "f45"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r70",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
   },
   {
    "requirementId": "r71",
@@ -2689,22 +2624,45 @@
    "sentences": [
     {
      "id": "r71.1",
-     "text": "With us, keys are logged, sealed and stored in a locked cabinet.",
+     "text": "Our yearly total for washroom paper is USD 24,310.00.",
      "factIds": [
-      "f74"
+      "f79"
+     ]
+    },
+    {
+     "id": "r71.2",
+     "text": "Our yearly total for soap and sanitiser is USD 15,650.00.",
+     "factIds": [
+      "f80"
      ]
     }
    ]
   },
   {
    "requirementId": "r72",
-   "placeholder": "No answer: the proof is missing.",
-   "sentences": []
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r72.1",
+     "text": "Our prices are fixed for the first 24 months.",
+     "factIds": [
+      "f78"
+     ]
+    }
+   ]
   },
   {
    "requirementId": "r73",
-   "placeholder": "No answer: the proof is missing.",
-   "sentences": []
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r73.1",
+     "text": "Our price per hour for emergency call-out is USD 46.00.",
+     "factIds": [
+      "f81"
+     ]
+    }
+   ]
   },
   {
    "requirementId": "r74",
@@ -2717,58 +2675,7 @@
    "sentences": [
     {
      "id": "r75.1",
-     "text": "Our yearly total for washroom paper is USD 24,310.00.",
-     "factIds": [
-      "f79"
-     ]
-    },
-    {
-     "id": "r75.2",
-     "text": "Our yearly total for soap and sanitiser is USD 15,650.00.",
-     "factIds": [
-      "f80"
-     ]
-    }
-   ]
-  },
-  {
-   "requirementId": "r76",
-   "placeholder": null,
-   "sentences": [
-    {
-     "id": "r76.1",
-     "text": "Our prices are fixed for the first 24 months.",
-     "factIds": [
-      "f78"
-     ]
-    }
-   ]
-  },
-  {
-   "requirementId": "r77",
-   "placeholder": null,
-   "sentences": [
-    {
-     "id": "r77.1",
-     "text": "Our price per hour for emergency call-out is USD 46.00.",
-     "factIds": [
-      "f81"
-     ]
-    }
-   ]
-  },
-  {
-   "requirementId": "r78",
-   "placeholder": "No answer: the proof is missing.",
-   "sentences": []
-  },
-  {
-   "requirementId": "r79",
-   "placeholder": null,
-   "sentences": [
-    {
-     "id": "r79.1",
-     "text": "Our permit is valid until 30 September 2027.",
+     "text": "We confirm that the permit is valid until 30 September 2027.",
      "factIds": [
       "f10"
      ]
@@ -2782,163 +2689,115 @@
     "name": "Service method",
     "weight": 35,
     "maxPoints": 10,
-    "points": 6,
-    "reason": "Nearly all operational requirements are met, including cleaning hours, washroom checks, 30-minute spill response, the 24-hour line and 4-hour complaints. Most answers restate the requirement with little method, and evidence is thin: there are no clinic, museum or three daily cleaning contracts, no customer references and no battery vacuum count. Waste licence, supplier letter and local presence are also unanswered."
+    "points": 5,
+    "reason": "All core service standards are answered (daily hours, washroom checks, 30-minute spills, 24-hour line, complaints, relief team of 6, continuity plan), but most answers only restate the requirement without method, and the mobilisation plan is not set out. Equipment (r38), local presence (r14) and most past contract evidence (r26, r27, r28, r30) are unanswered."
    },
    {
     "name": "People and training",
     "weight": 25,
     "maxPoints": 10,
     "points": 7,
-    "reason": "Strong quantified answers cover a named manager with 11 years of experience, 64 cleaners, 7 level 3 supervisors, 9 window cleaners, full induction and manual handling training, 9 first aiders and a safeguarding certificate. The fire warden certificate, fair labour statement and manager change commitment are missing, and the deputy has no stated experience."
+    "reason": "Strong specific figures: named manager with 11 years of experience, 64 cleaners all trained, 7 supervisors at level 3, 9 window cleaners, 9 first aiders, and identity and criminal record checks. The fire warden certificate (r44), agreement to manager changes (r5) and fair labour statement (r13) are unanswered, and the deputy is named without any experience."
    },
    {
     "name": "Safety and environment",
     "weight": 20,
     "maxPoints": 10,
     "points": 5,
-    "reason": "Risk assessments, safety data sheets, accident reporting, recycled paper, waste separation and machine testing are confirmed, but mostly by restating the requirement. The chemical handling certificate, waste carrier licence, fire warden certificate and environmental clean-up cover are unanswered. The environmental management certificate expires on 20 June 2027, before the contract starts on 1 September 2027."
+    "reason": "Risk assessments, safety data sheets, accident reporting, recycled fibre, waste separation and a dated environmental certificate are covered, but mostly as restatements without process. The waste carrier licence (r63), chemical handling certificate (r74) and environmental clean-up cover (r24) are unanswered."
    },
    {
     "name": "Social value",
     "weight": 10,
     "maxPoints": 10,
-    "points": 2,
-    "reason": "The description of local area support, local presence and the fair labour statement are all unanswered. Only dated equal opportunities and whistleblowing policies and the recycled paper commitment give limited credit."
+    "points": 1,
+    "reason": "The only local support answer is a general statement of care and intent with no activity, commitment or measure, and local presence (r14) and the fair labour statement (r13) are unanswered."
    },
    {
     "name": "Price",
     "weight": 10,
     "maxPoints": 10,
-    "points": 5,
-    "reason": "Consumables total USD 39,960.00, within the USD 40,000.00 cap. Prices are fixed for 24 months and the emergency call-out rate is USD 46.00 per hour. The main yearly total for daily cleaning, window cleaning and floor care is missing, so the largest price element cannot be assessed."
+    "points": 4,
+    "reason": "Consumables total USD 39,960.00, within the USD 40,000.00 limit, prices are fixed for 24 months and the call-out rate is USD 46.00. The main yearly total for cleaning, window cleaning and floor care (r70) is missing, so most of the price cannot be assessed."
    }
   ],
-  "total": 55.5,
+  "total": 50,
   "weak": [
    {
+    "requirementId": "r69",
+    "reason": "It states only that the company cares and tries to support the local area, with no activities, figures or commitments."
+   },
+   {
+    "requirementId": "r66",
+    "reason": "It mentions 8 weeks of activity but gives no tasks, milestones or responsibilities, and the plan itself is not set out."
+   },
+   {
     "requirementId": "r4",
-    "reason": "The deputy is named but no experience or role is given."
-   },
-   {
-    "requirementId": "r1",
-    "reason": "It gives only an expiry date, with no registration number or certificate reference."
-   },
-   {
-    "requirementId": "r6",
-    "reason": "It gives an expiry date but no permit number or issuing body."
-   },
-   {
-    "requirementId": "r79",
-    "reason": "It repeats the permit expiry date without a permit number or issuing body."
-   },
-   {
-    "requirementId": "r8",
-    "reason": "It does not identify the endorsement as covering mobile platforms and gives no reference."
-   },
-   {
-    "requirementId": "r9",
-    "reason": "It states that a statement was issued but not that it is included in the tender, and gives no reference."
-   },
-   {
-    "requirementId": "r15",
-    "reason": "It gives no standard, certificate number or certifying body."
-   },
-   {
-    "requirementId": "r16",
-    "reason": "It gives no standard, certificate number or renewal plan although the certificate expires before the contract starts."
-   },
-   {
-    "requirementId": "r34",
-    "reason": "It gives a score but no period, number of inspections or inspection method."
-   },
-   {
-    "requirementId": "r37",
-    "reason": "It restates the requirement without naming the qualification or awarding body."
-   },
-   {
-    "requirementId": "r40",
-    "reason": "It restates the requirement without explaining how the check is carried out or recorded."
-   },
-   {
-    "requirementId": "r41",
-    "reason": "It restates the requirement without explaining how checks are made, recorded or renewed."
-   },
-   {
-    "requirementId": "r42",
-    "reason": "It confirms completion but says nothing about the content or duration of the induction."
-   },
-   {
-    "requirementId": "r43",
-    "reason": "It confirms completion but gives no training content, dates or refresher cycle."
-   },
-   {
-    "requirementId": "r47",
-    "reason": "It repeats the hours with no shift pattern, staffing or supervision."
-   },
-   {
-    "requirementId": "r48",
-    "reason": "It does not say when checks happen, who does them or what is checked."
-   },
-   {
-    "requirementId": "r49",
-    "reason": "It does not say who signs off, at what times or how records are kept."
-   },
-   {
-    "requirementId": "r50",
-    "reason": "It does not give the colour scheme or say how it is enforced."
-   },
-   {
-    "requirementId": "r51",
-    "reason": "It repeats the 30-minute target without saying who responds or how response is tracked."
-   },
-   {
-    "requirementId": "r53",
-    "reason": "It repeats the minimum frequency with no method, equipment or schedule."
-   },
-   {
-    "requirementId": "r54",
-    "reason": "It repeats the minimum frequency with no method or timing."
-   },
-   {
-    "requirementId": "r55",
-    "reason": "It restates the requirement without saying who tests the machines or how results are recorded."
-   },
-   {
-    "requirementId": "r58",
-    "reason": "It is a general statement about customers with no attendees, agenda or performance measures for the Office."
-   },
-   {
-    "requirementId": "r59",
-    "reason": "It restates the target without a complaint handling process, owner or escalation route."
-   },
-   {
-    "requirementId": "r60",
-    "reason": "It restates the requirement without saying who prepares the assessment or what it covers."
-   },
-   {
-    "requirementId": "r61",
-    "reason": "It does not commit to bringing no chemical to a building without its data sheet."
-   },
-   {
-    "requirementId": "r63",
-    "reason": "It restates the requirement without a reporting route or investigation process."
+    "reason": "It names the deputy contract manager but gives no experience, qualifications or role."
    },
    {
     "requirementId": "r64",
-    "reason": "It restates the minimum with no products or evidence named."
+    "reason": "It lists the risks covered but does not describe the measures, the last test date or the results."
    },
    {
-    "requirementId": "r65",
-    "reason": "It restates the waste streams without describing how separation is done or checked."
+    "requirementId": "r58",
+    "reason": "It restates the requirement without saying who prepares the risk assessment, what it covers or how it is reviewed."
    },
    {
-    "requirementId": "r69",
-    "reason": "It says a plan of 8 weeks exists but gives no activities, milestones or owners."
+    "requirementId": "r60",
+    "reason": "It restates the 24-hour limit without saying who reports accidents, how, or what follow-up takes place."
+   },
+   {
+    "requirementId": "r62",
+    "reason": "It repeats the waste streams without explaining how separation is done, checked or monitored."
+   },
+   {
+    "requirementId": "r59",
+    "reason": "It confirms data sheets are kept on site but does not say how they are held and updated, or that no chemical is brought in without one."
+   },
+   {
+    "requirementId": "r61",
+    "reason": "It repeats the 80 percent minimum without naming products or giving evidence of the recycled content."
+   },
+   {
+    "requirementId": "r57",
+    "reason": "It restates the 4-hour limit without describing how complaints are logged, handled or escalated."
+   },
+   {
+    "requirementId": "r56",
+    "reason": "It confirms monthly meetings without saying who attends, what measures are reviewed or how actions are tracked."
+   },
+   {
+    "requirementId": "r49",
+    "reason": "It restates the 30-minute limit without explaining who responds or how the time is met and recorded."
+   },
+   {
+    "requirementId": "r47",
+    "reason": "It confirms three checks a day without saying when they happen, who signs off or how they are recorded."
+   },
+   {
+    "requirementId": "r46",
+    "reason": "It repeats the cleaning hours without describing staffing, tasks or supervision during the shift."
+   },
+   {
+    "requirementId": "r48",
+    "reason": "It mentions colour coded cloths and mops but does not give the colour for each area or how use is controlled."
+   },
+   {
+    "requirementId": "r51",
+    "reason": "It restates the quarterly frequency without describing the method, equipment or access arrangements."
+   },
+   {
+    "requirementId": "r52",
+    "reason": "It restates the twice-yearly frequency without describing the cleaning method, equipment or scheduling."
+   },
+   {
+    "requirementId": "r53",
+    "reason": "It confirms yearly inspection and testing without saying who tests the machines or how results are recorded."
    },
    {
     "requirementId": "r67",
-    "reason": "It lists the scenarios covered but gives no arrangements for them and no last test date."
+    "reason": "It confirms keys are logged, sealed and locked away without saying who holds access or how issue and return are controlled."
    }
   ]
  },
@@ -2993,6 +2852,10 @@
     "supported": true
    },
    {
+    "id": "r17.1",
+    "supported": true
+   },
+   {
     "id": "r18.1",
     "supported": true
    },
@@ -3005,7 +2868,7 @@
     "supported": true
    },
    {
-    "id": "r21.1",
+    "id": "r22.1",
     "supported": true
    },
    {
@@ -3013,19 +2876,19 @@
     "supported": true
    },
    {
-    "id": "r24.1",
+    "id": "r29.1",
     "supported": true
    },
    {
-    "id": "r27.1",
+    "id": "r31.1",
     "supported": true
    },
    {
-    "id": "r27.2",
+    "id": "r32.1",
     "supported": true
    },
    {
-    "id": "r30.1",
+    "id": "r33.1",
     "supported": true
    },
    {
@@ -3045,7 +2908,7 @@
     "supported": true
    },
    {
-    "id": "r38.1",
+    "id": "r39.1",
     "supported": true
    },
    {
@@ -3065,7 +2928,7 @@
     "supported": true
    },
    {
-    "id": "r44.1",
+    "id": "r45.1",
     "supported": true
    },
    {
@@ -3137,10 +3000,6 @@
     "supported": true
    },
    {
-    "id": "r63.1",
-    "supported": true
-   },
-   {
     "id": "r64.1",
     "supported": true
    },
@@ -3149,11 +3008,11 @@
     "supported": true
    },
    {
-    "id": "r67.1",
+    "id": "r66.1",
     "supported": true
    },
    {
-    "id": "r68.1",
+    "id": "r67.1",
     "supported": true
    },
    {
@@ -3161,31 +3020,23 @@
     "supported": true
    },
    {
-    "id": "r70.1",
-    "supported": true
-   },
-   {
     "id": "r71.1",
     "supported": true
    },
    {
+    "id": "r71.2",
+    "supported": true
+   },
+   {
+    "id": "r72.1",
+    "supported": true
+   },
+   {
+    "id": "r73.1",
+    "supported": true
+   },
+   {
     "id": "r75.1",
-    "supported": true
-   },
-   {
-    "id": "r75.2",
-    "supported": true
-   },
-   {
-    "id": "r76.1",
-    "supported": true
-   },
-   {
-    "id": "r77.1",
-    "supported": true
-   },
-   {
-    "id": "r79.1",
     "supported": true
    }
   ],

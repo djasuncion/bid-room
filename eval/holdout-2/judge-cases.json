@@ -1,0 +1,174 @@
+[
+  {
+    "claim": "Each crew carries a spill kit in its van.",
+    "facts": [
+      "Every crew van carries a stocked spill kit, which is checked each Monday."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Each crew carries a spill kit and a portable defibrillator in its van.",
+    "facts": [
+      "Every crew van carries a stocked spill kit, which is checked each Monday."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "We inspected every school we clean at least once during autumn 2026.",
+    "facts": [
+      "Between September and November 2026, supervisors inspected all of the schools we clean, each of them one or more times."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "We inspect every school we clean every week.",
+    "facts": [
+      "Between September and November 2026, supervisors inspected all of the schools we clean, each of them one or more times."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "More than nine in ten of our complaints in 2026 were closed within three working days.",
+    "facts": [
+      "In 2026, 94 per cent of complaints were closed within three working days."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "All of our complaints in 2026 were closed within three working days.",
+    "facts": [
+      "In 2026, 94 per cent of complaints were closed within three working days."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Our supervisors have completed a course in cleaning around heritage stonework.",
+    "facts": [
+      "All of our supervisors completed the one-day course on cleaning around heritage stonework in May 2026."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "All of our operatives are trained to clean heritage stonework.",
+    "facts": [
+      "All of our supervisors completed the one-day course on cleaning around heritage stonework in May 2026."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "The courthouse contract has been ours since 2022.",
+    "facts": [
+      "We began cleaning the Harnby courthouse in March 2022 and the contract is still running."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "We have cleaned the Harnby courthouse for more than ten years.",
+    "facts": [
+      "We began cleaning the Harnby courthouse in March 2022 and the contract is still running."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "We will respond to a written query from the client within one working day.",
+    "facts": [
+      "Our service standard: written queries from clients receive a response within one working day."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "We will resolve every written query from the client within one working day.",
+    "facts": [
+      "Our service standard: written queries from clients receive a response within one working day."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Our two electric vans serve the town-centre rounds.",
+    "facts": [
+      "Our fleet has five vans. Two are electric, and both are assigned to the town-centre rounds."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Our whole fleet of five vans is electric.",
+    "facts": [
+      "Our fleet has five vans. Two are electric, and both are assigned to the town-centre rounds."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "New starters shadow an experienced colleague before they work alone.",
+    "facts": [
+      "A new starter works alongside an experienced operative for the first three shifts.",
+      "No new starter works alone before those three shifts are complete."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "New starters shadow an experienced colleague for two full weeks before working alone.",
+    "facts": [
+      "A new starter works alongside an experienced operative for the first three shifts.",
+      "No new starter works alone before those three shifts are complete."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "An outside auditor reviewed our chemical store in June 2026 and raised no findings.",
+    "facts": [
+      "An external auditor visited the chemical store on 9 June 2026. The report records no findings."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "An outside auditor has certified our whole safety system as free of faults.",
+    "facts": [
+      "An external auditor visited the chemical store on 9 June 2026. The report records no findings."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Our insurance for contract works has a limit of EUR 2,000,000.",
+    "facts": [
+      "Contract works insurance: limit EUR 2,000,000 per claim."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Our insurance for contract works has a limit of EUR 20,000,000.",
+    "facts": [
+      "Contract works insurance: limit EUR 2,000,000 per claim."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "We reduced the number of cleaning products we stock from 31 in 2024 to 18 in 2026.",
+    "facts": [
+      "Number of different cleaning products stocked: 31 in 2024 and 18 in 2026."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "We cut our use of cleaning chemicals by volume by more than a third between 2024 and 2026.",
+    "facts": [
+      "Number of different cleaning products stocked: 31 in 2024 and 18 in 2026."
+    ],
+    "supported": false
+  },
+  {
+    "claim": "Site logs are kept on paper, and a supervisor checks them each week.",
+    "facts": [
+      "Each site has a paper log book.",
+      "A supervisor checks every log book once a week."
+    ],
+    "supported": true
+  },
+  {
+    "claim": "Clients have recognised our weekly log checks as the best in the region.",
+    "facts": [
+      "Each site has a paper log book.",
+      "A supervisor checks every log book once a week."
+    ],
+    "supported": false
+  }
+]

@@ -46,6 +46,16 @@ describe('dev set', () => {
     expect(status('R25', { type: 'min_count', count: 3, years: 3 })).toBe('missing');
     expect(status('R37', { type: 'valid_on', onQuote: 'valid on 1 September 2027' })).toBe('missing');
   });
+  it('covers a euro sign against a currency code, a "dated on or after" rule and a stated quantity', () => {
+    const decide = (id: string, check: Parameters<typeof decideStatus>[0]['check']) =>
+      decideStatus({ check, evidence: entry(id).evidence, deadline: key.deadline, conflict: false, stageFailed: false, requirement: entry(id).quote }).status;
+    expect(decide('R68', { type: 'min_amount', thresholdQuote: '€500,000' })).toBe('proven');
+    expect(decide('R69', { type: 'min_amount', thresholdQuote: '€1,000,000' })).toBe('missing');
+    expect(decide('R70', { type: 'min_count', count: 1, years: null, since: '1 March 2023' })).toBe('proven');
+    expect(decide('R71', { type: 'min_count', count: 1, years: null, since: '1 January 2024' })).toBe('missing');
+    expect(decide('R72', { type: 'min_number', count: 6 })).toBe('proven');
+    expect(decide('R73', { type: 'min_number', count: 5 })).toBe('missing');
+  });
   it('weights in the tender add up to 100', () => {
     const rows = set.tender.sections[42].text.match(/^.+ (\d+) 10$/gm) ?? [];
     expect(rows.map((row) => Number(/(\d+) 10$/.exec(row)![1])).reduce((a, b) => a + b, 0)).toBe(100);

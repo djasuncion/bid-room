@@ -29,7 +29,8 @@ export const checkSchema = z.discriminatedUnion('type', [
   z.strictObject({ type: z.literal('min_amount'), thresholdQuote: z.string() }),
   z.strictObject({ type: z.literal('price_total_max'), thresholdQuote: z.string() }),
   z.strictObject({ type: z.literal('not_older_than'), years: z.int().positive() }),
-  z.strictObject({ type: z.literal('min_count'), count: z.int().positive(), years: z.int().positive().nullable() }),
+  z.strictObject({ type: z.literal('min_count'), count: z.int().positive(), years: z.int().positive().nullable(), since: z.string().nullable().optional() }),
+  z.strictObject({ type: z.literal('min_number'), count: z.int().positive() }),
   z.strictObject({ type: z.literal('document_present') }),
   z.strictObject({ type: z.literal('manual') }),
 ]);

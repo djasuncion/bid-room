@@ -27,6 +27,13 @@ export function documentTag(sections: Section[], name: 'page' | 'section', attri
   return `<document>\n${body.join('\n')}\n</document>`;
 }
 
+// An answer that skips an item is retried like any other invalid answer.
+function requireAll(wanted: { id: string }[], answered: { id: string }[]) {
+  const got = new Set(answered.map((a) => a.id));
+  const absent = wanted.filter((w) => !got.has(w.id)).map((w) => w.id);
+  if (absent.length > 0) throw new Error(`The answer leaves out ${absent.join(', ')}.`);
+}
+
 export function chunk<T>(items: T[], size: number): T[][] {
   return Array.from({ length: Math.ceil(items.length / size) }, (_, i) => items.slice(i * size, (i + 1) * size));
 }
@@ -126,7 +133,7 @@ export async function matchEvidence({ ask, drops }: Context, extracted: Extracte
     chunk(extracted, ITEMS_PER_BATCH).map(async (batch) => {
       const input = JSON.stringify({ requirements: batch.map(({ id, quote, summary, check }) => ({ id, quote, summary, check })), facts: factList });
       try {
-        const out = await ask({ name: 'match', model: MODELS.work, system: prompt('match'), input, schema: matchSchema });
+        const out = await ask({ name: 'match', model: MODELS.work, system: prompt('match'), input, schema: matchSchema, validate: (value) => requireAll(batch, value.matches) });
         return batch.map((r) => ({ r, m: out.matches.find((m) => m.id === r.id) }));
       } catch (error) {
         if (!(error instanceof CallFailed)) throw error;
@@ -136,9 +143,11 @@ export async function matchEvidence({ ask, drops }: Context, extracted: Extracte
     }),
   );
   return batches.flat().map(({ r, m }) => {
-    // The match step may hand a check to a person. It may not swap it for another or change its numbers.
-    const check = m?.check.type === 'manual' ? m.check : r.check;
-    const disagree = m !== undefined && m.check.type !== 'manual' && m.check.type !== r.check.type;
+    // The match step may hand a check to a person, or replace a bare "is there a document" with a stricter check,
+    // whose figures are then confirmed against the requirement. It may not otherwise swap a check or change its numbers.
+    const stricter = r.check.type === 'document_present' && m !== undefined && m.check.type !== 'document_present';
+    const check = m !== undefined && (m.check.type === 'manual' || stricter) ? m.check : r.check;
+    const disagree = m !== undefined && check !== m.check && m.check.type !== r.check.type;
     const evidence = [...new Set(m?.factIds ?? [])].filter((id) => byId.has(id));
     const conflict = m?.conflict ?? false;
     const result = disagree
@@ -151,6 +160,7 @@ export async function matchEvidence({ ask, drops }: Context, extracted: Extracte
             deadline,
             conflict,
             stageFailed: m === undefined,
+            requirement: r.quote,
           });
     return { ...r, check, evidence, conflict, ...result };
   });
@@ -175,7 +185,7 @@ export async function writeDraft({ ask, drops }: Context, requirements: Requirem
     chunk(proven, ITEMS_PER_BATCH).map(async (batch) => {
       const input = JSON.stringify(batch.map((r) => ({ id: r.id, requirement: r.quote, facts: r.evidence.map((id) => ({ id, quote: byId.get(id)!.quote })) })));
       try {
-        const out = await ask({ name: 'draft', model: MODELS.work, system: prompt('draft'), input, schema: draftSchema });
+        const out = await ask({ name: 'draft', model: MODELS.work, system: prompt('draft'), input, schema: draftSchema, validate: (value) => requireAll(batch, value.answers) });
         for (const a of out.answers) answers.set(a.id, a.sentences);
       } catch (error) {
         if (!(error instanceof CallFailed)) throw error;
@@ -239,7 +249,9 @@ export type Claim = { id: string; claim: string; requirement: string | null; sou
 
 export async function judgeClaims({ ask }: Context, claims: Claim[]): Promise<Map<string, boolean>> {
   const results = await Promise.all(
-    chunk(claims, ITEMS_PER_BATCH).map((batch) => ask({ name: 'judge', model: MODELS.judge, system: prompt('judge'), input: JSON.stringify(batch), schema: judgeSchema })),
+    chunk(claims, ITEMS_PER_BATCH).map((batch) =>
+      ask({ name: 'judge', model: MODELS.judge, system: prompt('judge'), input: JSON.stringify(batch), schema: judgeSchema, validate: (value) => requireAll(batch, value.verdicts) }),
+    ),
   );
   const verdicts = new Map<string, boolean>();
   for (const { id, supported } of results.flatMap((r) => r.verdicts)) verdicts.set(id, supported && (verdicts.get(id) ?? true));

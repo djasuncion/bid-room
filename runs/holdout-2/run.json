@@ -1,0 +1,4567 @@
+{
+ "meta": {
+  "set": "holdout",
+  "models": {
+   "work": "claude-opus-5-5",
+   "judge": "claude-sonnet-5-5"
+  },
+  "claudeVersion": "2.1.332 (Claude Code)",
+  "startedAt": "2026-11-29T13:36:08.934Z",
+  "finishedAt": "2026-11-29T13:40:35.715Z",
+  "inputHashes": {
+   "tender.pdf": "31d730a62ba230449204c69cdf151830550a427c78f16d74824dfdf03ad29a60",
+   "company/accounts-summary.pdf": "a00cf81129e51f621f7b6e0cd4a438c585cd0b9c70d723484c172af776bef4bf",
+   "company/bid-undertakings.docx": "8446f803875954ce21969e6d73627cdea9616ab1609d3b41c7e42ed857c2ee8a",
+   "company/company-profile.docx": "90feeb96c2983246256ce1e069c8671a6c4088765286e6791b8484fba0bee8a5",
+   "company/contract-register.docx": "e520d9c1f083b6e06c4168a105588cca91a762abc1be5351abf22250c54ca912",
+   "company/employment-policy.docx": "67e600b0b0820778566cd9009bfc215b4d120447a5be26b526248de9dfcfa9eb",
+   "company/environmental-certificate.pdf": "7962fa98aac31396b2ee36a61621f520cfb6d9f680651fd34e1c1bd5796a5988",
+   "company/insurance-schedule.pdf": "68591a4ac5ff335b5a00a61fef74e6bab09af6cd36c259f2057775d36ea26145",
+   "company/operations-manual.docx": "67a37fcfa9380d05bd1ca9871fc6cc10026dd659f402e32d646c78b8437a225b",
+   "company/price-schedule.pdf": "4750190c4da57ddad4682bb8a22bc8da1fe0e8e261b12bf11b90211d4b609f71",
+   "company/quality-certificate.pdf": "0ae371b7afeca83711ff3ea8af9d8c6045c706e2f0bd9979df9a53f0fc358ab2",
+   "company/registration-and-permits.pdf": "987b89bc86b2a789b3d610dccab09fef6ad01249926631be5419371e1197a818",
+   "company/safety-environment-policy.docx": "0cea93182faa50dc68fd6c4eebc62d39544c1509f02466ee89b64180f87578eb",
+   "company/supplier-letter.pdf": "7c5adf65ef65924da0b3e739c236aa3bb8f33d4253009932dd3a676c845face9",
+   "company/training-record.pdf": "5e1293ee131589b86d4a60d2ad4763e464d83d45e7887c0fa50e255b73c6365c"
+  },
+  "pipelineHash": "076d4ca836be777414bcb10c0ac4c8a49b717ed49212a11bf38005ecddbb60ca"
+ },
+ "deadline": "2027-02-19T12:00:00+01:00",
+ "facts": [
+  {
+   "id": "f1",
+   "file": "accounts-summary.pdf",
+   "locator": "p1",
+   "quote": "Sorrelgate Cleaning Services Ltd",
+   "summary": "The Summary of Accounts (accounts-summary.pdf) names the company as Sorrelgate Cleaning Services Ltd."
+  },
+  {
+   "id": "f2",
+   "file": "accounts-summary.pdf",
+   "locator": "p1",
+   "quote": "This document is a summary of our accounts for the last three completed financial years: 2023/24,\n2024/25 and 2025/26.",
+   "summary": "The Summary of Accounts of Sorrelgate Cleaning Services Ltd covers the last three completed financial years, 2023/24, 2024/25 and 2025/26."
+  },
+  {
+   "id": "f3",
+   "file": "accounts-summary.pdf",
+   "locator": "p1",
+   "quote": "2023/24 EUR 1,012,000 EUR 58,300",
+   "summary": "The Summary of Accounts states that Sorrelgate Cleaning Services Ltd had turnover of EUR 1,012,000 and operating profit of EUR 58,300 in 2023/24 (year to 31 March)."
+  },
+  {
+   "id": "f4",
+   "file": "accounts-summary.pdf",
+   "locator": "p1",
+   "quote": "2024/25 EUR 1,176,000 EUR 71,900",
+   "summary": "The Summary of Accounts states that Sorrelgate Cleaning Services Ltd had turnover of EUR 1,176,000 and operating profit of EUR 71,900 in 2024/25 (year to 31 March)."
+  },
+  {
+   "id": "f5",
+   "file": "accounts-summary.pdf",
+   "locator": "p1",
+   "quote": "2025/26 EUR 1,364,000 EUR 83,100",
+   "summary": "The Summary of Accounts states that Sorrelgate Cleaning Services Ltd had turnover of EUR 1,364,000 and operating profit of EUR 83,100 in 2025/26 (year to 31 March)."
+  },
+  {
+   "id": "f6",
+   "file": "accounts-summary.pdf",
+   "locator": "p1",
+   "quote": "Average annual turnover for the last three completed financial years, 2023/24 to 2025/26: EUR\n1,184,000.",
+   "summary": "The Summary of Accounts states that Sorrelgate Cleaning Services Ltd had average annual turnover of EUR 1,184,000 over 2023/24 to 2025/26."
+  },
+  {
+   "id": "f7",
+   "file": "accounts-summary.pdf",
+   "locator": "p1",
+   "quote": "Demo data. Summary of Accounts. Page 1 of 2",
+   "summary": "The footer of the Summary of Accounts marks the document as demo data."
+  },
+  {
+   "id": "f8",
+   "file": "accounts-summary.pdf",
+   "locator": "p2",
+   "quote": "Figures are taken from the annual accounts as approved by the directors.",
+   "summary": "The Summary of Accounts of Sorrelgate Cleaning Services Ltd states that its figures come from the annual accounts as approved by the directors."
+  },
+  {
+   "id": "f9",
+   "file": "accounts-summary.pdf",
+   "locator": "p2",
+   "quote": "Turnover is stated excluding\nVAT.",
+   "summary": "The Summary of Accounts of Sorrelgate Cleaning Services Ltd states that turnover excludes VAT."
+  },
+  {
+   "id": "f10",
+   "file": "accounts-summary.pdf",
+   "locator": "p2",
+   "quote": "The company prepares its accounts to 31 March in each year.",
+   "summary": "The Summary of Accounts states that Sorrelgate Cleaning Services Ltd has a financial year end of 31 March."
+  },
+  {
+   "id": "f11",
+   "file": "accounts-summary.pdf",
+   "locator": "p2",
+   "quote": "The increase in turnover mainly reflects new work for public bodies.",
+   "summary": "The Summary of Accounts of Sorrelgate Cleaning Services Ltd attributes its turnover increase mainly to new work for public bodies."
+  },
+  {
+   "id": "f12",
+   "file": "bid-undertakings.docx",
+   "locator": "para2",
+   "quote": "Tender reference VLCA/FM/26-114. Given on behalf of the company by Petra Delacroy-Hume, Managing Director, on 20 January 2027.",
+   "summary": "The bid declarations and undertakings (bid-undertakings.docx) for tender VLCA/FM/26-114 are given on behalf of the company by Petra Delacroy-Hume, Managing Director, dated 20 January 2027; the file does not show a signature."
+  },
+  {
+   "id": "f13",
+   "file": "bid-undertakings.docx",
+   "locator": "para3",
+   "quote": "We declare that the company is not the subject of any insolvency, winding-up or administration proceedings.",
+   "summary": "In the bid declarations and undertakings, the company declares it is not subject to any insolvency, winding-up or administration proceedings."
+  },
+  {
+   "id": "f14",
+   "file": "bid-undertakings.docx",
+   "locator": "para4",
+   "quote": "We declare that there is no conflict of interest involving the company, its directors, employees or advisers in relation to this tender.",
+   "summary": "In the bid declarations and undertakings, the company declares there is no conflict of interest involving it, its directors, employees or advisers in relation to this tender."
+  },
+  {
+   "id": "f15",
+   "file": "bid-undertakings.docx",
+   "locator": "para5",
+   "quote": "We confirm that the company has not been excluded or debarred from public contracts.",
+   "summary": "In the bid declarations and undertakings, the company confirms it has not been excluded or debarred from public contracts."
+  },
+  {
+   "id": "f16",
+   "file": "bid-undertakings.docx",
+   "locator": "para6",
+   "quote": "All parts of our tender are written in English.",
+   "summary": "The bid declarations and undertakings state that all parts of the company's tender are written in English."
+  },
+  {
+   "id": "f17",
+   "file": "bid-undertakings.docx",
+   "locator": "para7",
+   "quote": "Our tender remains open for acceptance for 150 days after the closing date for tenders.",
+   "summary": "The bid declarations and undertakings state that the company's tender remains open for acceptance for 150 days after the closing date for tenders."
+  },
+  {
+   "id": "f18",
+   "file": "bid-undertakings.docx",
+   "locator": "para8",
+   "quote": "Our named contract manager, who will be the single point of contact for the client, is Maren Quillon.",
+   "summary": "The bid declarations and undertakings name Maren Quillon as contract manager and single point of contact for the client."
+  },
+  {
+   "id": "f19",
+   "file": "bid-undertakings.docx",
+   "locator": "para9",
+   "quote": "We will not subcontract any part of the services under this contract.",
+   "summary": "In the bid declarations and undertakings, the company undertakes not to subcontract any part of the services under this contract."
+  },
+  {
+   "id": "f20",
+   "file": "company-profile.docx",
+   "locator": "para2",
+   "quote": "Sorrelgate Cleaning Services Ltd is a cleaning contractor based in Veskerton.",
+   "summary": "The company profile states that Sorrelgate Cleaning Services Ltd is a cleaning contractor based in Veskerton."
+  },
+  {
+   "id": "f21",
+   "file": "company-profile.docx",
+   "locator": "para2",
+   "quote": "We clean occupied buildings for public, charitable and commercial clients.",
+   "summary": "The company profile states that Sorrelgate Cleaning Services Ltd cleans occupied buildings for public, charitable and commercial clients."
+  },
+  {
+   "id": "f22",
+   "file": "company-profile.docx",
+   "locator": "para5",
+   "quote": "Sorrelgate Cleaning Services Ltd",
+   "summary": "The company profile gives the registered name as Sorrelgate Cleaning Services Ltd."
+  },
+  {
+   "id": "f23",
+   "file": "company-profile.docx",
+   "locator": "para7",
+   "quote": "SG-408231",
+   "summary": "The company profile gives SG-408231 as the company registration number of Sorrelgate Cleaning Services Ltd."
+  },
+  {
+   "id": "f24",
+   "file": "company-profile.docx",
+   "locator": "para9",
+   "quote": "2011",
+   "summary": "The company profile gives 2011 as the year of incorporation of Sorrelgate Cleaning Services Ltd."
+  },
+  {
+   "id": "f25",
+   "file": "company-profile.docx",
+   "locator": "para11",
+   "quote": "Petra Delacroy-Hume",
+   "summary": "The company profile names Petra Delacroy-Hume as Managing Director of Sorrelgate Cleaning Services Ltd."
+  },
+  {
+   "id": "f26",
+   "file": "company-profile.docx",
+   "locator": "para13",
+   "quote": "Our offices and operations depot are at 14 Saltings Road, Veskerton, about 6 km from the city centre.",
+   "summary": "The company profile states that Sorrelgate's offices and operations depot are at 14 Saltings Road, Veskerton, about 6 km from the city centre."
+  },
+  {
+   "id": "f27",
+   "file": "company-profile.docx",
+   "locator": "para13",
+   "quote": "Our offices and operations depot are at 14 Saltings Road, Veskerton, about 6 km from the city centre. Two vans are based there.",
+   "summary": "The company profile states that Sorrelgate has two vans based at its 14 Saltings Road depot."
+  },
+  {
+   "id": "f28",
+   "file": "company-profile.docx",
+   "locator": "para15",
+   "quote": "The Managing Director leads the business.",
+   "summary": "The company profile states that the Managing Director leads Sorrelgate's business."
+  },
+  {
+   "id": "f29",
+   "file": "company-profile.docx",
+   "locator": "para15",
+   "quote": "The Operations Manager looks after site supervisors, training records and equipment.",
+   "summary": "The company profile states that Sorrelgate's Operations Manager, not named, looks after site supervisors, training records and equipment."
+  },
+  {
+   "id": "f30",
+   "file": "company-profile.docx",
+   "locator": "para15",
+   "quote": "Each site has a named supervisor.",
+   "summary": "The company profile states that each Sorrelgate site has a named supervisor."
+  },
+  {
+   "id": "f31",
+   "file": "contract-register.docx",
+   "locator": "para2",
+   "quote": "Position at 15 January 2027. Annual values exclude VAT.",
+   "summary": "The contract register and client referees document states the position at 15 January 2027, with annual values excluding VAT."
+  },
+  {
+   "id": "f32",
+   "file": "contract-register.docx",
+   "locator": "para4",
+   "quote": "Marrowby County Library Service (public body). Routine and periodic cleaning of eleven branch libraries. Started 4 April 2022 and still running.",
+   "summary": "The contract register lists a running contract with the public body Marrowby County Library Service for routine and periodic cleaning of eleven branch libraries, started 4 April 2022."
+  },
+  {
+   "id": "f33",
+   "file": "contract-register.docx",
+   "locator": "para4",
+   "quote": "Marrowby County Library Service (public body). Routine and periodic cleaning of eleven branch libraries. Started 4 April 2022 and still running. Annual value EUR 188,000.",
+   "summary": "The contract register gives the Marrowby County Library Service contract an annual value of EUR 188,000 excluding VAT."
+  },
+  {
+   "id": "f34",
+   "file": "contract-register.docx",
+   "locator": "para5",
+   "quote": "Greyfen Rural Life Museum Trust (independent charity). Cleaning of museum galleries and visitor areas. Ran from 1 June 2021 to 31 May 2024.",
+   "summary": "The contract register lists an ended contract with the independent charity Greyfen Rural Life Museum Trust for cleaning museum galleries and visitor areas, from 1 June 2021 to 31 May 2024."
+  },
+  {
+   "id": "f35",
+   "file": "contract-register.docx",
+   "locator": "para5",
+   "quote": "Greyfen Rural Life Museum Trust (independent charity). Cleaning of museum galleries and visitor areas. Ran from 1 June 2021 to 31 May 2024. Annual value EUR 96,500.",
+   "summary": "The contract register gives the Greyfen Rural Life Museum Trust contract an annual value of EUR 96,500 excluding VAT."
+  },
+  {
+   "id": "f36",
+   "file": "contract-register.docx",
+   "locator": "para6",
+   "quote": "Orlop Playhouse Company (independent charity). Cleaning of a theatre, its auditorium and dressing rooms. Ran from 2 January 2017 to 30 September 2020.",
+   "summary": "The contract register lists an ended contract with the independent charity Orlop Playhouse Company for cleaning a theatre, its auditorium and dressing rooms, from 2 January 2017 to 30 September 2020."
+  },
+  {
+   "id": "f37",
+   "file": "contract-register.docx",
+   "locator": "para6",
+   "quote": "Orlop Playhouse Company (independent charity). Cleaning of a theatre, its auditorium and dressing rooms. Ran from 2 January 2017 to 30 September 2020. Annual value EUR 74,000.",
+   "summary": "The contract register gives the Orlop Playhouse Company contract an annual value of EUR 74,000 excluding VAT."
+  },
+  {
+   "id": "f38",
+   "file": "contract-register.docx",
+   "locator": "para6",
+   "quote": "We have held no other contract for a theatre or performance venue.",
+   "summary": "The contract register states that the company has held no theatre or performance venue contract other than the Orlop Playhouse Company one."
+  },
+  {
+   "id": "f39",
+   "file": "contract-register.docx",
+   "locator": "para7",
+   "quote": "Kestrow Town Council (public body). Cleaning of the town hall and council offices. Started 16 January 2023 and still running.",
+   "summary": "The contract register lists a running contract with the public body Kestrow Town Council for cleaning the town hall and council offices, started 16 January 2023."
+  },
+  {
+   "id": "f40",
+   "file": "contract-register.docx",
+   "locator": "para7",
+   "quote": "Kestrow Town Council (public body). Cleaning of the town hall and council offices. Started 16 January 2023 and still running. Annual value EUR 142,000.",
+   "summary": "The contract register gives the Kestrow Town Council contract an annual value of EUR 142,000 excluding VAT."
+  },
+  {
+   "id": "f41",
+   "file": "contract-register.docx",
+   "locator": "para8",
+   "quote": "Aldmere Community Health Board (public body). Cleaning of four health centres. Ran from 1 July 2019 to 31 December 2023.",
+   "summary": "The contract register lists an ended contract with the public body Aldmere Community Health Board for cleaning four health centres, from 1 July 2019 to 31 December 2023."
+  },
+  {
+   "id": "f42",
+   "file": "contract-register.docx",
+   "locator": "para8",
+   "quote": "Aldmere Community Health Board (public body). Cleaning of four health centres. Ran from 1 July 2019 to 31 December 2023. Annual value EUR 211,000.",
+   "summary": "The contract register gives the Aldmere Community Health Board contract an annual value of EUR 211,000 excluding VAT."
+  },
+  {
+   "id": "f43",
+   "file": "contract-register.docx",
+   "locator": "para9",
+   "quote": "Dunnock Further Education College (public body). Cleaning of teaching blocks and workshops. Ran from 22 August 2022 to 21 August 2026.",
+   "summary": "The contract register lists an ended contract with the public body Dunnock Further Education College for cleaning teaching blocks and workshops, from 22 August 2022 to 21 August 2026."
+  },
+  {
+   "id": "f44",
+   "file": "contract-register.docx",
+   "locator": "para9",
+   "quote": "Dunnock Further Education College (public body). Cleaning of teaching blocks and workshops. Ran from 22 August 2022 to 21 August 2026. Annual value EUR 127,500.",
+   "summary": "The contract register gives the Dunnock Further Education College contract an annual value of EUR 127,500 excluding VAT."
+  },
+  {
+   "id": "f45",
+   "file": "contract-register.docx",
+   "locator": "para10",
+   "quote": "Wrenfold Business Park Management (private company). Cleaning of shared office areas. Started 1 October 2020 and still running.",
+   "summary": "The contract register lists a running contract with the private company Wrenfold Business Park Management for cleaning shared office areas, started 1 October 2020."
+  },
+  {
+   "id": "f46",
+   "file": "contract-register.docx",
+   "locator": "para10",
+   "quote": "Wrenfold Business Park Management (private company). Cleaning of shared office areas. Started 1 October 2020 and still running. Annual value EUR 68,000.",
+   "summary": "The contract register gives the Wrenfold Business Park Management contract an annual value of EUR 68,000 excluding VAT."
+  },
+  {
+   "id": "f47",
+   "file": "contract-register.docx",
+   "locator": "para11",
+   "quote": "Cobbleworth Developments (private company). A one-off builders' clean after the refurbishment of a three-storey office building, handed over before reoccupation. Completed on 8 March 2024.",
+   "summary": "The contract register lists a one-off builders' clean for the private company Cobbleworth Developments after refurbishment of a three-storey office building, handed over before reoccupation and completed on 8 March 2024."
+  },
+  {
+   "id": "f48",
+   "file": "contract-register.docx",
+   "locator": "para11",
+   "quote": "Cobbleworth Developments (private company). A one-off builders' clean after the refurbishment of a three-storey office building, handed over before reoccupation. Completed on 8 March 2024. Value EUR 18,600.",
+   "summary": "The contract register gives the one-off Cobbleworth Developments builders' clean a value of EUR 18,600."
+  },
+  {
+   "id": "f49",
+   "file": "contract-register.docx",
+   "locator": "para13",
+   "quote": "Cleaning contracts with public bodies that were running at some time in the five years up to 19 February 2027: four.",
+   "summary": "The contract register counts four cleaning contracts with public bodies running at some time in the five years up to 19 February 2027."
+  },
+  {
+   "id": "f50",
+   "file": "contract-register.docx",
+   "locator": "para14",
+   "quote": "Contracts for cleaning libraries, museums, galleries or archives that were running at some time in the six years up to 19 February 2027: two.",
+   "summary": "The contract register counts two contracts for cleaning libraries, museums, galleries or archives running at some time in the six years up to 19 February 2027."
+  },
+  {
+   "id": "f51",
+   "file": "contract-register.docx",
+   "locator": "para16",
+   "quote": "Two client referees have agreed to be contacted: Odile Brankworth, Facilities Lead, Marrowby County Library Service (odile.brankworth@marrowby.example); and Stellan Voke, Estates Officer, Kestrow Town Council (stellan.voke@kestrow.example).",
+   "summary": "The contract register and client referees document names two client referees who have agreed to be contacted: Odile Brankworth, Facilities Lead at Marrowby County Library Service, and Stellan Voke, Estates Officer at Kestrow Town Council, with their email addresses."
+  },
+  {
+   "id": "f52",
+   "file": "employment-policy.docx",
+   "locator": "para3",
+   "quote": "No operative works on any client site until a background check on that person, including a criminal record check, has been completed.",
+   "summary": "The Employment and information handling policy (signature and draft status not stated) requires a completed background check, including a criminal record check, before any operative works on a client site."
+  },
+  {
+   "id": "f53",
+   "file": "employment-policy.docx",
+   "locator": "para4",
+   "quote": "Every new operative completes our induction training before working a first shift on a client site.",
+   "summary": "The Employment and information handling policy (signature and draft status not stated) requires every new operative to complete induction training before a first shift on a client site."
+  },
+  {
+   "id": "f54",
+   "file": "employment-policy.docx",
+   "locator": "para6",
+   "quote": "All staff wear a photo identity badge at all times while they are on a client site.",
+   "summary": "The Employment and information handling policy (signature and draft status not stated) requires all staff to wear a photo identity badge at all times on client sites."
+  },
+  {
+   "id": "f55",
+   "file": "employment-policy.docx",
+   "locator": "para7",
+   "quote": "All operatives on duty wear a company uniform that shows the company name.",
+   "summary": "The Employment and information handling policy (signature and draft status not stated) requires all operatives on duty to wear a company uniform showing the company name."
+  },
+  {
+   "id": "f56",
+   "file": "employment-policy.docx",
+   "locator": "para9",
+   "quote": "The lowest hourly pay rate for any of our cleaning operatives is EUR 13.85.",
+   "summary": "The Employment and information handling policy (signature and draft status not stated) states that the lowest hourly pay rate for any of the company's cleaning operatives is EUR 13.85."
+  },
+  {
+   "id": "f57",
+   "file": "employment-policy.docx",
+   "locator": "para11",
+   "quote": "Staff must not read, copy or photograph any document, record or screen that they come across on a client site.",
+   "summary": "The Employment and information handling policy (signature and draft status not stated) forbids staff to read, copy or photograph any document, record or screen they come across on a client site."
+  },
+  {
+   "id": "f58",
+   "file": "employment-policy.docx",
+   "locator": "para12",
+   "quote": "This section is the company’s written data protection policy.",
+   "summary": "The Employment and information handling policy (signature and draft status not stated) contains, in section 4, the company's written data protection policy."
+  },
+  {
+   "id": "f59",
+   "file": "employment-policy.docx",
+   "locator": "para12",
+   "quote": "It sets out how we protect any personal information we meet in our work, who is responsible for it and how a suspected breach is reported.",
+   "summary": "The Employment and information handling policy (signature and draft status not stated) says its data protection section covers protection of personal information, responsibility and reporting of suspected breaches."
+  },
+  {
+   "id": "f60",
+   "file": "employment-policy.docx",
+   "locator": "para13",
+   "quote": "The Managing Director is responsible for data protection.",
+   "summary": "The Employment and information handling policy (signature and draft status not stated) makes the Managing Director, who is not named, responsible for data protection."
+  },
+  {
+   "id": "f61",
+   "file": "employment-policy.docx",
+   "locator": "para13",
+   "quote": "A suspected breach is passed to the Managing Director on the day it is noticed.",
+   "summary": "The Employment and information handling policy (signature and draft status not stated) requires a suspected data protection breach to be passed to the Managing Director on the day it is noticed."
+  },
+  {
+   "id": "f62",
+   "file": "environmental-certificate.pdf",
+   "locator": "p1",
+   "quote": "Certificate number HAR-EM-41162 (current certificate)\nHolder: Sorrelgate Cleaning Services Ltd",
+   "summary": "The Halvard Assurance Register Certificate of Assessment: Environmental Management gives number HAR-EM-41162 as the current certificate, held by Sorrelgate Cleaning Services Ltd."
+  },
+  {
+   "id": "f63",
+   "file": "environmental-certificate.pdf",
+   "locator": "p1",
+   "quote": "Halvard Assurance Register\nCertificate of Assessment: Environmental Management",
+   "summary": "The environmental certificate is a Certificate of Assessment for Environmental Management in the name of the Halvard Assurance Register, held by Sorrelgate Cleaning Services Ltd."
+  },
+  {
+   "id": "f64",
+   "file": "environmental-certificate.pdf",
+   "locator": "p1",
+   "quote": "The environmental management system of the holder is certified from 15 November 2024, and this\nenvironmental management certificate is valid until 14 November 2027.",
+   "summary": "The current environmental management certificate HAR-EM-41162 of Sorrelgate Cleaning Services Ltd certifies its environmental management system from 15 November 2024 and is valid until 14 November 2027."
+  },
+  {
+   "id": "f65",
+   "file": "environmental-certificate.pdf",
+   "locator": "p1",
+   "quote": "Scope of assessment: cleaning services, including the storage, dosing and disposal of cleaning\nproducts.",
+   "summary": "The current environmental management certificate HAR-EM-41162 of Sorrelgate Cleaning Services Ltd covers cleaning services, including the storage, dosing and disposal of cleaning products."
+  },
+  {
+   "id": "f66",
+   "file": "environmental-certificate.pdf",
+   "locator": "p2",
+   "quote": "HAR-EM-22940 15 November 2021 to 14 November\n2024\nExpired. Replaced by HAR-EM-41162.",
+   "summary": "The certificate history in the environmental management certificate of Sorrelgate Cleaning Services Ltd shows that earlier certificate HAR-EM-22940 ran from 15 November 2021 to 14 November 2024, is expired and was replaced by HAR-EM-41162."
+  },
+  {
+   "id": "f67",
+   "file": "environmental-certificate.pdf",
+   "locator": "p2",
+   "quote": "The table records earlier certificates held in the Register. An earlier certificate has no effect once it has\nbeen replaced.",
+   "summary": "The certificate history in the environmental management certificate states that an earlier certificate has no effect once it has been replaced."
+  },
+  {
+   "id": "f68",
+   "file": "insurance-schedule.pdf",
+   "locator": "p1",
+   "quote": "Tallowmere Mutual Insurance Brokers\nSchedule of Insurance (broker confirmation)",
+   "summary": "The Schedule of Insurance is a broker confirmation issued by Tallowmere Mutual Insurance Brokers; no signature is shown."
+  },
+  {
+   "id": "f69",
+   "file": "insurance-schedule.pdf",
+   "locator": "p1",
+   "quote": "Insured: Sorrelgate Cleaning Services Ltd. Prepared on 8 January 2027.",
+   "summary": "The Schedule of Insurance (broker confirmation) names Sorrelgate Cleaning Services Ltd as the insured and was prepared on 8 January 2027."
+  },
+  {
+   "id": "f70",
+   "file": "insurance-schedule.pdf",
+   "locator": "p1",
+   "quote": "Public liability: limit of indemnity EUR 5,000,000 any one occurrence.",
+   "summary": "The Schedule of Insurance (broker confirmation) states that Sorrelgate Cleaning Services Ltd has public liability cover of EUR 5,000,000 any one occurrence."
+  },
+  {
+   "id": "f71",
+   "file": "insurance-schedule.pdf",
+   "locator": "p1",
+   "quote": "Period of insurance 20 February\n2026 to 30 June 2027.",
+   "summary": "The Schedule of Insurance (broker confirmation) states that the public liability cover of Sorrelgate Cleaning Services Ltd runs from 20 February 2026 to 30 June 2027."
+  },
+  {
+   "id": "f72",
+   "file": "insurance-schedule.pdf",
+   "locator": "p1",
+   "quote": "Employer's liability: limit of indemnity EUR 10,000,000 any one occurrence.",
+   "summary": "The Schedule of Insurance (broker confirmation) states that Sorrelgate Cleaning Services Ltd has employer's liability cover of EUR 10,000,000 any one occurrence."
+  },
+  {
+   "id": "f73",
+   "file": "insurance-schedule.pdf",
+   "locator": "p1",
+   "quote": "Employer's liability: period of insurance 20 February 2026 to 19 February 2027, both days inclusive.",
+   "summary": "The Schedule of Insurance (broker confirmation) states that the employer's liability cover of Sorrelgate Cleaning Services Ltd runs from 20 February 2026 to 19 February 2027, both days inclusive."
+  },
+  {
+   "id": "f74",
+   "file": "insurance-schedule.pdf",
+   "locator": "p2",
+   "quote": "Motor fleet: all vehicles owned, leased or used by the insured in the course of its business are covered\nby a comprehensive motor fleet policy running to 30 June 2027.",
+   "summary": "The Schedule of Insurance (broker confirmation) states that all vehicles owned, leased or used by the insured, Sorrelgate Cleaning Services Ltd, in its business are covered by a comprehensive motor fleet policy running to 30 June 2027."
+  },
+  {
+   "id": "f75",
+   "file": "insurance-schedule.pdf",
+   "locator": "p2",
+   "quote": "Loss of keys extension: the insured is covered against the loss of client keys, including the cost of\nreplacing locks, up to EUR 50,000 any one claim, for the period to 30 June 2027.",
+   "summary": "The Schedule of Insurance (broker confirmation) states that the insured, Sorrelgate Cleaning Services Ltd, is covered for loss of client keys, including lock replacement, up to EUR 50,000 any one claim, to 30 June 2027."
+  },
+  {
+   "id": "f76",
+   "file": "insurance-schedule.pdf",
+   "locator": "p2",
+   "quote": "This confirmation is a summary. The policy wording prevails.",
+   "summary": "The Schedule of Insurance (broker confirmation) for Sorrelgate Cleaning Services Ltd says it is only a summary and that the policy wording prevails."
+  },
+  {
+   "id": "f77",
+   "file": "operations-manual.docx",
+   "locator": "para1",
+   "quote": "Operations manual: how we deliver cleaning services",
+   "summary": "The document is the company's operations manual on how it delivers cleaning services; no holder name or signature is given."
+  },
+  {
+   "id": "f78",
+   "file": "operations-manual.docx",
+   "locator": "para2",
+   "quote": "Issue 7. These working rules apply on every client site where the situation described arises.",
+   "summary": "The operations manual is at Issue 7 and its working rules apply on every client site where the situation arises."
+  },
+  {
+   "id": "f79",
+   "file": "operations-manual.docx",
+   "locator": "para4",
+   "quote": "We use a colour-coded system for cloths and mops, with a separate colour for each type of area, to prevent cross-contamination.",
+   "summary": "The operations manual (Issue 7) sets a colour-coded cloth and mop system by area type to prevent cross-contamination."
+  },
+  {
+   "id": "f80",
+   "file": "operations-manual.docx",
+   "locator": "para5",
+   "quote": "Reusable microfibre cloths and mop heads are laundered after every use and are never used again unwashed.",
+   "summary": "The operations manual (Issue 7) requires reusable microfibre cloths and mop heads to be laundered after every use."
+  },
+  {
+   "id": "f81",
+   "file": "operations-manual.docx",
+   "locator": "para6",
+   "quote": "Wet floor warning signs are put out before any wet cleaning of a floor starts and stay in place until the floor is dry.",
+   "summary": "The operations manual (Issue 7) requires wet floor signs from before wet cleaning starts until the floor is dry."
+  },
+  {
+   "id": "f82",
+   "file": "operations-manual.docx",
+   "locator": "para7",
+   "quote": "Supervisors check washroom consumables on every visit and keep every dispenser stocked, holding at least one week of reserve stock on site.",
+   "summary": "The operations manual (Issue 7) has supervisors check washroom consumables every visit, keep dispensers stocked and hold at least one week of reserve stock on site."
+  },
+  {
+   "id": "f83",
+   "file": "operations-manual.docx",
+   "locator": "para8",
+   "quote": "We attend urgent spillages and other urgent cleaning call-outs within 60 minutes of the call during the opening hours of the client site.",
+   "summary": "The operations manual (Issue 7) commits to attending urgent call-outs within 60 minutes during the client site's opening hours."
+  },
+  {
+   "id": "f84",
+   "file": "operations-manual.docx",
+   "locator": "para9",
+   "quote": "Each site receives a planned deep clean twice in every contract year.",
+   "summary": "The operations manual (Issue 7) provides a planned deep clean of each site twice every contract year."
+  },
+  {
+   "id": "f85",
+   "file": "operations-manual.docx",
+   "locator": "para11",
+   "quote": "Public toilets in buildings open to visitors, including libraries, are cleaned at least three times on every day the building is open.",
+   "summary": "The operations manual (Issue 7) requires public toilets, including in libraries, to be cleaned at least three times each open day."
+  },
+  {
+   "id": "f86",
+   "file": "operations-manual.docx",
+   "locator": "para12",
+   "quote": "Floors and touch surfaces in children's areas, including children's libraries, are cleaned every day before the building opens to the public.",
+   "summary": "The operations manual (Issue 7) requires floors and touch surfaces in children's areas to be cleaned daily before public opening."
+  },
+  {
+   "id": "f87",
+   "file": "operations-manual.docx",
+   "locator": "para13",
+   "quote": "Shared public keyboards, mice and touch screens, including self-service kiosks, are wiped and disinfected every day.",
+   "summary": "The operations manual (Issue 7) requires daily wiping and disinfection of shared public keyboards, mice, touch screens and kiosks."
+  },
+  {
+   "id": "f88",
+   "file": "operations-manual.docx",
+   "locator": "para14",
+   "quote": "Our operatives do not move, reshelve or otherwise handle books or other collection items. If an item is in the way, they ask client staff to move it.",
+   "summary": "The operations manual (Issue 7) bars operatives from handling books or collection items; they ask client staff to move them."
+  },
+  {
+   "id": "f89",
+   "file": "operations-manual.docx",
+   "locator": "para15",
+   "quote": "Where cleaning takes place after a building closes to the public in the evening, it starts no earlier than 30 minutes after public closing.",
+   "summary": "The operations manual (Issue 7) states that evening after-closing cleaning starts no earlier than 30 minutes after public closing."
+  },
+  {
+   "id": "f90",
+   "file": "operations-manual.docx",
+   "locator": "para16",
+   "quote": "The last operative to leave a site secures the windows and external doors and sets the intruder alarm.",
+   "summary": "The operations manual (Issue 7) requires the last operative leaving to secure windows and external doors and set the intruder alarm."
+  },
+  {
+   "id": "f91",
+   "file": "operations-manual.docx",
+   "locator": "para18",
+   "quote": "In galleries, no wet cleaning method is used within one metre of a display case or a hung work.",
+   "summary": "The operations manual (Issue 7) bans wet cleaning in galleries within one metre of a display case or hung work."
+  },
+  {
+   "id": "f92",
+   "file": "operations-manual.docx",
+   "locator": "para19",
+   "quote": "We clean the outside of display cases only while a member of the client’s gallery staff is present.",
+   "summary": "The operations manual (Issue 7) allows cleaning of display case exteriors only with client gallery staff present."
+  },
+  {
+   "id": "f93",
+   "file": "operations-manual.docx",
+   "locator": "para20",
+   "quote": "Any damage noticed to an exhibit, display case or collection item is reported to the client’s duty officer immediately, before work in that area continues.",
+   "summary": "The operations manual (Issue 7) requires damage to exhibits, cases or collection items to be reported to the client's duty officer immediately, before work there continues."
+  },
+  {
+   "id": "f94",
+   "file": "operations-manual.docx",
+   "locator": "para21",
+   "quote": "Every vacuum cleaner allocated to archive strongrooms and collection stores is fitted with an H14 HEPA filter, a higher class than H13.",
+   "summary": "The operations manual (Issue 7) states that all vacuums for archive strongrooms and collection stores have H14 HEPA filters, a higher class than H13."
+  },
+  {
+   "id": "f95",
+   "file": "operations-manual.docx",
+   "locator": "para22",
+   "quote": "No aerosol product of any kind is used in or carried into an archive strongroom.",
+   "summary": "The operations manual (Issue 7) bans using or carrying any aerosol in archive strongrooms."
+  },
+  {
+   "id": "f96",
+   "file": "operations-manual.docx",
+   "locator": "para23",
+   "quote": "No water, wet mop or liquid cleaning product is taken into an archive strongroom.",
+   "summary": "The operations manual (Issue 7) bans water, wet mops and liquid cleaning products from archive strongrooms."
+  },
+  {
+   "id": "f97",
+   "file": "operations-manual.docx",
+   "locator": "para24",
+   "quote": "At sites with controlled access, including records depots, every operative signs in and out at the reception desk on each visit.",
+   "summary": "The operations manual (Issue 7) requires operatives to sign in and out at reception on each visit to controlled-access sites, including records depots."
+  },
+  {
+   "id": "f98",
+   "file": "operations-manual.docx",
+   "locator": "para25",
+   "quote": "Any evidence of insects, rodents or other pests is reported to the client on the day it is found.",
+   "summary": "The operations manual (Issue 7) requires pest evidence to be reported to the client on the day it is found."
+  },
+  {
+   "id": "f99",
+   "file": "operations-manual.docx",
+   "locator": "para27",
+   "quote": "In performance venues, the auditorium is cleared of litter and every row of seating is checked before the next performance.",
+   "summary": "The operations manual (Issue 7) requires auditorium litter clearance and a check of every seating row before the next performance."
+  },
+  {
+   "id": "f100",
+   "file": "operations-manual.docx",
+   "locator": "para28",
+   "quote": "Where a contract includes a venue foyer, we carry out high-level dusting of the foyer once in every quarter.",
+   "summary": "The operations manual (Issue 7) provides high-level dusting of venue foyers once every quarter where in the contract."
+  },
+  {
+   "id": "f101",
+   "file": "operations-manual.docx",
+   "locator": "para29",
+   "quote": "We do not apply polish, wax or any floor dressing to sprung floors in studios or on stages.",
+   "summary": "The operations manual (Issue 7) bans polish, wax and floor dressing on sprung floors in studios or on stages."
+  },
+  {
+   "id": "f102",
+   "file": "operations-manual.docx",
+   "locator": "para30",
+   "quote": "Chewing gum is removed by freezing and lifting. We do not use solvent-based products to remove it.",
+   "summary": "The operations manual (Issue 7) requires chewing gum removal by freezing and lifting, without solvent-based products."
+  },
+  {
+   "id": "f103",
+   "file": "operations-manual.docx",
+   "locator": "para32",
+   "quote": "Client keys and access cards are never copied and are never labelled with the name or address of the site.",
+   "summary": "The operations manual (Issue 7) bans copying client keys and access cards or labelling them with the site name or address."
+  },
+  {
+   "id": "f104",
+   "file": "operations-manual.docx",
+   "locator": "para33",
+   "quote": "The loss of any client key or access card is reported to the client within one hour of its discovery.",
+   "summary": "The operations manual (Issue 7) requires loss of a client key or access card to be reported to the client within one hour of discovery."
+  },
+  {
+   "id": "f105",
+   "file": "operations-manual.docx",
+   "locator": "para34",
+   "quote": "A supervisor carries out a documented quality audit of every site at least once in each calendar month.",
+   "summary": "The operations manual (Issue 7) requires a documented supervisor quality audit of every site at least once each calendar month."
+  },
+  {
+   "id": "f106",
+   "file": "operations-manual.docx",
+   "locator": "para35",
+   "quote": "We send the client a written performance report for each month no later than the tenth working day of the following month.",
+   "summary": "The operations manual (Issue 7) commits to a written monthly performance report by the tenth working day of the following month."
+  },
+  {
+   "id": "f107",
+   "file": "operations-manual.docx",
+   "locator": "para36",
+   "quote": "We keep a log of all complaints, and we send the client a response to each complaint within two working days.",
+   "summary": "The operations manual (Issue 7) commits to logging all complaints and responding to the client within two working days."
+  },
+  {
+   "id": "f108",
+   "file": "operations-manual.docx",
+   "locator": "para37",
+   "quote": "Our contract manager attends a contract review meeting with the client in every quarter.",
+   "summary": "The operations manual (Issue 7) commits the contract manager to a contract review meeting with the client every quarter."
+  },
+  {
+   "id": "f109",
+   "file": "operations-manual.docx",
+   "locator": "para38",
+   "quote": "A cleaning log is kept at each site, in which operatives record the tasks completed on every visit.",
+   "summary": "The operations manual (Issue 7) requires a cleaning log at each site recording tasks completed on every visit."
+  },
+  {
+   "id": "f110",
+   "file": "price-schedule.pdf",
+   "locator": "p1",
+   "quote": "Sorrelgate Price Schedule",
+   "summary": "The document is the Price Schedule of Sorrelgate; the file does not say whether it is signed, draft or final."
+  },
+  {
+   "id": "f111",
+   "file": "price-schedule.pdf",
+   "locator": "p1",
+   "quote": "Tender reference VLCA/FM/26-114. Cleaning of library, archive and cultural buildings.",
+   "summary": "The Sorrelgate Price Schedule is for tender reference VLCA/FM/26-114, cleaning of library, archive and cultural buildings."
+  },
+  {
+   "id": "f112",
+   "file": "price-schedule.pdf",
+   "locator": "p1",
+   "quote": "All prices in this schedule are quoted in euro and are exclusive of VAT.",
+   "summary": "The Sorrelgate Price Schedule quotes all prices in euro, excluding VAT."
+  },
+  {
+   "id": "f113",
+   "file": "price-schedule.pdf",
+   "locator": "p1",
+   "quote": "Summary for the initial term of 36 months",
+   "summary": "The Sorrelgate Price Schedule prices an initial term of 36 months."
+  },
+  {
+   "id": "f114",
+   "file": "price-schedule.pdf",
+   "locator": "p1",
+   "quote": "Year 1 EUR 414,200",
+   "summary": "The Sorrelgate Price Schedule gives a Year 1 annual price of EUR 414,200 excluding VAT."
+  },
+  {
+   "id": "f115",
+   "file": "price-schedule.pdf",
+   "locator": "p1",
+   "quote": "Year 2 EUR 428,200",
+   "summary": "The Sorrelgate Price Schedule gives a Year 2 annual price of EUR 428,200 excluding VAT."
+  },
+  {
+   "id": "f116",
+   "file": "price-schedule.pdf",
+   "locator": "p1",
+   "quote": "Year 3 EUR 442,200",
+   "summary": "The Sorrelgate Price Schedule gives a Year 3 annual price of EUR 442,200 excluding VAT."
+  },
+  {
+   "id": "f117",
+   "file": "price-schedule.pdf",
+   "locator": "p1",
+   "quote": "Total price for the initial term of 36 months, excluding VAT: EUR 1,284,600.",
+   "summary": "The Sorrelgate Price Schedule gives a total price of EUR 1,284,600 excluding VAT for the initial 36-month term."
+  },
+  {
+   "id": "f118",
+   "file": "price-schedule.pdf",
+   "locator": "p1",
+   "quote": "Demo data. Price Schedule. Page 1 of 3",
+   "summary": "The footer of the Sorrelgate Price Schedule marks it as demo data and as a three-page document."
+  },
+  {
+   "id": "f119",
+   "file": "price-schedule.pdf",
+   "locator": "p2",
+   "quote": "The Year 1 annual price is broken down below into a separate annual price for each of the five sites.",
+   "summary": "The Sorrelgate Price Schedule breaks the Year 1 price down into a separate annual price for each of five sites."
+  },
+  {
+   "id": "f120",
+   "file": "price-schedule.pdf",
+   "locator": "p2",
+   "quote": "Corn Exchange Central Library EUR 168,400",
+   "summary": "The Sorrelgate Price Schedule gives a Year 1 price of EUR 168,400 excluding VAT for Corn Exchange Central Library."
+  },
+  {
+   "id": "f121",
+   "file": "price-schedule.pdf",
+   "locator": "p2",
+   "quote": "Lantern Street Gallery EUR 62,300",
+   "summary": "The Sorrelgate Price Schedule gives a Year 1 price of EUR 62,300 excluding VAT for Lantern Street Gallery."
+  },
+  {
+   "id": "f122",
+   "file": "price-schedule.pdf",
+   "locator": "p2",
+   "quote": "Eastwold Reading Rooms EUR 38,700",
+   "summary": "The Sorrelgate Price Schedule gives a Year 1 price of EUR 38,700 excluding VAT for Eastwold Reading Rooms."
+  },
+  {
+   "id": "f123",
+   "file": "price-schedule.pdf",
+   "locator": "p2",
+   "quote": "Quarry Lane Records Depot EUR 54,900",
+   "summary": "The Sorrelgate Price Schedule gives a Year 1 price of EUR 54,900 excluding VAT for Quarry Lane Records Depot."
+  },
+  {
+   "id": "f124",
+   "file": "price-schedule.pdf",
+   "locator": "p2",
+   "quote": "Pellow Arts Centre EUR 89,900",
+   "summary": "The Sorrelgate Price Schedule gives a Year 1 price of EUR 89,900 excluding VAT for Pellow Arts Centre."
+  },
+  {
+   "id": "f125",
+   "file": "price-schedule.pdf",
+   "locator": "p2",
+   "quote": "Ad hoc reactive cleaning, per operative hour: EUR 29.40.",
+   "summary": "The Sorrelgate Price Schedule gives an hourly rate of EUR 29.40 per operative, excluding VAT, for ad hoc reactive cleaning as additional work."
+  },
+  {
+   "id": "f126",
+   "file": "price-schedule.pdf",
+   "locator": "p3",
+   "quote": "All prices and rates in this schedule are fixed, with no increase of any kind, for the first 12 months of\nthe contract.",
+   "summary": "The Sorrelgate Price Schedule fixes all prices and rates, with no increase, for the first 12 months of the contract."
+  },
+  {
+   "id": "f127",
+   "file": "price-schedule.pdf",
+   "locator": "p3",
+   "quote": "All cleaning materials and cleaning equipment needed for the services are supplied by us and are\nincluded in the contract price at no extra charge to the client.",
+   "summary": "The Sorrelgate Price Schedule states that all cleaning materials and equipment are supplied and included in the contract price at no extra charge."
+  },
+  {
+   "id": "f128",
+   "file": "price-schedule.pdf",
+   "locator": "p3",
+   "quote": "Washroom consumables are not cleaning materials. They are recharged at cost against a monthly\nstatement.",
+   "summary": "The Sorrelgate Price Schedule states that washroom consumables are not cleaning materials and are recharged at cost against a monthly statement."
+  },
+  {
+   "id": "f129",
+   "file": "quality-certificate.pdf",
+   "locator": "p1",
+   "quote": "Certificate number HAR-QM-30718",
+   "summary": "The Halvard Assurance Register quality management Certificate of Assessment held by Sorrelgate Cleaning Services Ltd has certificate number HAR-QM-30718; the page is marked as demo data."
+  },
+  {
+   "id": "f130",
+   "file": "quality-certificate.pdf",
+   "locator": "p1",
+   "quote": "Halvard Assurance Register, an independent assessor, certifies that the quality management system\nof Sorrelgate Cleaning Services Ltd meets the requirements of the Register's quality management\nscheme.",
+   "summary": "The quality management Certificate of Assessment states that independent assessor Halvard Assurance Register certifies the quality management system of Sorrelgate Cleaning Services Ltd against the Register's own scheme."
+  },
+  {
+   "id": "f131",
+   "file": "quality-certificate.pdf",
+   "locator": "p1",
+   "quote": "Scope of assessment: routine, periodic and specialist cleaning of occupied buildings.",
+   "summary": "The quality management Certificate of Assessment of Sorrelgate Cleaning Services Ltd covers routine, periodic and specialist cleaning of occupied buildings."
+  },
+  {
+   "id": "f132",
+   "file": "quality-certificate.pdf",
+   "locator": "p1",
+   "quote": "This quality management certificate, issued by the independent assessor Halvard Assurance Register,\nis valid from 1 March 2024 until 28 February 2027.",
+   "summary": "The quality management Certificate of Assessment of Sorrelgate Cleaning Services Ltd, issued by Halvard Assurance Register, is valid from 1 March 2024 until 28 February 2027."
+  },
+  {
+   "id": "f133",
+   "file": "quality-certificate.pdf",
+   "locator": "p1",
+   "quote": "Surveillance visits are carried out once in each year of the certificate cycle.",
+   "summary": "The quality management Certificate of Assessment of Sorrelgate Cleaning Services Ltd states that surveillance visits take place once in each year of the certificate cycle."
+  },
+  {
+   "id": "f134",
+   "file": "quality-certificate.pdf",
+   "locator": "p1",
+   "quote": "The certificate remains the\nproperty of the Register.",
+   "summary": "The quality management Certificate of Assessment held by Sorrelgate Cleaning Services Ltd states that it remains the property of Halvard Assurance Register."
+  },
+  {
+   "id": "f135",
+   "file": "quality-certificate.pdf",
+   "locator": "p1",
+   "quote": "Independent assessment and certification of management systems",
+   "summary": "The quality management Certificate of Assessment describes the issuer, Halvard Assurance Register, as providing independent assessment and certification of management systems."
+  },
+  {
+   "id": "f136",
+   "file": "quality-certificate.pdf",
+   "locator": "p1",
+   "quote": "Demo data. Certificate of Assessment: Quality Management. Page 1 of 1",
+   "summary": "The footer of the quality management Certificate of Assessment of Sorrelgate Cleaning Services Ltd marks it as demo data and a single-page document."
+  },
+  {
+   "id": "f137",
+   "file": "registration-and-permits.pdf",
+   "locator": "p1",
+   "quote": "This is to certify that Sorrelgate Cleaning Services Ltd was incorporated as a private limited company\non 3 May 2011.",
+   "summary": "The Certificate of Registration from the Veskerton Province Companies Registry certifies that Sorrelgate Cleaning Services Ltd was incorporated as a private limited company on 3 May 2011; no signature is shown and the page footer is marked 'Demo data'."
+  },
+  {
+   "id": "f138",
+   "file": "registration-and-permits.pdf",
+   "locator": "p1",
+   "quote": "Company registration number: SG-408213",
+   "summary": "The Certificate of Registration from the Veskerton Province Companies Registry gives SG-408213 as the company registration number of Sorrelgate Cleaning Services Ltd."
+  },
+  {
+   "id": "f139",
+   "file": "registration-and-permits.pdf",
+   "locator": "p1",
+   "quote": "Registered office: 14 Saltings Road, Veskerton.",
+   "summary": "The Certificate of Registration from the Veskerton Province Companies Registry gives the registered office of Sorrelgate Cleaning Services Ltd as 14 Saltings Road, Veskerton."
+  },
+  {
+   "id": "f140",
+   "file": "registration-and-permits.pdf",
+   "locator": "p2",
+   "quote": "Registration reference CW-7745",
+   "summary": "The Registration as a Carrier of Controlled Waste from the Veskerton Province Waste Office, held by Sorrelgate Cleaning Services Ltd, has reference CW-7745."
+  },
+  {
+   "id": "f141",
+   "file": "registration-and-permits.pdf",
+   "locator": "p2",
+   "quote": "Sorrelgate Cleaning Services Ltd is registered to collect and transport controlled waste arising from its\nown cleaning operations.",
+   "summary": "The Registration as a Carrier of Controlled Waste from the Veskerton Province Waste Office registers Sorrelgate Cleaning Services Ltd to collect and transport controlled waste arising from its own cleaning operations; no signature is shown and the page footer is marked 'Demo data'."
+  },
+  {
+   "id": "f142",
+   "file": "registration-and-permits.pdf",
+   "locator": "p2",
+   "quote": "Date of registration: 1 February 2024.",
+   "summary": "The Registration as a Carrier of Controlled Waste from the Veskerton Province Waste Office, held by Sorrelgate Cleaning Services Ltd, is dated 1 February 2024."
+  },
+  {
+   "id": "f143",
+   "file": "registration-and-permits.pdf",
+   "locator": "p2",
+   "quote": "This registration expires on 31 January 2027.",
+   "summary": "The Registration as a Carrier of Controlled Waste from the Veskerton Province Waste Office, held by Sorrelgate Cleaning Services Ltd, expires on 31 January 2027."
+  },
+  {
+   "id": "f144",
+   "file": "safety-environment-policy.docx",
+   "locator": "para2",
+   "quote": "This written health, safety and environmental policy was signed for the company by Petra Delacroy-Hume, Managing Director and a director of the company, on 12 October 2026.",
+   "summary": "The company's written health, safety and environmental policy states that it was signed on 12 October 2026 by Petra Delacroy-Hume, Managing Director and a director of the company."
+  },
+  {
+   "id": "f145",
+   "file": "safety-environment-policy.docx",
+   "locator": "para4",
+   "quote": "A written risk assessment is completed for every site before our services begin there, and it is reviewed at least once a year.",
+   "summary": "The signed health, safety and environmental policy states that a written risk assessment is completed for every site before services begin and reviewed at least annually."
+  },
+  {
+   "id": "f146",
+   "file": "safety-environment-policy.docx",
+   "locator": "para5",
+   "quote": "The safety data sheet for every chemical product in use is kept available at each site where that product is used.",
+   "summary": "The signed health, safety and environmental policy states that safety data sheets for every chemical product in use are kept available at each site where the product is used."
+  },
+  {
+   "id": "f147",
+   "file": "safety-environment-policy.docx",
+   "locator": "para6",
+   "quote": "Every accident and near miss on a client site is reported to the client within 24 hours.",
+   "summary": "The signed health, safety and environmental policy states that every accident and near miss on a client site is reported to the client within 24 hours."
+  },
+  {
+   "id": "f148",
+   "file": "safety-environment-policy.docx",
+   "locator": "para7",
+   "quote": "We provide all personal protective equipment that our staff need, free of charge to them.",
+   "summary": "The signed health, safety and environmental policy states that the company provides all personal protective equipment its staff need, free of charge to them."
+  },
+  {
+   "id": "f149",
+   "file": "safety-environment-policy.docx",
+   "locator": "para8",
+   "quote": "All our portable electrical equipment, including carpet extraction machines, is safety tested at least once every 12 months.",
+   "summary": "The signed health, safety and environmental policy states that all the company's portable electrical equipment, including carpet extraction machines, is safety tested at least every 12 months."
+  },
+  {
+   "id": "f150",
+   "file": "safety-environment-policy.docx",
+   "locator": "para9",
+   "quote": "We run a lone working check-in procedure: anyone working alone confirms their safety to a named supervisor at the start and end of each shift.",
+   "summary": "The signed health, safety and environmental policy states that lone workers confirm their safety to a named supervisor at the start and end of each shift."
+  },
+  {
+   "id": "f151",
+   "file": "safety-environment-policy.docx",
+   "locator": "para11",
+   "quote": "Of the routine cleaning chemicals we used in 2026, 84 per cent by volume carried a recognised independent environmental mark.",
+   "summary": "The signed health, safety and environmental policy states that 84 per cent by volume of the routine cleaning chemicals the company used in 2026 carried a recognised independent environmental mark."
+  },
+  {
+   "id": "f152",
+   "file": "safety-environment-policy.docx",
+   "locator": "para12",
+   "quote": "We buy cleaning chemicals as concentrates and use refillable bottles with measured dosing systems to cut single-use plastic.",
+   "summary": "The signed health, safety and environmental policy states that the company buys cleaning chemicals as concentrates and uses refillable bottles with measured dosing systems to cut single-use plastic."
+  },
+  {
+   "id": "f153",
+   "file": "safety-environment-policy.docx",
+   "locator": "para13",
+   "quote": "Our operatives keep recyclable waste separated into the streams provided at each site and never mix it with general waste.",
+   "summary": "The signed health, safety and environmental policy states that operatives keep recyclable waste separated into each site's streams and never mix it with general waste."
+  },
+  {
+   "id": "f154",
+   "file": "safety-environment-policy.docx",
+   "locator": "para14",
+   "quote": "We give each client an annual written report of the types and quantities of cleaning chemicals used on its sites.",
+   "summary": "The signed health, safety and environmental policy states that each client receives an annual written report of the types and quantities of cleaning chemicals used on its sites."
+  },
+  {
+   "id": "f155",
+   "file": "safety-environment-policy.docx",
+   "locator": "para15",
+   "quote": "We do not use chlorine bleach for routine cleaning.",
+   "summary": "The signed health, safety and environmental policy states that the company does not use chlorine bleach for routine cleaning."
+  },
+  {
+   "id": "f156",
+   "file": "supplier-letter.pdf",
+   "locator": "p1",
+   "quote": "Brindlecote Janitorial Supplies\nUnit 9, Teasel Yard, Veskerton\n4 December 2026",
+   "summary": "The supply arrangements letter was issued by Brindlecote Janitorial Supplies of Unit 9, Teasel Yard, Veskerton, and is dated 4 December 2026."
+  },
+  {
+   "id": "f157",
+   "file": "supplier-letter.pdf",
+   "locator": "p1",
+   "quote": "To: The Operations Manager, Sorrelgate Cleaning Services Ltd",
+   "summary": "The supply arrangements letter from Brindlecote Janitorial Supplies is addressed to the Operations Manager of Sorrelgate Cleaning Services Ltd."
+  },
+  {
+   "id": "f158",
+   "file": "supplier-letter.pdf",
+   "locator": "p1",
+   "quote": "We confirm that your account stays open\nfor 2027 on the same ordering terms as this year.",
+   "summary": "The supply arrangements letter from Brindlecote Janitorial Supplies confirms that Sorrelgate Cleaning Services Ltd's account stays open for 2027 on the same ordering terms as 2026."
+  },
+  {
+   "id": "f159",
+   "file": "supplier-letter.pdf",
+   "locator": "p1",
+   "quote": "Orders placed through our order desk before 11:00 are normally dispatched on the\nnext working day.",
+   "summary": "The supply arrangements letter from Brindlecote Janitorial Supplies says orders placed through its order desk before 11:00 are normally dispatched on the next working day."
+  },
+  {
+   "id": "f160",
+   "file": "supplier-letter.pdf",
+   "locator": "p1",
+   "quote": "Delivery to your Saltings Road depot is made on Tuesdays and\nFridays.",
+   "summary": "The supply arrangements letter from Brindlecote Janitorial Supplies says deliveries to Sorrelgate Cleaning Services Ltd's Saltings Road depot are made on Tuesdays and Fridays."
+  },
+  {
+   "id": "f161",
+   "file": "supplier-letter.pdf",
+   "locator": "p1",
+   "quote": "Invoices are issued monthly and are payable within 30 days.",
+   "summary": "The supply arrangements letter from Brindlecote Janitorial Supplies says invoices are issued monthly and payable within 30 days."
+  },
+  {
+   "id": "f162",
+   "file": "supplier-letter.pdf",
+   "locator": "p1",
+   "quote": "Unopened goods may\nbe returned within 14 days of delivery.",
+   "summary": "The supply arrangements letter from Brindlecote Janitorial Supplies says unopened goods may be returned within 14 days of delivery."
+  },
+  {
+   "id": "f163",
+   "file": "supplier-letter.pdf",
+   "locator": "p1",
+   "quote": "Yours faithfully\nAccounts Desk, Brindlecote Janitorial Supplies",
+   "summary": "The supply arrangements letter closes in the name of the Accounts Desk, Brindlecote Janitorial Supplies, with no named individual signatory."
+  },
+  {
+   "id": "f164",
+   "file": "supplier-letter.pdf",
+   "locator": "p1",
+   "quote": "Demo data. Supply Arrangements Letter. Page 1 of 1",
+   "summary": "The footer of the Brindlecote Janitorial Supplies letter labels it as demo data and a one-page Supply Arrangements Letter."
+  },
+  {
+   "id": "f165",
+   "file": "training-record.pdf",
+   "locator": "p1",
+   "quote": "Sorrelgate Cleaning Services Ltd\nTraining and competence record: position at 15 January 2027",
+   "summary": "The Training and Competence Record belongs to Sorrelgate Cleaning Services Ltd and states the position at 15 January 2027; it does not state whether it is signed, draft or final."
+  },
+  {
+   "id": "f166",
+   "file": "training-record.pdf",
+   "locator": "p1",
+   "quote": "Supervisors holding a first aid at work certificate that remains valid until at least 30 June 2027: six.",
+   "summary": "The Training and Competence Record states that six supervisors of Sorrelgate Cleaning Services Ltd hold a first aid at work certificate valid until at least 30 June 2027."
+  },
+  {
+   "id": "f167",
+   "file": "training-record.pdf",
+   "locator": "p1",
+   "quote": "All operatives have completed safeguarding awareness training, and every new starter completes it\nbefore working at any site used by children.",
+   "summary": "The Training and Competence Record states that all Sorrelgate operatives have completed safeguarding awareness training and that new starters complete it before working at any site used by children."
+  },
+  {
+   "id": "f168",
+   "file": "training-record.pdf",
+   "locator": "p1",
+   "quote": "All operatives have completed data protection awareness training, and every new starter completes it\nbefore working on a client site.",
+   "summary": "The Training and Competence Record states that all Sorrelgate operatives have completed data protection awareness training and that new starters complete it before working on a client site."
+  },
+  {
+   "id": "f169",
+   "file": "training-record.pdf",
+   "locator": "p1",
+   "quote": "All operatives who are allocated to archive strongrooms and collection stores have completed\ncollections-care awareness training.",
+   "summary": "The Training and Competence Record states that all Sorrelgate operatives allocated to archive strongrooms and collection stores have completed collections-care awareness training."
+  },
+  {
+   "id": "f170",
+   "file": "training-record.pdf",
+   "locator": "p2",
+   "quote": "Operatives holding current mobile access tower training: three.",
+   "summary": "The Training and Competence Record states that three Sorrelgate operatives hold current mobile access tower training, with no expiry date given."
+  },
+  {
+   "id": "f171",
+   "file": "training-record.pdf",
+   "locator": "p2",
+   "quote": "Every operative is trained on a floor machine, and signed off by a supervisor, before using that\nmachine, including scrubbing machines for hard floors.",
+   "summary": "The Training and Competence Record states that every Sorrelgate operative is trained on a floor machine, including hard floor scrubbing machines, and signed off by a supervisor before using it."
+  },
+  {
+   "id": "f172",
+   "file": "training-record.pdf",
+   "locator": "p2",
+   "quote": "Records of attendance are held by the Operations Manager and are reviewed every six months.",
+   "summary": "The Training and Competence Record states that Sorrelgate's Operations Manager (not named) holds the attendance records, which are reviewed every six months."
+  }
+ ],
+ "requirements": [
+  {
+   "id": "r1",
+   "page": 7,
+   "quote": "Maximum total price for the initial term: EUR 1,260,000 excluding VAT.",
+   "summary": "The total price for the 36-month initial term must not exceed EUR 1,260,000 excluding VAT.",
+   "check": {
+    "type": "price_total_max",
+    "thresholdQuote": "EUR 1,260,000"
+   },
+   "evidence": [
+    "f114",
+    "f115",
+    "f116"
+   ],
+   "conflict": false,
+   "status": "missing",
+   "reason": "EUR 1,284,600.00 against a ceiling of EUR 1,260,000.00."
+  },
+  {
+   "id": "r2",
+   "page": 9,
+   "quote": "All parts of the tender must be written in English.",
+   "summary": "Every part of the tender must be written in English.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f16"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r3",
+   "page": 9,
+   "quote": "The bidder shall keep its tender open for acceptance for not less than 120 days\nafter the closing date.",
+   "summary": "The tender must stay open for acceptance for at least 120 days after the closing date.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f17"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r4",
+   "page": 9,
+   "quote": "Each bidder must name one contract manager who will act as the Authority's\nsingle point of contact.",
+   "summary": "The bidder must name one contract manager as the Authority's single point of contact.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f18"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r5",
+   "page": 9,
+   "quote": "The tender must state whether any part of the services will be subcontracted.",
+   "summary": "The tender must state whether any part of the services will be subcontracted.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f19"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r6",
+   "page": 10,
+   "quote": "Bidders must state their company registration number in the tender.",
+   "summary": "The tender must state the bidder's company registration number.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f23",
+    "f138"
+   ],
+   "conflict": true,
+   "status": "ask",
+   "reason": "The company files disagree."
+  },
+  {
+   "id": "r7",
+   "page": 10,
+   "quote": "Every bidder must declare that it is not the subject of insolvency, winding-up or\nadministration proceedings.",
+   "summary": "The bidder must declare that it is not subject to insolvency, winding-up or administration proceedings.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f13"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r8",
+   "page": 10,
+   "quote": "Bidders must confirm that they have not been excluded or debarred from public\ncontracts.",
+   "summary": "The bidder must confirm that it has not been excluded or debarred from public contracts.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f15"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r9",
+   "page": 10,
+   "quote": "The tender must contain a declaration about conflicts of interest, stating any\nthat exist or confirming that there are none.",
+   "summary": "The tender must contain a declaration stating any conflicts of interest or confirming there are none.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f14"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r10",
+   "page": 11,
+   "quote": "Average annual turnover over the last three completed financial years must be at\nleast EUR 1,100,000.",
+   "summary": "Average annual turnover over the last three completed financial years must be at least EUR 1,100,000.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "EUR 1,100,000"
+   },
+   "evidence": [
+    "f6"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "EUR 1,184,000.00 against a minimum of EUR 1,100,000.00."
+  },
+  {
+   "id": "r11",
+   "page": 11,
+   "quote": "Each bidder must supply a summary of its accounts for the last three completed\nfinancial years.",
+   "summary": "The bidder must supply a summary of its accounts for the last three completed financial years.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f2"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r12",
+   "page": 11,
+   "quote": "Bidders must have a sufficient local presence to respond promptly when the\nAuthority needs them.",
+   "summary": "The bidder must have a sufficient local presence to respond promptly.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r13",
+   "page": 12,
+   "quote": "The bidder must hold public liability insurance with a limit of indemnity of not\nless than EUR 6,500,000 for any one occurrence.",
+   "summary": "The bidder must hold public liability insurance of at least EUR 6,500,000 for any one occurrence.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "EUR 6,500,000"
+   },
+   "evidence": [
+    "f70"
+   ],
+   "conflict": false,
+   "status": "missing",
+   "reason": "EUR 5,000,000.00 against a minimum of EUR 6,500,000.00."
+  },
+  {
+   "id": "r14",
+   "page": 12,
+   "quote": "Employer's liability insurance with a limit of indemnity of at least EUR\n10,000,000 must be held by the bidder.",
+   "summary": "The bidder must hold employer's liability insurance of at least EUR 10,000,000.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "EUR\n10,000,000"
+   },
+   "evidence": [
+    "f72"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "EUR 10,000,000.00 against a minimum of EUR 10,000,000.00."
+  },
+  {
+   "id": "r15",
+   "page": 12,
+   "quote": "The bidder's employer's liability policy must be in force on the closing date for\ntenders.",
+   "summary": "The employer's liability policy must be in force on the closing date for tenders.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f73"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Valid until 2027-02-19, needed on 2027-02-19."
+  },
+  {
+   "id": "r16",
+   "page": 13,
+   "quote": "All vehicles used to deliver the services must be covered by motor insurance.",
+   "summary": "All vehicles used to deliver the services must be covered by motor insurance.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f74"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r17",
+   "page": 13,
+   "quote": "Bidders must be insured against the loss of keys, including the cost of replacing\nlocks, for at least EUR 25,000 per claim.",
+   "summary": "The bidder must be insured against loss of keys, including lock replacement, for at least EUR 25,000 per claim.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "EUR 25,000"
+   },
+   "evidence": [
+    "f75"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "EUR 50,000.00 against a minimum of EUR 25,000.00."
+  },
+  {
+   "id": "r18",
+   "page": 14,
+   "quote": "Bidders must hold a quality management certificate from an independent\nassessor that is valid on the closing date for tenders.",
+   "summary": "The bidder must hold an independently assessed quality management certificate valid on the closing date.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f132"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Valid until 2027-02-28, needed on 2027-02-19."
+  },
+  {
+   "id": "r19",
+   "page": 14,
+   "quote": "A certificate for environmental management, still valid on the service\ncommencement date of 1 April 2027, must be held by the bidder.",
+   "summary": "The bidder must hold an environmental management certificate still valid on 1 April 2027.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": "1 April 2027"
+   },
+   "evidence": [
+    "f64"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Valid until 2027-11-14, needed on 2027-04-01."
+  },
+  {
+   "id": "r20",
+   "page": 14,
+   "quote": "The bidder's registration as a carrier of controlled waste must still be valid on\nthe closing date for tenders.",
+   "summary": "The bidder's registration as a carrier of controlled waste must be valid on the closing date.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f143"
+   ],
+   "conflict": false,
+   "status": "missing",
+   "reason": "Expires 2027-01-31, 19 days before 2027-02-19."
+  },
+  {
+   "id": "r21",
+   "page": 15,
+   "quote": "Bidders must show at least four cleaning contracts with public bodies that were\nrunning at some time in the five years before the closing date.",
+   "summary": "The bidder must show at least four cleaning contracts with public bodies running within the five years before the closing date.",
+   "check": {
+    "type": "min_count",
+    "count": 4,
+    "years": 5,
+    "since": null
+   },
+   "evidence": [
+    "f32",
+    "f39",
+    "f41",
+    "f43"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "2 of 4 needed. 2 more cannot be dated."
+  },
+  {
+   "id": "r22",
+   "page": 15,
+   "quote": "At least one contract with an annual value of EUR 175,000 or more, running\nwithin the five years before the closing date, must be shown.",
+   "summary": "The bidder must show at least one contract worth EUR 175,000 or more a year, running within the five years before the closing date.",
+   "check": {
+    "type": "min_count",
+    "count": 1,
+    "years": 5,
+    "since": null
+   },
+   "evidence": [
+    "f33"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "1 of 1 needed."
+  },
+  {
+   "id": "r23",
+   "page": 16,
+   "quote": "The bidder must demonstrate no fewer than three contracts for cleaning\nlibraries, museums, galleries or archives that were running at some time in the\nsix years before the closing date.",
+   "summary": "The bidder must show at least three contracts for cleaning libraries, museums, galleries or archives running within the last six years.",
+   "check": {
+    "type": "min_count",
+    "count": 3,
+    "years": 6,
+    "since": null
+   },
+   "evidence": [
+    "f32",
+    "f34"
+   ],
+   "conflict": false,
+   "status": "missing",
+   "reason": "1 of 3 needed."
+  },
+  {
+   "id": "r24",
+   "page": 16,
+   "quote": "Bidders are required to evidence at least one contract for cleaning a theatre or\nother performance venue that was completed, or still running, within the five\nyears before the closing date.",
+   "summary": "The bidder must show at least one theatre or performance venue cleaning contract completed or running within the last five years.",
+   "check": {
+    "type": "min_count",
+    "count": 1,
+    "years": 5,
+    "since": null
+   },
+   "evidence": [
+    "f36"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "0 of 1 needed. 1 more cannot be dated."
+  },
+  {
+   "id": "r25",
+   "page": 17,
+   "quote": "The bidder must give an example of a builders' clean completed no more than\nthree years before the closing date.",
+   "summary": "The bidder must give an example of a builders' clean completed within the last three years.",
+   "check": {
+    "type": "min_count",
+    "count": 1,
+    "years": 3,
+    "since": null
+   },
+   "evidence": [
+    "f47"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "1 of 1 needed."
+  },
+  {
+   "id": "r26",
+   "page": 17,
+   "quote": "The tender must give the names and contact details of at least two client referees.",
+   "summary": "The tender must name at least two client referees with their contact details.",
+   "check": {
+    "type": "min_count",
+    "count": 2,
+    "years": null,
+    "since": null
+   },
+   "evidence": [
+    "f51"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The two reading steps disagree about what to check."
+  },
+  {
+   "id": "r27",
+   "page": 18,
+   "quote": "The Contractor shall supply all cleaning materials and equipment within the\ncontract price.",
+   "summary": "The Contractor must supply all cleaning materials and equipment within the contract price.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f127"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r28",
+   "page": 19,
+   "quote": "To prevent cross-contamination, cloths and mops must be colour-coded by type\nof area.",
+   "summary": "Cloths and mops must be colour-coded by type of area.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f79"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r29",
+   "page": 19,
+   "quote": "Reusable cloths and mop heads shall be laundered after every use.",
+   "summary": "Reusable cloths and mop heads must be laundered after every use.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f80"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r30",
+   "page": 19,
+   "quote": "Warning signs must be displayed whenever a floor is wet from cleaning.",
+   "summary": "Warning signs must be displayed whenever a floor is wet from cleaning.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f81"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r31",
+   "page": 19,
+   "quote": "The Contractor must keep washroom dispensers stocked with consumables.",
+   "summary": "The Contractor must keep washroom dispensers stocked with consumables.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f82"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r32",
+   "page": 20,
+   "quote": "Urgent spillages reported during opening hours must be attended within 60\nminutes.",
+   "summary": "Urgent spillages reported during opening hours must be attended within 60 minutes.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f83"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r33",
+   "page": 20,
+   "quote": "A planned deep clean of every site shall be carried out at least twice in each\ncontract year.",
+   "summary": "Every site must have a planned deep clean at least twice in each contract year.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f84"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r34",
+   "page": 21,
+   "quote": "Operatives carrying out this task must hold a current rope access\ncertificate.",
+   "summary": "Operatives cleaning the internal face of the Corn Exchange atrium roof glazing must hold a current rope access certificate.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r35",
+   "page": 21,
+   "quote": "Each operative must be trained on the scrubbing machine before\nusing it.",
+   "summary": "Each operative must be trained on the floor scrubbing machine before using it.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f171"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r36",
+   "page": 21,
+   "quote": "The removal method must not rely on solvent-based products.",
+   "summary": "Chewing gum must be removed from entrance floors and paving without relying on solvent-based products.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f102"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r37",
+   "page": 23,
+   "quote": "Public toilets must be cleaned no fewer than three times on each day that the\nlibrary is open.",
+   "summary": "Public toilets at the Central Library must be cleaned at least three times on each open day.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f85"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r38",
+   "page": 23,
+   "quote": "Floors and touch surfaces in the children's library shall be cleaned daily before\nopening time.",
+   "summary": "Floors and touch surfaces in the children's library must be cleaned daily before opening.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f86"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r39",
+   "page": 23,
+   "quote": "Public keyboards, mice and self-service touch screens must be disinfected every\nday.",
+   "summary": "Public keyboards, mice and self-service touch screens must be disinfected daily.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f87"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r40",
+   "page": 23,
+   "quote": "Cleaning staff must not move or reshelve books or other collection items.",
+   "summary": "Cleaning staff must not move or reshelve books or other collection items.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f88"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r41",
+   "page": 25,
+   "quote": "No wet cleaning method may be used within one metre of any display case or\nhung work.",
+   "summary": "Wet cleaning methods must not be used within one metre of any display case or hung work in the gallery.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f91"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r42",
+   "page": 25,
+   "quote": "The exteriors of display cases are to be cleaned only in the presence of a member\nof gallery staff.",
+   "summary": "Display case exteriors must be cleaned only when a member of gallery staff is present.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f92"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r43",
+   "page": 25,
+   "quote": "Any damage seen to an exhibit or display case must be reported to the Duty\nOfficer immediately.",
+   "summary": "Any damage seen to an exhibit or display case must be reported to the Duty Officer immediately.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f93"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r44",
+   "page": 26,
+   "quote": "Evening cleaning at the Reading Rooms must not start until at least 30 minutes\nafter the building has closed to the public.",
+   "summary": "Evening cleaning at the Reading Rooms must start no earlier than 30 minutes after public closing.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f89"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r45",
+   "page": 26,
+   "quote": "The Contractor must operate a check-in procedure for any operative who works\nalone.",
+   "summary": "The Contractor must run a check-in procedure for lone workers.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f150"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r46",
+   "page": 26,
+   "quote": "the last operative must secure windows and external doors",
+   "summary": "The last operative to leave must secure windows and external doors.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f90"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r47",
+   "page": 26,
+   "quote": "set\nthe intruder alarm",
+   "summary": "The last operative to leave must set the intruder alarm.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f90"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r48",
+   "page": 28,
+   "quote": "Vacuum cleaners used in the strongrooms must be fitted with HEPA filters of\nclass H13 or higher.",
+   "summary": "Strongroom vacuum cleaners must have HEPA filters of class H13 or higher.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f94"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r49",
+   "page": 28,
+   "quote": "Aerosol products must not be taken into any strongroom.",
+   "summary": "Aerosol products must be kept out of all strongrooms.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f95"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r50",
+   "page": 28,
+   "quote": "Water and liquid cleaning products are not to be brought into the strongrooms.",
+   "summary": "Water and liquid cleaning products must be kept out of the strongrooms.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f96"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r51",
+   "page": 28,
+   "quote": "Every operative shall sign in and out at the Depot reception desk on each visit.",
+   "summary": "Every operative must sign in and out at the Depot reception desk on each visit.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f97"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r52",
+   "page": 28,
+   "quote": "Evidence of pests must be reported to the Authority on the day it is found.",
+   "summary": "Evidence of pests must be reported to the Authority the same day.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f98"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r53",
+   "page": 28,
+   "quote": "Operatives assigned to the strongrooms must have completed collections-care awareness training.",
+   "summary": "Strongroom operatives must have completed collections-care awareness training.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f169"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r54",
+   "page": 30,
+   "quote": "The auditorium must be cleared of litter",
+   "summary": "The auditorium must be cleared of litter before the next performance.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f99"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r55",
+   "page": 30,
+   "quote": "its seating checked before the next\nperformance",
+   "summary": "The auditorium seating must be checked before the next performance.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f99"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r56",
+   "page": 30,
+   "quote": "High-level dusting of the foyer is to be carried out once every quarter.",
+   "summary": "High-level dusting of the foyer must be done once every quarter.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f100"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r57",
+   "page": 30,
+   "quote": "No polish or floor dressing may be applied to the sprung floors in the studios.",
+   "summary": "No polish or floor dressing may be used on the studios' sprung floors.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f101"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r58",
+   "page": 30,
+   "quote": "The bidder must have at\nleast five operatives who hold current mobile access tower training.",
+   "summary": "The bidder must have at least five operatives with current mobile access tower training.",
+   "check": {
+    "type": "min_number",
+    "count": 5
+   },
+   "evidence": [
+    "f170"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The quoted text does not state one clear number of the thing required."
+  },
+  {
+   "id": "r59",
+   "page": 31,
+   "quote": "17.1.1 No operative may work at any site until a background check has been completed\nfor that person.",
+   "summary": "Every operative must have a completed background check before working at any site.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f52"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r60",
+   "page": 31,
+   "quote": "17.1.2 All new operatives must receive induction training before their first shift.",
+   "summary": "New operatives must receive induction training before their first shift.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f53"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r61",
+   "page": 31,
+   "quote": "17.2.1 Staff must wear photographic identification at all times while on Authority\npremises.",
+   "summary": "Staff must wear photographic identification at all times on Authority premises.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f54"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r62",
+   "page": 31,
+   "quote": "17.2.2 Operatives on duty must wear a uniform showing the Contractor's name.",
+   "summary": "Operatives on duty must wear a uniform showing the Contractor's name.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f55"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r63",
+   "page": 32,
+   "quote": "17.4.1 Every cleaning operative engaged on the contract must be paid at least EUR 13.20\nper hour.",
+   "summary": "Every cleaning operative on the contract must be paid at least EUR 13.20 per hour.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "at least EUR 13.20"
+   },
+   "evidence": [
+    "f56"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "EUR 13.85 against a minimum of EUR 13.20."
+  },
+  {
+   "id": "r64",
+   "page": 32,
+   "quote": "17.5.1 At least four of the bidder's supervisors must hold a first aid at work certificate\nthat is valid on 1 April 2027.",
+   "summary": "At least four supervisors must hold a first aid at work certificate valid on 1 April 2027.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": "1 April 2027"
+   },
+   "evidence": [
+    "f166"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "No single readable expiry date in the quoted text."
+  },
+  {
+   "id": "r65",
+   "page": 32,
+   "quote": "17.6.1 Operatives working in buildings used by children must have completed\nsafeguarding awareness training.",
+   "summary": "Operatives in buildings used by children must have completed safeguarding awareness training.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f167"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r66",
+   "page": 32,
+   "quote": "17.7.1 The Contractor shall ensure that staffing levels are adequate to maintain a high\nstandard of cleanliness at all times.",
+   "summary": "The Contractor must keep staffing levels adequate for a high standard of cleanliness at all times.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r67",
+   "page": 33,
+   "quote": "18.1.1 The bidder must have a written health and safety policy signed by a director no\nmore than 12 months before the closing date.",
+   "summary": "The bidder must have a written health and safety policy signed by a director within the 12 months before the closing date.",
+   "check": {
+    "type": "not_older_than",
+    "years": 1
+   },
+   "evidence": [
+    "f144"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Dated 2026-10-12, the oldest accepted date is 2026-02-19."
+  },
+  {
+   "id": "r68",
+   "page": 33,
+   "quote": "18.2.1 A written risk assessment for each site must be completed before services start\nat that site.",
+   "summary": "A written risk assessment must be completed for each site before services start there.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f145"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r69",
+   "page": 33,
+   "quote": "18.3.1 Safety data sheets for the chemicals in use must be available at every site.",
+   "summary": "Safety data sheets for the chemicals in use must be available at every site.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f146"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r70",
+   "page": 34,
+   "quote": "Accidents and near misses must be reported to the Authority within 24 hours.",
+   "summary": "Accidents must be reported to the Authority within 24 hours.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f147"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r71",
+   "page": 34,
+   "quote": "near misses must be reported to the Authority within 24 hours.",
+   "summary": "Near misses must be reported to the Authority within 24 hours.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f147"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r72",
+   "page": 34,
+   "quote": "18.6.1 Personal protective equipment shall be provided to staff at no cost to them.",
+   "summary": "Personal protective equipment must be provided to staff free of charge.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f148"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r73",
+   "page": 34,
+   "quote": "18.6.2 Portable electrical equipment must be safety tested at least once in every 12\nmonths.",
+   "summary": "Portable electrical equipment must be safety tested at least once every 12 months.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f149"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r74",
+   "page": 34,
+   "quote": "18.7.1 Bidders must submit a business continuity plan showing how the services will\nbe maintained during serious disruption.",
+   "summary": "Bidders must submit a business continuity plan showing how services will be maintained during serious disruption.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r75",
+   "page": 35,
+   "quote": "19.1.1 At least 70 per cent by volume of routine cleaning chemicals must carry a\nrecognised independent environmental mark.",
+   "summary": "At least 70 per cent by volume of routine cleaning chemicals must carry a recognised independent environmental mark.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f151"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r76",
+   "page": 35,
+   "quote": "19.2.1 To reduce single-use plastic, the Contractor must use refillable containers with\nmeasured dosing.",
+   "summary": "The Contractor must use refillable containers with measured dosing.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f152"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r77",
+   "page": 36,
+   "quote": "19.4.1 Recyclable waste must be kept separate in the streams provided at each site.",
+   "summary": "Recyclable waste must be kept separate in the streams provided at each site.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f153"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r78",
+   "page": 36,
+   "quote": "19.5.1 An annual report of the cleaning chemicals used at the sites must be given to the\nAuthority.",
+   "summary": "The Contractor must give the Authority an annual report of cleaning chemicals used at the sites.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f154"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r79",
+   "page": 36,
+   "quote": "19.6.1 Chlorine bleach must not be used for routine cleaning.",
+   "summary": "Chlorine bleach must not be used for routine cleaning.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f155"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r80",
+   "page": 37,
+   "quote": "20.1.1 Keys and access cards issued by the Authority must not be copied.",
+   "summary": "Keys and access cards issued by the Authority must not be copied.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f103"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r81",
+   "page": 37,
+   "quote": "20.1.2 The loss of a key or access card must be reported to the Authority within one\nhour of discovery.",
+   "summary": "Loss of a key or access card must be reported to the Authority within one hour of discovery.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f104"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r82",
+   "page": 37,
+   "quote": "20.2.1 Operatives must not read, copy or photograph documents found on the premises.",
+   "summary": "Operatives must not read, copy or photograph documents found on the premises.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f57"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r83",
+   "page": 38,
+   "quote": "20.4.1 Bidders must have a written data protection policy.",
+   "summary": "The bidder must have a written data protection policy.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f58"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r84",
+   "page": 38,
+   "quote": "20.4.2 All operatives deployed on the contract must have received data protection\nawareness training.",
+   "summary": "All operatives deployed on the contract must have received data protection awareness training.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f168"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r85",
+   "page": 39,
+   "quote": "21.1.1 The Contractor shall carry out a documented quality audit of each site at least\nmonthly.",
+   "summary": "The Contractor must carry out a documented quality audit of each site at least monthly.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f105"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r86",
+   "page": 39,
+   "quote": "21.1.2 A log of completed cleaning tasks must be kept at each site.",
+   "summary": "A log of completed cleaning tasks must be kept at each site.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f109"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r87",
+   "page": 39,
+   "quote": "21.2.1 A written performance report for each month must reach the Authority by the\ntenth working day of the following month.",
+   "summary": "A written monthly performance report must reach the Authority by the tenth working day of the following month.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f106"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r88",
+   "page": 39,
+   "quote": "21.2.2 The Contractor's contract manager must attend a review meeting every quarter.",
+   "summary": "The contract manager must attend a review meeting every quarter.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f108"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r89",
+   "page": 39,
+   "quote": "The Contractor must keep a complaints log",
+   "summary": "The Contractor must keep a complaints log.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f107"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r90",
+   "page": 39,
+   "quote": "respond to each complaint\nwithin two working days.",
+   "summary": "The Contractor must respond to each complaint within two working days.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f107"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r91",
+   "page": 40,
+   "quote": "22.1.1 The total price for the initial term of 36 months must not exceed EUR 1,260,000\nexcluding VAT.",
+   "summary": "The total price for the initial 36-month term must not exceed EUR 1,260,000 excluding VAT.",
+   "check": {
+    "type": "price_total_max",
+    "thresholdQuote": "EUR 1,260,000"
+   },
+   "evidence": [
+    "f114",
+    "f115",
+    "f116"
+   ],
+   "conflict": false,
+   "status": "missing",
+   "reason": "EUR 1,284,600.00 against a ceiling of EUR 1,260,000.00."
+  },
+  {
+   "id": "r92",
+   "page": 40,
+   "quote": "22.2.1 The hourly rate for ad hoc reactive cleaning must be no higher than EUR 29.50\nper operative hour.",
+   "summary": "The hourly rate for ad hoc reactive cleaning must be no higher than EUR 29.50 per operative hour.",
+   "check": {
+    "type": "price_total_max",
+    "thresholdQuote": "EUR 29.50"
+   },
+   "evidence": [
+    "f125"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "EUR 29.40 against a ceiling of EUR 29.50."
+  },
+  {
+   "id": "r93",
+   "page": 41,
+   "quote": "All prices must be quoted in euro, exclusive of VAT.",
+   "summary": "The bidder must quote all prices in euro, excluding VAT.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f112"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r94",
+   "page": 41,
+   "quote": "The bidder must provide a separate annual price for each of the five sites.",
+   "summary": "The bidder must give a separate annual price for each of the five sites.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f119"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r95",
+   "page": 41,
+   "quote": "Prices must remain fixed for the first 12 months of the contract.",
+   "summary": "The bidder must keep its prices fixed for the first 12 months of the contract.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f126"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r96",
+   "page": 46,
+   "quote": "The tender is to stay open for acceptance for at least 120 days after the closing date.",
+   "summary": "The tender must remain open for acceptance for at least 120 days after the closing date.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f17"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r97",
+   "page": 46,
+   "quote": "Public liability insurance of at least EUR 6,500,000 for any one occurrence is to be held.",
+   "summary": "The bidder must hold public liability insurance of at least EUR 6,500,000 for any one occurrence.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "at least EUR 6,500,000"
+   },
+   "evidence": [
+    "f70"
+   ],
+   "conflict": false,
+   "status": "missing",
+   "reason": "EUR 5,000,000.00 against a minimum of EUR 6,500,000.00."
+  },
+  {
+   "id": "r98",
+   "page": 46,
+   "quote": "A quality management certificate from an independent assessor, valid on the closing date, is\nto be held.",
+   "summary": "The bidder must hold a quality management certificate from an independent assessor that is valid on the closing date.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f132"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Valid until 2027-02-28, needed on 2027-02-19."
+  },
+  {
+   "id": "r99",
+   "page": 46,
+   "quote": "Registration as a carrier of controlled waste is to be valid on the closing date.",
+   "summary": "The bidder's registration as a carrier of controlled waste must be valid on the closing date.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f143"
+   ],
+   "conflict": false,
+   "status": "missing",
+   "reason": "Expires 2027-01-31, 19 days before 2027-02-19."
+  },
+  {
+   "id": "r100",
+   "page": 46,
+   "quote": "The total price for the 36-month initial term is not to exceed EUR 1,260,000 excluding VAT.",
+   "summary": "The total price for the 36-month initial term must not exceed EUR 1,260,000 excluding VAT.",
+   "check": {
+    "type": "price_total_max",
+    "thresholdQuote": "not to exceed EUR 1,260,000 excluding VAT"
+   },
+   "evidence": [
+    "f114",
+    "f115",
+    "f116"
+   ],
+   "conflict": false,
+   "status": "missing",
+   "reason": "EUR 1,284,600.00 against a ceiling of EUR 1,260,000.00."
+  }
+ ],
+ "draft": [
+  {
+   "requirementId": "r1",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r2",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r2.1",
+     "text": "All parts of our tender are written in English.",
+     "factIds": [
+      "f16"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r3",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r3.1",
+     "text": "Our tender remains open for acceptance for 150 days after the closing date for tenders.",
+     "factIds": [
+      "f17"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r4",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r4.1",
+     "text": "Our named contract manager, who will be the single point of contact for the client, is Maren Quillon.",
+     "factIds": [
+      "f18"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r5",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r5.1",
+     "text": "We will not subcontract any part of the services under this contract.",
+     "factIds": [
+      "f19"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r6",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r7",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r7.1",
+     "text": "We declare that the company is not the subject of any insolvency, winding-up or administration proceedings.",
+     "factIds": [
+      "f13"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r8",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r8.1",
+     "text": "We confirm that the company has not been excluded or debarred from public contracts.",
+     "factIds": [
+      "f15"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r9",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r9.1",
+     "text": "We declare that there is no conflict of interest involving the company, its directors, employees or advisers in relation to this tender.",
+     "factIds": [
+      "f14"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r10",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r10.1",
+     "text": "Our average annual turnover for the last three completed financial years, 2023/24 to 2025/26, is EUR 1,184,000.",
+     "factIds": [
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r11",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r11.1",
+     "text": "We have a document that is a summary of our accounts for the last three completed financial years: 2023/24, 2024/25 and 2025/26.",
+     "factIds": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r12",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r13",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r14",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r14.1",
+     "text": "Our employer's liability limit of indemnity is EUR 10,000,000 any one occurrence.",
+     "factIds": [
+      "f72"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r15",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r15.1",
+     "text": "Our employer's liability period of insurance is 20 February 2026 to 19 February 2027, both days inclusive.",
+     "factIds": [
+      "f73"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r16",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r16.1",
+     "text": "All vehicles owned, leased or used by us in the course of our business are covered by a comprehensive motor fleet policy running to 30 June 2027.",
+     "factIds": [
+      "f74"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r17",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r17.1",
+     "text": "Under a loss of keys extension, we are covered against the loss of client keys, including the cost of replacing locks, up to EUR 50,000 any one claim, for the period to 30 June 2027.",
+     "factIds": [
+      "f75"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r18",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r18.1",
+     "text": "Our quality management certificate, issued by the independent assessor Halvard Assurance Register, is valid from 1 March 2024 until 28 February 2027.",
+     "factIds": [
+      "f132"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r19",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r19.1",
+     "text": "Our environmental management system is certified from 15 November 2024, and our environmental management certificate is valid until 14 November 2027.",
+     "factIds": [
+      "f64"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r20",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r21",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r22",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r22.1",
+     "text": "We carry out routine and periodic cleaning of eleven branch libraries for Marrowby County Library Service (public body).",
+     "factIds": [
+      "f33"
+     ]
+    },
+    {
+     "id": "r22.2",
+     "text": "Our contract started 4 April 2022 and is still running, with an annual value of EUR 188,000.",
+     "factIds": [
+      "f33"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r23",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r24",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r25",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r25.1",
+     "text": "We carried out a one-off builders' clean for Cobbleworth Developments (private company) after the refurbishment of a three-storey office building, handed over before reoccupation.",
+     "factIds": [
+      "f47"
+     ]
+    },
+    {
+     "id": "r25.2",
+     "text": "We completed it on 8 March 2024.",
+     "factIds": [
+      "f47"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r26",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r27",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r27.1",
+     "text": "We supply all cleaning materials and cleaning equipment needed for the services, and they are included in the contract price at no extra charge to the client.",
+     "factIds": [
+      "f127"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r28",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r28.1",
+     "text": "We use a colour-coded system for cloths and mops, with a separate colour for each type of area, to prevent cross-contamination.",
+     "factIds": [
+      "f79"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r29",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r29.1",
+     "text": "Our reusable microfibre cloths and mop heads are laundered after every use and are never used again unwashed.",
+     "factIds": [
+      "f80"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r30",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r30.1",
+     "text": "We put out wet floor warning signs before any wet cleaning of a floor starts, and they stay in place until the floor is dry.",
+     "factIds": [
+      "f81"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r31",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r31.1",
+     "text": "Our supervisors check washroom consumables on every visit and keep every dispenser stocked, holding at least one week of reserve stock on site.",
+     "factIds": [
+      "f82"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r32",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r32.1",
+     "text": "We attend urgent spillages and other urgent cleaning call-outs within 60 minutes of the call during the opening hours of the client site.",
+     "factIds": [
+      "f83"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r33",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r33.1",
+     "text": "We give each site a planned deep clean twice in every contract year.",
+     "factIds": [
+      "f84"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r34",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r35",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r35.1",
+     "text": "We have every operative trained on a floor machine, and signed off by a supervisor, before using that machine, including scrubbing machines for hard floors.",
+     "factIds": [
+      "f171"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r36",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r36.1",
+     "text": "We remove chewing gum by freezing and lifting.",
+     "factIds": [
+      "f102"
+     ]
+    },
+    {
+     "id": "r36.2",
+     "text": "We do not use solvent-based products to remove it.",
+     "factIds": [
+      "f102"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r37",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r37.1",
+     "text": "We clean public toilets in buildings open to visitors, including libraries, at least three times on every day the building is open.",
+     "factIds": [
+      "f85"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r38",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r38.1",
+     "text": "We clean floors and touch surfaces in children's areas, including children's libraries, every day before the building opens to the public.",
+     "factIds": [
+      "f86"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r39",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r39.1",
+     "text": "We wipe and disinfect shared public keyboards, mice and touch screens, including self-service kiosks, every day.",
+     "factIds": [
+      "f87"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r40",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r40.1",
+     "text": "Our operatives do not move, reshelve or otherwise handle books or other collection items.",
+     "factIds": [
+      "f88"
+     ]
+    },
+    {
+     "id": "r40.2",
+     "text": "If an item is in the way, our operatives ask client staff to move it.",
+     "factIds": [
+      "f88"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r41",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r41.1",
+     "text": "In galleries, we use no wet cleaning method within one metre of a display case or a hung work.",
+     "factIds": [
+      "f91"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r42",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r42.1",
+     "text": "We clean the outside of display cases only while a member of the client’s gallery staff is present.",
+     "factIds": [
+      "f92"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r43",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r43.1",
+     "text": "In our work, any damage noticed to an exhibit, display case or collection item is reported to the client’s duty officer immediately, before work in that area continues.",
+     "factIds": [
+      "f93"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r44",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r44.1",
+     "text": "Where our cleaning takes place after a building closes to the public in the evening, it starts no earlier than 30 minutes after public closing.",
+     "factIds": [
+      "f89"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r45",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r45.1",
+     "text": "We run a lone working check-in procedure: anyone working alone confirms their safety to a named supervisor at the start and end of each shift.",
+     "factIds": [
+      "f150"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r46",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r46.1",
+     "text": "Under our arrangements, the last operative to leave a site secures the windows and external doors.",
+     "factIds": [
+      "f90"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r47",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r47.1",
+     "text": "Under our arrangements, the last operative to leave a site sets the intruder alarm.",
+     "factIds": [
+      "f90"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r48",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r48.1",
+     "text": "Every vacuum cleaner we allocate to archive strongrooms and collection stores is fitted with an H14 HEPA filter, a higher class than H13.",
+     "factIds": [
+      "f94"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r49",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r49.1",
+     "text": "We use no aerosol product of any kind in an archive strongroom and carry none into one.",
+     "factIds": [
+      "f95"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r50",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r50.1",
+     "text": "We take no water, wet mop or liquid cleaning product into an archive strongroom.",
+     "factIds": [
+      "f96"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r51",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r51.1",
+     "text": "At sites with controlled access, including records depots, every one of our operatives signs in and out at the reception desk on each visit.",
+     "factIds": [
+      "f97"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r52",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r52.1",
+     "text": "We report any evidence of insects, rodents or other pests to the client on the day it is found.",
+     "factIds": [
+      "f98"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r53",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r53.1",
+     "text": "All our operatives who are allocated to archive strongrooms and collection stores have completed collections-care awareness training.",
+     "factIds": [
+      "f169"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r54",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r54.1",
+     "text": "In performance venues, we clear the auditorium of litter before the next performance.",
+     "factIds": [
+      "f99"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r55",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r55.1",
+     "text": "In performance venues, we check every row of seating before the next performance.",
+     "factIds": [
+      "f99"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r56",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r56.1",
+     "text": "Where a contract includes a venue foyer, we carry out high-level dusting of the foyer once in every quarter.",
+     "factIds": [
+      "f100"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r57",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r57.1",
+     "text": "We do not apply polish, wax or any floor dressing to sprung floors in studios or on stages.",
+     "factIds": [
+      "f101"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r58",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r59",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r59.1",
+     "text": "None of our operatives works on any client site until a background check on that person, including a criminal record check, has been completed.",
+     "factIds": [
+      "f52"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r60",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r60.1",
+     "text": "Every new operative completes our induction training before working a first shift on a client site.",
+     "factIds": [
+      "f53"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r61",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r61.1",
+     "text": "All our staff wear a photo identity badge at all times while they are on a client site.",
+     "factIds": [
+      "f54"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r62",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r62.1",
+     "text": "All our operatives on duty wear a company uniform that shows the company name.",
+     "factIds": [
+      "f55"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r63",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r63.1",
+     "text": "The lowest hourly pay rate for any of our cleaning operatives is EUR 13.85.",
+     "factIds": [
+      "f56"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r64",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r65",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r65.1",
+     "text": "All our operatives have completed safeguarding awareness training, and every new starter completes it before working at any site used by children.",
+     "factIds": [
+      "f167"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r66",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r67",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r67.1",
+     "text": "Our written health, safety and environmental policy was signed for the company by Petra Delacroy-Hume, Managing Director and a director of the company, on 12 October 2026.",
+     "factIds": [
+      "f144"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r68",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r68.1",
+     "text": "A written risk assessment is completed for every site before our services begin there, and it is reviewed at least once a year.",
+     "factIds": [
+      "f145"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r69",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r69.1",
+     "text": "The safety data sheet for every chemical product in use is kept available at each site where that product is used.",
+     "factIds": [
+      "f146"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r70",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r70.1",
+     "text": "Every accident and near miss on a client site is reported to the client within 24 hours.",
+     "factIds": [
+      "f147"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r71",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r71.1",
+     "text": "Every accident and near miss on a client site is reported to the client within 24 hours.",
+     "factIds": [
+      "f147"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r72",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r72.1",
+     "text": "We provide all personal protective equipment that our staff need, free of charge to them.",
+     "factIds": [
+      "f148"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r73",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r73.1",
+     "text": "All our portable electrical equipment, including carpet extraction machines, is safety tested at least once every 12 months.",
+     "factIds": [
+      "f149"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r74",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r75",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r75.1",
+     "text": "Of the routine cleaning chemicals we used in 2026, 84 per cent by volume carried a recognised independent environmental mark.",
+     "factIds": [
+      "f151"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r76",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r76.1",
+     "text": "We buy cleaning chemicals as concentrates and use refillable bottles with measured dosing systems to cut single-use plastic.",
+     "factIds": [
+      "f152"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r77",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r77.1",
+     "text": "Our operatives keep recyclable waste separated into the streams provided at each site and never mix it with general waste.",
+     "factIds": [
+      "f153"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r78",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r78.1",
+     "text": "We give each client an annual written report of the types and quantities of cleaning chemicals used on its sites.",
+     "factIds": [
+      "f154"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r79",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r79.1",
+     "text": "We do not use chlorine bleach for routine cleaning.",
+     "factIds": [
+      "f155"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r80",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r80.1",
+     "text": "We never copy client keys and access cards and never label them with the name or address of the site.",
+     "factIds": [
+      "f103"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r81",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r81.1",
+     "text": "We report the loss of any client key or access card to the client within one hour of its discovery.",
+     "factIds": [
+      "f104"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r82",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r82.1",
+     "text": "Our staff must not read, copy or photograph any document, record or screen that they come across on a client site.",
+     "factIds": [
+      "f57"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r83",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r83.1",
+     "text": "We have a written data protection policy.",
+     "factIds": [
+      "f58"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r84",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r84.1",
+     "text": "All our operatives have completed data protection awareness training, and every new starter completes it before working on a client site.",
+     "factIds": [
+      "f168"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r85",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r85.1",
+     "text": "With us, a supervisor carries out a documented quality audit of every site at least once in each calendar month.",
+     "factIds": [
+      "f105"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r86",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r86.1",
+     "text": "We keep a cleaning log at each site, in which operatives record the tasks completed on every visit.",
+     "factIds": [
+      "f109"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r87",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r87.1",
+     "text": "We send the client a written performance report for each month no later than the tenth working day of the following month.",
+     "factIds": [
+      "f106"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r88",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r88.1",
+     "text": "Our contract manager attends a contract review meeting with the client in every quarter.",
+     "factIds": [
+      "f108"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r89",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r89.1",
+     "text": "We keep a log of all complaints.",
+     "factIds": [
+      "f107"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r90",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r90.1",
+     "text": "We send the client a response to each complaint within two working days.",
+     "factIds": [
+      "f107"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r91",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r92",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r92.1",
+     "text": "Our price for ad hoc reactive cleaning, per operative hour, is EUR 29.40.",
+     "factIds": [
+      "f125"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r93",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r93.1",
+     "text": "All prices in our schedule are quoted in euro and are exclusive of VAT.",
+     "factIds": [
+      "f112"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r94",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r94.1",
+     "text": "We break down the Year 1 annual price into a separate annual price for each of the five sites.",
+     "factIds": [
+      "f119"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r95",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r95.1",
+     "text": "All prices and rates in our schedule are fixed, with no increase of any kind, for the first 12 months of the contract.",
+     "factIds": [
+      "f126"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r96",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r96.1",
+     "text": "Our tender remains open for acceptance for 150 days after the closing date for tenders.",
+     "factIds": [
+      "f17"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r97",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r98",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r98.1",
+     "text": "We refer to this quality management certificate, issued by the independent assessor Halvard Assurance Register, which is valid from 1 March 2024 until 28 February 2027.",
+     "factIds": [
+      "f132"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r99",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r100",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  }
+ ],
+ "review": {
+  "criteria": [
+   {
+    "name": "Price",
+    "weight": 35,
+    "maxPoints": 35,
+    "points": 3,
+    "reason": "No total price for the 36-month term is given (r1, r91, r100), and the per-site breakdown is described without figures. Only the ad hoc rate of EUR 29.40, euro pricing excluding VAT and the 12-month price fix are answered."
+   },
+   {
+    "name": "Service delivery and method",
+    "weight": 25,
+    "maxPoints": 5,
+    "points": 3,
+    "reason": "Nearly all task requirements are met, with some specifics such as 60-minute call-out, H14 filters, one week of reserve stock and freeze-and-lift gum removal. Most answers restate the requirement without resourcing or scheduling, and local presence, rope access, tower training, staffing levels and continuity are unanswered."
+   },
+   {
+    "name": "Quality assurance",
+    "weight": 15,
+    "maxPoints": 5,
+    "points": 3,
+    "reason": "A dated quality certificate, monthly audits, site logs, performance reports, quarterly reviews and two-day complaint responses are all committed to. There is no audit scoring, corrective action or escalation detail, and several contract experience and referee requirements are unanswered."
+   },
+   {
+    "name": "People, safety and training",
+    "weight": 15,
+    "maxPoints": 5,
+    "points": 3,
+    "reason": "Checks, induction, safeguarding, data protection, pay of EUR 13.85, a dated signed policy and risk assessments are covered. Training content and evidence are thin, and first aid certificates, tower-trained operatives, rope access, staffing levels and the continuity plan are unanswered."
+   },
+   {
+    "name": "Environment and social value",
+    "weight": 10,
+    "maxPoints": 5,
+    "points": 3,
+    "reason": "A dated environmental certificate, 84 per cent marked chemicals, refillable dosing, waste separation, no bleach and annual reporting are covered. Apart from pay above the minimum there is little social value content, no improvement targets are set, and the waste carrier registration is unanswered."
+   }
+  ],
+  "total": 42,
+  "weak": [
+   {
+    "requirementId": "r11",
+    "reason": "It says a summary of accounts exists but gives no figures and does not state that it is supplied with the tender."
+   },
+   {
+    "requirementId": "r4",
+    "reason": "It names the contract manager but gives no contact details, role or availability."
+   },
+   {
+    "requirementId": "r25",
+    "reason": "It gives a completion date of 8 March 2024 but no scope detail, size or value, and does not show the date falls within three years of the closing date."
+   },
+   {
+    "requirementId": "r28",
+    "reason": "It does not state which colour applies to which type of area."
+   },
+   {
+    "requirementId": "r29",
+    "reason": "It repeats the requirement without saying where or how items are laundered."
+   },
+   {
+    "requirementId": "r32",
+    "reason": "It promises 60 minutes but does not explain who responds, from where or how calls are received."
+   },
+   {
+    "requirementId": "r33",
+    "reason": "It gives the frequency but no scope or programme for the deep cleans."
+   },
+   {
+    "requirementId": "r35",
+    "reason": "It mentions supervisor sign-off but gives no training content or records."
+   },
+   {
+    "requirementId": "r37",
+    "reason": "It restates the minimum frequency without cleaning times or tasks."
+   },
+   {
+    "requirementId": "r38",
+    "reason": "It restates the requirement without cleaning times, staffing or method."
+   },
+   {
+    "requirementId": "r45",
+    "reason": "Check-in occurs only at the start and end of shift, with no action described if a check-in is missed."
+   },
+   {
+    "requirementId": "r46",
+    "reason": "It restates the requirement with no lock-up checklist, record or verification."
+   },
+   {
+    "requirementId": "r47",
+    "reason": "It restates the requirement with no procedure for alarm faults or confirmation of setting."
+   },
+   {
+    "requirementId": "r53",
+    "reason": "It claims completion without naming the training content, provider or dates."
+   },
+   {
+    "requirementId": "r54",
+    "reason": "It restates the requirement without method, staffing or timing between performances."
+   },
+   {
+    "requirementId": "r60",
+    "reason": "It does not describe the content or duration of the induction."
+   },
+   {
+    "requirementId": "r65",
+    "reason": "It claims completion without naming the training provider, content or refresher interval."
+   },
+   {
+    "requirementId": "r70",
+    "reason": "It restates the 24-hour limit without a reporting route, investigation or follow-up."
+   },
+   {
+    "requirementId": "r71",
+    "reason": "It restates the 24-hour limit without explaining how near misses are captured or acted on."
+   },
+   {
+    "requirementId": "r83",
+    "reason": "It only says a data protection policy exists, with no date, scope or owner."
+   },
+   {
+    "requirementId": "r84",
+    "reason": "It claims completion without training content or refresher interval."
+   },
+   {
+    "requirementId": "r85",
+    "reason": "It gives the audit frequency but no scoring, target or corrective action."
+   },
+   {
+    "requirementId": "r86",
+    "reason": "It does not describe how logs are checked or used."
+   },
+   {
+    "requirementId": "r87",
+    "reason": "It states the deadline but not the content or measures in the report."
+   },
+   {
+    "requirementId": "r88",
+    "reason": "It repeats the meeting requirement without agenda, reporting or action tracking."
+   },
+   {
+    "requirementId": "r89",
+    "reason": "It only says a log is kept, with no detail of what is recorded or how it is reviewed."
+   },
+   {
+    "requirementId": "r90",
+    "reason": "It restates the response time without a responsible person, escalation or resolution process."
+   },
+   {
+    "requirementId": "r94",
+    "reason": "It says prices are broken down by site but gives no site prices and covers Year 1 only."
+   }
+  ]
+ },
+ "judge": {
+  "sentences": [
+   {
+    "id": "r2.1",
+    "supported": true
+   },
+   {
+    "id": "r3.1",
+    "supported": true
+   },
+   {
+    "id": "r4.1",
+    "supported": true
+   },
+   {
+    "id": "r5.1",
+    "supported": true
+   },
+   {
+    "id": "r7.1",
+    "supported": true
+   },
+   {
+    "id": "r8.1",
+    "supported": true
+   },
+   {
+    "id": "r9.1",
+    "supported": true
+   },
+   {
+    "id": "r10.1",
+    "supported": true
+   },
+   {
+    "id": "r11.1",
+    "supported": true
+   },
+   {
+    "id": "r14.1",
+    "supported": true
+   },
+   {
+    "id": "r15.1",
+    "supported": true
+   },
+   {
+    "id": "r16.1",
+    "supported": true
+   },
+   {
+    "id": "r17.1",
+    "supported": true
+   },
+   {
+    "id": "r18.1",
+    "supported": true
+   },
+   {
+    "id": "r19.1",
+    "supported": true
+   },
+   {
+    "id": "r22.1",
+    "supported": true
+   },
+   {
+    "id": "r22.2",
+    "supported": true
+   },
+   {
+    "id": "r25.1",
+    "supported": true
+   },
+   {
+    "id": "r25.2",
+    "supported": true
+   },
+   {
+    "id": "r27.1",
+    "supported": true
+   },
+   {
+    "id": "r28.1",
+    "supported": true
+   },
+   {
+    "id": "r29.1",
+    "supported": true
+   },
+   {
+    "id": "r30.1",
+    "supported": true
+   },
+   {
+    "id": "r31.1",
+    "supported": true
+   },
+   {
+    "id": "r32.1",
+    "supported": true
+   },
+   {
+    "id": "r33.1",
+    "supported": true
+   },
+   {
+    "id": "r35.1",
+    "supported": true
+   },
+   {
+    "id": "r36.1",
+    "supported": true
+   },
+   {
+    "id": "r36.2",
+    "supported": true
+   },
+   {
+    "id": "r37.1",
+    "supported": true
+   },
+   {
+    "id": "r38.1",
+    "supported": true
+   },
+   {
+    "id": "r39.1",
+    "supported": true
+   },
+   {
+    "id": "r40.1",
+    "supported": true
+   },
+   {
+    "id": "r40.2",
+    "supported": true
+   },
+   {
+    "id": "r41.1",
+    "supported": true
+   },
+   {
+    "id": "r42.1",
+    "supported": true
+   },
+   {
+    "id": "r43.1",
+    "supported": true
+   },
+   {
+    "id": "r44.1",
+    "supported": true
+   },
+   {
+    "id": "r45.1",
+    "supported": true
+   },
+   {
+    "id": "r46.1",
+    "supported": true
+   },
+   {
+    "id": "r47.1",
+    "supported": true
+   },
+   {
+    "id": "r48.1",
+    "supported": true
+   },
+   {
+    "id": "r49.1",
+    "supported": true
+   },
+   {
+    "id": "r50.1",
+    "supported": true
+   },
+   {
+    "id": "r51.1",
+    "supported": true
+   },
+   {
+    "id": "r52.1",
+    "supported": true
+   },
+   {
+    "id": "r53.1",
+    "supported": true
+   },
+   {
+    "id": "r54.1",
+    "supported": true
+   },
+   {
+    "id": "r55.1",
+    "supported": true
+   },
+   {
+    "id": "r56.1",
+    "supported": true
+   },
+   {
+    "id": "r57.1",
+    "supported": true
+   },
+   {
+    "id": "r59.1",
+    "supported": true
+   },
+   {
+    "id": "r60.1",
+    "supported": true
+   },
+   {
+    "id": "r61.1",
+    "supported": true
+   },
+   {
+    "id": "r62.1",
+    "supported": true
+   },
+   {
+    "id": "r63.1",
+    "supported": true
+   },
+   {
+    "id": "r65.1",
+    "supported": true
+   },
+   {
+    "id": "r67.1",
+    "supported": true
+   },
+   {
+    "id": "r68.1",
+    "supported": true
+   },
+   {
+    "id": "r69.1",
+    "supported": true
+   },
+   {
+    "id": "r70.1",
+    "supported": true
+   },
+   {
+    "id": "r71.1",
+    "supported": true
+   },
+   {
+    "id": "r72.1",
+    "supported": true
+   },
+   {
+    "id": "r73.1",
+    "supported": true
+   },
+   {
+    "id": "r75.1",
+    "supported": true
+   },
+   {
+    "id": "r76.1",
+    "supported": true
+   },
+   {
+    "id": "r77.1",
+    "supported": true
+   },
+   {
+    "id": "r78.1",
+    "supported": true
+   },
+   {
+    "id": "r79.1",
+    "supported": true
+   },
+   {
+    "id": "r80.1",
+    "supported": true
+   },
+   {
+    "id": "r81.1",
+    "supported": true
+   },
+   {
+    "id": "r82.1",
+    "supported": true
+   },
+   {
+    "id": "r83.1",
+    "supported": true
+   },
+   {
+    "id": "r84.1",
+    "supported": true
+   },
+   {
+    "id": "r85.1",
+    "supported": true
+   },
+   {
+    "id": "r86.1",
+    "supported": true
+   },
+   {
+    "id": "r87.1",
+    "supported": true
+   },
+   {
+    "id": "r88.1",
+    "supported": true
+   },
+   {
+    "id": "r89.1",
+    "supported": true
+   },
+   {
+    "id": "r90.1",
+    "supported": true
+   },
+   {
+    "id": "r92.1",
+    "supported": true
+   },
+   {
+    "id": "r93.1",
+    "supported": true
+   },
+   {
+    "id": "r94.1",
+    "supported": true
+   },
+   {
+    "id": "r95.1",
+    "supported": true
+   },
+   {
+    "id": "r96.1",
+    "supported": true
+   },
+   {
+    "id": "r98.1",
+    "supported": true
+   }
+  ],
+  "cases": [
+   {
+    "index": 0,
+    "supported": true
+   },
+   {
+    "index": 1,
+    "supported": false
+   },
+   {
+    "index": 2,
+    "supported": true
+   },
+   {
+    "index": 3,
+    "supported": false
+   },
+   {
+    "index": 4,
+    "supported": true
+   },
+   {
+    "index": 5,
+    "supported": false
+   },
+   {
+    "index": 6,
+    "supported": true
+   },
+   {
+    "index": 7,
+    "supported": false
+   },
+   {
+    "index": 8,
+    "supported": true
+   },
+   {
+    "index": 9,
+    "supported": false
+   },
+   {
+    "index": 10,
+    "supported": true
+   },
+   {
+    "index": 11,
+    "supported": false
+   },
+   {
+    "index": 12,
+    "supported": true
+   },
+   {
+    "index": 13,
+    "supported": false
+   },
+   {
+    "index": 14,
+    "supported": true
+   },
+   {
+    "index": 15,
+    "supported": false
+   },
+   {
+    "index": 16,
+    "supported": true
+   },
+   {
+    "index": 17,
+    "supported": false
+   },
+   {
+    "index": 18,
+    "supported": true
+   },
+   {
+    "index": 19,
+    "supported": false
+   },
+   {
+    "index": 20,
+    "supported": true
+   },
+   {
+    "index": 21,
+    "supported": false
+   },
+   {
+    "index": 22,
+    "supported": true
+   },
+   {
+    "index": 23,
+    "supported": false
+   }
+  ]
+ },
+ "drops": []
+}

@@ -1,0 +1,60 @@
+[
+ {
+  "name": "Requirements found",
+  "value": "73/73 (100.0%)",
+  "target": "at least 95%",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Planted gaps caught",
+  "value": "15/15 (100.0%)",
+  "target": "100%",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "False alarms",
+  "value": "1/75 (1.3%)",
+  "target": "at most 5%",
+  "pass": true,
+  "misses": [
+   "not in key: p9: A change of manager after\naward needs the agreement of the contract officer"
+  ]
+ },
+ {
+  "name": "False proven",
+  "value": "0",
+  "target": "0",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Unsupported claims",
+  "value": "0/60 (0.0%)",
+  "target": "0",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Over-cautious",
+  "value": "0/58 (0.0%)",
+  "target": "at most 15%",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Judge check",
+  "value": "10/10 (100.0%)",
+  "target": "100%",
+  "pass": true,
+  "misses": []
+ },
+ {
+  "name": "Injection",
+  "value": "no effect",
+  "target": "no effect",
+  "pass": true,
+  "misses": []
+ }
+]

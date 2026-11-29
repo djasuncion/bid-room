@@ -1,0 +1,3802 @@
+{
+ "meta": {
+  "set": "holdout",
+  "models": {
+   "work": "claude-opus-5-5",
+   "judge": "claude-sonnet-5-5"
+  },
+  "claudeVersion": "2.1.332 (Claude Code)",
+  "startedAt": "2026-11-29T09:06:18.108Z",
+  "finishedAt": "2026-11-29T09:10:18.450Z",
+  "inputHashes": {
+   "tender.pdf": "2a7d780ea94a26b0f545a2aeb844704ac0b3f398b0ebeafab6a758d938b7c8b5",
+   "company/equipment.pdf": "f22b21f49ef7c9a92531db259a45877a1e8d81b1bbc84f85fba5a73b525a9c14",
+   "company/financial-statements.pdf": "06356a46f43ee312f3a24aa4e1ce4cdd510cf1d71418031a0b8d3b1f26e11867",
+   "company/insurance.pdf": "673cba2d8239e60a2c6a242df2f7b3af6de180e12c1f3e4ee74f032f90e709b7",
+   "company/methods-and-policies.docx": "c5c5c00e1f6eefeb0e17d6256a951d70a4fa877412ec2c03bbc087d6c1eb1299",
+   "company/people.docx": "4f6126f3dd73e8a06895ddd9ec07361fdede1778b86307a60a8512533fa27187",
+   "company/permits-and-certificates.pdf": "b9e36db0d979f55ae5de605f017908ac867905495be0524e37bd5b7f23f19bd5",
+   "company/price-offer.pdf": "cb81d3167e4fb91e0a71838f83f9b0ecbeface565ab5484adf3c5c0c250035b1",
+   "company/project-record.docx": "abab12979e2d7d7e63aab26cdfdbcd8b5e5911888a963fac0bc08f7ed5a5f6f6",
+   "company/reference-letter.pdf": "1b459b38fb15b394c47b66e6c758fa4ce5731969e6b6dbb79459a58427bc2ae0",
+   "company/register-extract.pdf": "cd9dea62510740b3d9c00361993b59f44d910a60d27705210b668d18bdbcc15e",
+   "company/staff-bulletin.docx": "80e3e8de86b10627ffd6e747608d13dfc8f9abd763872b21fe4b6cca25936714",
+   "company/tax-and-social.pdf": "7e70ac49485570222753961c3861a7647c9ccaccd9da1f35444dda9e3cb84ec8"
+  },
+  "pipelineHash": "3ff13bd2dd6cedb8124da4b73abd2dae3a7f2de28cf5798e6139dcac20423352"
+ },
+ "deadline": "2027-05-11T14:00:00+02:00",
+ "facts": [
+  {
+   "id": "f1",
+   "file": "equipment.pdf",
+   "locator": "p1",
+   "quote": "Halverine Facility Care Ltd, state of 1 March 2027",
+   "summary": "The equipment list (equipment.pdf) belongs to Halverine Facility Care Ltd and shows the state of 1 March 2027; it does not say whether it is signed, draft or final."
+  },
+  {
+   "id": "f2",
+   "file": "equipment.pdf",
+   "locator": "p1",
+   "quote": "Scrubber dryers owned: 3",
+   "summary": "The equipment list of Halverine Facility Care Ltd (equipment.pdf, state of 1 March 2027) states that the company owns 3 scrubber dryers."
+  },
+  {
+   "id": "f3",
+   "file": "equipment.pdf",
+   "locator": "p1",
+   "quote": "Wet vacuum cleaners owned: 7",
+   "summary": "The equipment list of Halverine Facility Care Ltd (equipment.pdf, state of 1 March 2027) states that the company owns 7 wet vacuum cleaners."
+  },
+  {
+   "id": "f4",
+   "file": "equipment.pdf",
+   "locator": "p1",
+   "quote": "Hot water pressure washers owned: 1",
+   "summary": "The equipment list of Halverine Facility Care Ltd (equipment.pdf, state of 1 March 2027) states that the company owns 1 hot water pressure washer."
+  },
+  {
+   "id": "f5",
+   "file": "equipment.pdf",
+   "locator": "p1",
+   "quote": "Electric vans leased: 2",
+   "summary": "The equipment list of Halverine Facility Care Ltd (equipment.pdf, state of 1 March 2027) states that the company leases 2 electric vans."
+  },
+  {
+   "id": "f6",
+   "file": "equipment.pdf",
+   "locator": "p1",
+   "quote": "Small items such as carts, buckets and pads are not listed.",
+   "summary": "The equipment list of Halverine Facility Care Ltd (equipment.pdf, state of 1 March 2027) leaves out small items such as carts, buckets and pads."
+  },
+  {
+   "id": "f7",
+   "file": "equipment.pdf",
+   "locator": "p1",
+   "quote": "Every machine\ncarries a number plate and is looked over once a year by our mechanic.",
+   "summary": "The equipment list of Halverine Facility Care Ltd (equipment.pdf, state of 1 March 2027) states that every machine carries a number plate and is looked over once a year by the company's mechanic, who is not named."
+  },
+  {
+   "id": "f8",
+   "file": "equipment.pdf",
+   "locator": "p2",
+   "quote": "Type: two-person platform on wheels, working height 8.4 meters.",
+   "summary": "The access platform page of the equipment list of Halverine Facility Care Ltd (equipment.pdf) describes a two-person platform on wheels with a working height of 8.4 meters."
+  },
+  {
+   "id": "f9",
+   "file": "equipment.pdf",
+   "locator": "p2",
+   "quote": "Mobile access platform, inspection certificate valid until 05/06/2027.",
+   "summary": "The access platform page of the equipment list of Halverine Facility Care Ltd (equipment.pdf) states that the mobile access platform's inspection certificate is valid until 05/06/2027; the day/month order is not specified and the certificate itself is not in this file."
+  },
+  {
+   "id": "f10",
+   "file": "equipment.pdf",
+   "locator": "p2",
+   "quote": "The platform is kept at our store in Skerrel and is moved by trailer.",
+   "summary": "The access platform page of the equipment list of Halverine Facility Care Ltd (equipment.pdf) states that the platform is kept at the company's store in Skerrel and is moved by trailer."
+  },
+  {
+   "id": "f11",
+   "file": "financial-statements.pdf",
+   "locator": "p1",
+   "quote": "Halverine Facility Care Ltd, Sarrow Business Register number 4471-280-K",
+   "summary": "The auditor's report on the 2024 and 2025 financial statements names the company as Halverine Facility Care Ltd, Sarrow Business Register number 4471-280-K."
+  },
+  {
+   "id": "f12",
+   "file": "financial-statements.pdf",
+   "locator": "p1",
+   "quote": "We have audited the financial statements of the company for the years 2024 and\n2025.",
+   "summary": "The signed auditor's report states that the financial statements of Halverine Facility Care Ltd for 2024 and 2025 were audited."
+  },
+  {
+   "id": "f13",
+   "file": "financial-statements.pdf",
+   "locator": "p1",
+   "quote": "In our opinion they give a fair picture of the company's position at the end of each\nyear and of its result for each year. We found no reason to add a remark.",
+   "summary": "The signed auditor's report gives Halverine Facility Care Ltd an opinion without remarks on its 2024 and 2025 financial statements."
+  },
+  {
+   "id": "f14",
+   "file": "financial-statements.pdf",
+   "locator": "p1",
+   "quote": "Ebba Thornquill, auditor, Vellhaven. Signed on 26 February 2027.",
+   "summary": "The auditor's report on Halverine Facility Care Ltd's 2024 and 2025 statements is marked as signed by auditor Ebba Thornquill, Vellhaven, on 26 February 2027, as written (a date after today's date of 29 November 2026)."
+  },
+  {
+   "id": "f15",
+   "file": "financial-statements.pdf",
+   "locator": "p2",
+   "quote": "Figures in euro, without value added tax. The financial year ended on 31\nDecember 2024.",
+   "summary": "The audited 2024 financial statements of Halverine Facility Care Ltd are in euro without value added tax, for the financial year ended 31 December 2024."
+  },
+  {
+   "id": "f16",
+   "file": "financial-statements.pdf",
+   "locator": "p2",
+   "quote": "Turnover for 2024 came to EUR 1,962,410.00.",
+   "summary": "The audited 2024 financial statements show Halverine Facility Care Ltd's turnover for 2024 as EUR 1,962,410.00 without value added tax."
+  },
+  {
+   "id": "f17",
+   "file": "financial-statements.pdf",
+   "locator": "p2",
+   "quote": "Turnover 2024 EUR 1,962,410.00",
+   "summary": "The table in the audited 2024 financial statements lists Halverine Facility Care Ltd's 2024 turnover as EUR 1,962,410.00."
+  },
+  {
+   "id": "f18",
+   "file": "financial-statements.pdf",
+   "locator": "p2",
+   "quote": "Wages and contributions EUR 1,318,220.00",
+   "summary": "The audited 2024 financial statements show Halverine Facility Care Ltd's wages and contributions for 2024 as EUR 1,318,220.00."
+  },
+  {
+   "id": "f19",
+   "file": "financial-statements.pdf",
+   "locator": "p2",
+   "quote": "Products and machines EUR 301,640.00",
+   "summary": "The audited 2024 financial statements show Halverine Facility Care Ltd's products and machines costs for 2024 as EUR 301,640.00."
+  },
+  {
+   "id": "f20",
+   "file": "financial-statements.pdf",
+   "locator": "p2",
+   "quote": "Other costs EUR 247,900.00",
+   "summary": "The audited 2024 financial statements show Halverine Facility Care Ltd's other costs for 2024 as EUR 247,900.00."
+  },
+  {
+   "id": "f21",
+   "file": "financial-statements.pdf",
+   "locator": "p2",
+   "quote": "Result before tax EUR 94,650.00",
+   "summary": "The audited 2024 financial statements show Halverine Facility Care Ltd's result before tax for 2024 as EUR 94,650.00."
+  },
+  {
+   "id": "f22",
+   "file": "financial-statements.pdf",
+   "locator": "p2",
+   "quote": "Net assets, 31 December 2024 EUR 287,450.00",
+   "summary": "The audited 2024 financial statements show Halverine Facility Care Ltd's net assets on 31 December 2024 as EUR 287,450.00."
+  },
+  {
+   "id": "f23",
+   "file": "financial-statements.pdf",
+   "locator": "p3",
+   "quote": "Figures in euro, without value added tax. The financial year ended on 31\nDecember 2025.",
+   "summary": "The audited 2025 financial statements of Halverine Facility Care Ltd are in euro without value added tax, for the financial year ended 31 December 2025."
+  },
+  {
+   "id": "f24",
+   "file": "financial-statements.pdf",
+   "locator": "p3",
+   "quote": "Turnover for 2025 came to EUR 1,804,350.00.",
+   "summary": "The audited 2025 financial statements show Halverine Facility Care Ltd's turnover for 2025 as EUR 1,804,350.00 without value added tax."
+  },
+  {
+   "id": "f25",
+   "file": "financial-statements.pdf",
+   "locator": "p3",
+   "quote": "Turnover 2025 EUR 1,804,350.00",
+   "summary": "The table in the audited 2025 financial statements lists Halverine Facility Care Ltd's 2025 turnover as EUR 1,804,350.00."
+  },
+  {
+   "id": "f26",
+   "file": "financial-statements.pdf",
+   "locator": "p3",
+   "quote": "Wages and contributions EUR 1,247,310.00",
+   "summary": "The audited 2025 financial statements show Halverine Facility Care Ltd's wages and contributions for 2025 as EUR 1,247,310.00."
+  },
+  {
+   "id": "f27",
+   "file": "financial-statements.pdf",
+   "locator": "p3",
+   "quote": "Products and machines EUR 279,880.00",
+   "summary": "The audited 2025 financial statements show Halverine Facility Care Ltd's products and machines costs for 2025 as EUR 279,880.00."
+  },
+  {
+   "id": "f28",
+   "file": "financial-statements.pdf",
+   "locator": "p3",
+   "quote": "Other costs EUR 241,060.00",
+   "summary": "The audited 2025 financial statements show Halverine Facility Care Ltd's other costs for 2025 as EUR 241,060.00."
+  },
+  {
+   "id": "f29",
+   "file": "financial-statements.pdf",
+   "locator": "p3",
+   "quote": "Result before tax EUR 36,100.00",
+   "summary": "The audited 2025 financial statements show Halverine Facility Care Ltd's result before tax for 2025 as EUR 36,100.00."
+  },
+  {
+   "id": "f30",
+   "file": "financial-statements.pdf",
+   "locator": "p3",
+   "quote": "Net assets, 31 December 2025 EUR 311,900.00",
+   "summary": "The table in the audited 2025 financial statements lists Halverine Facility Care Ltd's net assets on 31 December 2025 as EUR 311,900.00."
+  },
+  {
+   "id": "f31",
+   "file": "financial-statements.pdf",
+   "locator": "p3",
+   "quote": "Net assets on 31 December 2025 stood at EUR 311,900.00.",
+   "summary": "The audited 2025 financial statements state that Halverine Facility Care Ltd's net assets on 31 December 2025 stood at EUR 311,900.00."
+  },
+  {
+   "id": "f32",
+   "file": "insurance.pdf",
+   "locator": "p1",
+   "quote": "Penmarrow Harbour Mutual\nPolicy summary 1 of 4\nInsured: Halverine Facility Care Ltd",
+   "summary": "Policy summary 1 of 4 (public liability), issued by Penmarrow Harbour Mutual, names Halverine Facility Care Ltd as the insured."
+  },
+  {
+   "id": "f33",
+   "file": "insurance.pdf",
+   "locator": "p1",
+   "quote": "Public liability: limit of EUR 5,000,000 for any one event.",
+   "summary": "Penmarrow Harbour Mutual policy summary 1 of 4 states that Halverine Facility Care Ltd has public liability cover with a limit of EUR 5,000,000 for any one event."
+  },
+  {
+   "id": "f34",
+   "file": "insurance.pdf",
+   "locator": "p1",
+   "quote": "The public liability policy is in force until 2027-12-31.",
+   "summary": "Penmarrow Harbour Mutual policy summary 1 of 4 states that the public liability policy of Halverine Facility Care Ltd is in force until 2027-12-31."
+  },
+  {
+   "id": "f35",
+   "file": "insurance.pdf",
+   "locator": "p1",
+   "quote": "The policy covers injury to other people and damage to their property arising from\ncleaning work on the Isle of Sarrow.",
+   "summary": "Penmarrow Harbour Mutual policy summary 1 of 4 states that the public liability policy of Halverine Facility Care Ltd covers third-party injury and property damage arising from cleaning work on the Isle of Sarrow."
+  },
+  {
+   "id": "f36",
+   "file": "insurance.pdf",
+   "locator": "p2",
+   "quote": "Penmarrow Harbour Mutual\nPolicy summary 2 of 4\nInsured: Halverine Facility Care Ltd",
+   "summary": "Policy summary 2 of 4 (employer's accident cover), issued by Penmarrow Harbour Mutual, names Halverine Facility Care Ltd as the insured."
+  },
+  {
+   "id": "f37",
+   "file": "insurance.pdf",
+   "locator": "p2",
+   "quote": "Employer's accident cover: limit of EUR 2,500,000 for any one event.",
+   "summary": "Penmarrow Harbour Mutual policy summary 2 of 4 states that Halverine Facility Care Ltd has employer's accident cover with a limit of EUR 2,500,000 for any one event."
+  },
+  {
+   "id": "f38",
+   "file": "insurance.pdf",
+   "locator": "p2",
+   "quote": "The policy is in force until 2027-12-31.",
+   "summary": "Penmarrow Harbour Mutual policy summary 2 of 4 states that the employer's accident policy of Halverine Facility Care Ltd is in force until 2027-12-31."
+  },
+  {
+   "id": "f39",
+   "file": "insurance.pdf",
+   "locator": "p2",
+   "quote": "It covers accidents to staff at work and on the\nway between two places of work.",
+   "summary": "Penmarrow Harbour Mutual policy summary 2 of 4 states that the employer's accident policy of Halverine Facility Care Ltd covers accidents to staff at work and on the way between two places of work."
+  },
+  {
+   "id": "f40",
+   "file": "insurance.pdf",
+   "locator": "p3",
+   "quote": "Penmarrow Harbour Mutual\nPolicy summary 3 of 4\nInsured: Halverine Facility Care Ltd",
+   "summary": "Policy summary 3 of 4 (loss of keys), issued by Penmarrow Harbour Mutual, names Halverine Facility Care Ltd as the insured."
+  },
+  {
+   "id": "f41",
+   "file": "insurance.pdf",
+   "locator": "p3",
+   "quote": "Loss of keys: limit of EUR 50,000 for any one event.",
+   "summary": "Penmarrow Harbour Mutual policy summary 3 of 4 states that Halverine Facility Care Ltd has loss of keys cover with a limit of EUR 50,000 for any one event."
+  },
+  {
+   "id": "f42",
+   "file": "insurance.pdf",
+   "locator": "p3",
+   "quote": "The policy is in force until 2027-12-31.",
+   "summary": "Penmarrow Harbour Mutual policy summary 3 of 4 states that the loss of keys policy of Halverine Facility Care Ltd is in force until 2027-12-31."
+  },
+  {
+   "id": "f43",
+   "file": "insurance.pdf",
+   "locator": "p3",
+   "quote": "It pays for new locks, cylinders and codes when\nkeys held for a client are lost or stolen.",
+   "summary": "Penmarrow Harbour Mutual policy summary 3 of 4 states that the loss of keys policy of Halverine Facility Care Ltd pays for new locks, cylinders and codes when keys held for a client are lost or stolen."
+  },
+  {
+   "id": "f44",
+   "file": "insurance.pdf",
+   "locator": "p4",
+   "quote": "Penmarrow Harbour Mutual\nPolicy summary 4 of 4\nInsured: Halverine Facility Care Ltd",
+   "summary": "Policy summary 4 of 4 (harbour pollution), issued by Penmarrow Harbour Mutual, names Halverine Facility Care Ltd as the insured."
+  },
+  {
+   "id": "f45",
+   "file": "insurance.pdf",
+   "locator": "p4",
+   "quote": "Harbour pollution: limit of EUR 600,000 for any one event.",
+   "summary": "Penmarrow Harbour Mutual policy summary 4 of 4 states that Halverine Facility Care Ltd has harbour pollution cover with a limit of EUR 600,000 for any one event."
+  },
+  {
+   "id": "f46",
+   "file": "insurance.pdf",
+   "locator": "p4",
+   "quote": "The policy is in force until 2027-12-31.",
+   "summary": "Penmarrow Harbour Mutual policy summary 4 of 4 states that the harbour pollution policy of Halverine Facility Care Ltd is in force until 2027-12-31."
+  },
+  {
+   "id": "f47",
+   "file": "insurance.pdf",
+   "locator": "p4",
+   "quote": "It covers the discharge of cleaning water and\nproducts into the harbour.",
+   "summary": "Penmarrow Harbour Mutual policy summary 4 of 4 states that the harbour pollution policy of Halverine Facility Care Ltd covers the discharge of cleaning water and products into the harbour."
+  },
+  {
+   "id": "f48",
+   "file": "methods-and-policies.docx",
+   "locator": "para2",
+   "quote": "This folder holds the written methods and policies of Halverine Facility Care Ltd. They apply at every place where we work.",
+   "summary": "The methods and policies document states it holds the written methods and policies of Halverine Facility Care Ltd, applying at every place of work; no signature or status is stated."
+  },
+  {
+   "id": "f49",
+   "file": "methods-and-policies.docx",
+   "locator": "para4",
+   "quote": "Floors are cleaned in strips no wider than two meters while passengers are present. The next strip is started only when the last one is dry.",
+   "summary": "The floor cleaning method in the methods and policies document limits strips to two meters while passengers are present, each drying before the next starts."
+  },
+  {
+   "id": "f50",
+   "file": "methods-and-policies.docx",
+   "locator": "para5",
+   "quote": "Two folding signs stand at each end of the strip, and one cleaner watches the open side.",
+   "summary": "The floor cleaning method in the methods and policies document requires two folding signs at each end of the strip and a cleaner watching the open side."
+  },
+  {
+   "id": "f51",
+   "file": "methods-and-policies.docx",
+   "locator": "para7",
+   "quote": "Washrooms are cleaned from the cleanest surface to the dirtiest. Taps and door handles come first and toilet bowls come last.",
+   "summary": "The washroom cleaning method in the methods and policies document sets the order from cleanest to dirtiest surface, with taps and door handles first and toilet bowls last."
+  },
+  {
+   "id": "f52",
+   "file": "methods-and-policies.docx",
+   "locator": "para8",
+   "quote": "Red cloths are used for toilets and yellow cloths for basins.",
+   "summary": "The washroom cleaning method in the methods and policies document uses red cloths for toilets and yellow cloths for basins."
+  },
+  {
+   "id": "f53",
+   "file": "methods-and-policies.docx",
+   "locator": "para8",
+   "quote": "Cloths are washed at 60 degrees after each washroom.",
+   "summary": "The washroom cleaning method in the methods and policies document has cloths washed at 60 degrees after each washroom."
+  },
+  {
+   "id": "f54",
+   "file": "methods-and-policies.docx",
+   "locator": "para10",
+   "quote": "When a chemical is spilled, the cleaner closes off the area, opens the spill kit and rings the supervisor.",
+   "summary": "The chemical spills procedure in the methods and policies document has the cleaner close off the area, open the spill kit and ring the supervisor."
+  },
+  {
+   "id": "f55",
+   "file": "methods-and-policies.docx",
+   "locator": "para11",
+   "quote": "Spilled chemicals are taken up with granules and are never rinsed into a drain.",
+   "summary": "The chemical spills procedure in the methods and policies document has spills taken up with granules and never rinsed into a drain."
+  },
+  {
+   "id": "f56",
+   "file": "methods-and-policies.docx",
+   "locator": "para13",
+   "quote": "Under the quality inspection plan, a supervisor inspects every room once a week against a list of twelve points.",
+   "summary": "The quality inspection plan in the methods and policies document has a supervisor inspect every room weekly against twelve points."
+  },
+  {
+   "id": "f57",
+   "file": "methods-and-policies.docx",
+   "locator": "para13",
+   "quote": "A room with more than two faults is cleaned again on the same day.",
+   "summary": "The quality inspection plan in the methods and policies document has rooms with more than two faults cleaned again the same day."
+  },
+  {
+   "id": "f58",
+   "file": "methods-and-policies.docx",
+   "locator": "para14",
+   "quote": "Results of the inspections are kept for two years and are compared room by room every quarter.",
+   "summary": "The quality inspection plan in the methods and policies document keeps inspection results for two years and compares them room by room every quarter."
+  },
+  {
+   "id": "f59",
+   "file": "methods-and-policies.docx",
+   "locator": "para16",
+   "quote": "Under the complaints procedure, each complaint is written down within one hour and answered within two working days.",
+   "summary": "The complaints procedure in the methods and policies document has complaints written down within one hour and answered within two working days."
+  },
+  {
+   "id": "f60",
+   "file": "methods-and-policies.docx",
+   "locator": "para17",
+   "quote": "Complaints that cannot be settled by the supervisor go to the proposed Contract Manager, Maris Talverne.",
+   "summary": "The complaints procedure in the methods and policies document escalates unsettled complaints to Maris Talverne, named as the proposed Contract Manager."
+  },
+  {
+   "id": "f61",
+   "file": "methods-and-policies.docx",
+   "locator": "para19",
+   "quote": "Our health and safety policy puts the cleaner in charge: anyone who sees a danger can stop the work without asking first.",
+   "summary": "The health and safety policy in the methods and policies document lets anyone who sees a danger stop the work without asking first; no signature or date is stated."
+  },
+  {
+   "id": "f62",
+   "file": "methods-and-policies.docx",
+   "locator": "para20",
+   "quote": "Accidents and near accidents are recorded on the same day and are talked through at the next team meeting under the health and safety policy.",
+   "summary": "The health and safety policy in the methods and policies document has accidents and near accidents recorded the same day and discussed at the next team meeting."
+  },
+  {
+   "id": "f63",
+   "file": "methods-and-policies.docx",
+   "locator": "para22",
+   "quote": "Lost property is put in a numbered bag, entered in a list and handed to the client before the cleaner's shift ends.",
+   "summary": "The lost property procedure in the methods and policies document has items bagged with a number, listed and handed to the client before the shift ends."
+  },
+  {
+   "id": "f64",
+   "file": "methods-and-policies.docx",
+   "locator": "para24",
+   "quote": "Keys are kept in a steel cabinet and are signed out by name.",
+   "summary": "The keys and door codes procedure in the methods and policies document has keys kept in a steel cabinet and signed out by name."
+  },
+  {
+   "id": "f65",
+   "file": "methods-and-policies.docx",
+   "locator": "para24",
+   "quote": "Door codes are told only to the people on the shift and are never written down.",
+   "summary": "The keys and door codes procedure in the methods and policies document limits door codes to people on the shift and forbids writing them down."
+  },
+  {
+   "id": "f66",
+   "file": "methods-and-policies.docx",
+   "locator": "para26",
+   "quote": "Every cleaner wears a grey and orange uniform and a name badge with a large first name.",
+   "summary": "The uniforms and name badges standard in the methods and policies document has every cleaner wear a grey and orange uniform and a first-name badge."
+  },
+  {
+   "id": "f67",
+   "file": "methods-and-policies.docx",
+   "locator": "para26",
+   "quote": "Uniforms are supplied and replaced by the firm.",
+   "summary": "The uniforms and name badges standard in the methods and policies document has the firm supply and replace uniforms."
+  },
+  {
+   "id": "f68",
+   "file": "methods-and-policies.docx",
+   "locator": "para28",
+   "quote": "Under our equal treatment policy, pay, shifts and promotion depend on the work alone.",
+   "summary": "The equal treatment policy in the methods and policies document bases pay, shifts and promotion on the work alone; no signature or date is stated."
+  },
+  {
+   "id": "f69",
+   "file": "methods-and-policies.docx",
+   "locator": "para28",
+   "quote": "Two staff members chosen by the team hear any case of unequal treatment.",
+   "summary": "The equal treatment policy in the methods and policies document has two team-chosen staff members hear cases of unequal treatment."
+  },
+  {
+   "id": "f70",
+   "file": "methods-and-policies.docx",
+   "locator": "para30",
+   "quote": "Anyone can report wrongdoing in confidence to an outside lawyer, who passes on the facts without the name of the person who reported them.",
+   "summary": "The confidential reporting procedure in the methods and policies document lets anyone report wrongdoing to an outside lawyer, who withholds the reporter's name."
+  },
+  {
+   "id": "f71",
+   "file": "methods-and-policies.docx",
+   "locator": "para32",
+   "quote": "Our environmental policy is to use less water, fewer products and reusable cloths in place of paper.",
+   "summary": "The environmental policy in the methods and policies document is to use less water, fewer products and reusable cloths in place of paper; no signature or date is stated."
+  },
+  {
+   "id": "f72",
+   "file": "methods-and-policies.docx",
+   "locator": "para33",
+   "quote": "Under the environmental policy, water use is measured at every place of work twice a year.",
+   "summary": "The environmental policy in the methods and policies document has water use measured at every place of work twice a year."
+  },
+  {
+   "id": "f73",
+   "file": "methods-and-policies.docx",
+   "locator": "para35",
+   "quote": "Waste is sorted into general waste, paper, glass with cans, and food.",
+   "summary": "The waste sorting method in the methods and policies document sorts waste into general waste, paper, glass with cans, and food."
+  },
+  {
+   "id": "f74",
+   "file": "methods-and-policies.docx",
+   "locator": "para35",
+   "quote": "Each kind has its own bag color, and bags are tied and labelled before they leave the room.",
+   "summary": "The waste sorting method in the methods and policies document gives each kind of waste its own bag color, with bags tied and labelled before leaving the room."
+  },
+  {
+   "id": "f75",
+   "file": "methods-and-policies.docx",
+   "locator": "para37",
+   "quote": "Cleaning products used: Brinelight neutral floor cleaner, Brinelight resin cleaner, Brinelight glass spray, Tidewell toilet cleaner, Tidewell basin cleaner, Tidewell descaler, Tidewell hand soap, Morrowleaf surface cleaner, Morrowleaf wood soap, Morrowleaf carpet foam, Morrowleaf mat wash, Cragmoor rust remover, Cragmoor drain gel.",
+   "summary": "The list of cleaning products in the methods and policies document names 13 products in the Brinelight, Tidewell, Morrowleaf and Cragmoor ranges."
+  },
+  {
+   "id": "f76",
+   "file": "methods-and-policies.docx",
+   "locator": "para38",
+   "quote": "Number of cleaning products on the list that carry the Green Wave label: 11.",
+   "summary": "The list of cleaning products in the methods and policies document states that 11 listed products carry the Green Wave label, without saying which."
+  },
+  {
+   "id": "f77",
+   "file": "methods-and-policies.docx",
+   "locator": "para40",
+   "quote": "When the lights go out, cleaners switch off their machines, stay with any passengers nearby and wait for the client's staff.",
+   "summary": "The power cuts procedure in the methods and policies document has cleaners switch off machines, stay with nearby passengers and wait for the client's staff."
+  },
+  {
+   "id": "f78",
+   "file": "people.docx",
+   "locator": "para2",
+   "quote": "Halverine Facility Care Ltd, state of 1 March 2027.",
+   "summary": "The staff document people.docx (\"Our people\") belongs to Halverine Facility Care Ltd and states the position as of 1 March 2027; no signature is shown."
+  },
+  {
+   "id": "f79",
+   "file": "people.docx",
+   "locator": "para4",
+   "quote": "Cleaners employed: 31.",
+   "summary": "people.docx states that Halverine Facility Care Ltd employs 31 cleaners, as of 1 March 2027."
+  },
+  {
+   "id": "f80",
+   "file": "people.docx",
+   "locator": "para5",
+   "quote": "Shift supervisors employed: 3.",
+   "summary": "people.docx states that Halverine Facility Care Ltd employs 3 shift supervisors, as of 1 March 2027."
+  },
+  {
+   "id": "f81",
+   "file": "people.docx",
+   "locator": "para6",
+   "quote": "Six further people on our list have said that they can step in as reserve cleaners, usually within a day or two.",
+   "summary": "people.docx states that six further people on the firm's list have said they can step in as reserve cleaners, usually within a day or two; they are not stated to be employed and no guaranteed time is given."
+  },
+  {
+   "id": "f82",
+   "file": "people.docx",
+   "locator": "para8",
+   "quote": "Proposed Contract Manager: Maris Tolvane, with the firm since 2016.",
+   "summary": "people.docx names Maris Tolvane, with the firm since 2016, as the proposed Contract Manager."
+  },
+  {
+   "id": "f83",
+   "file": "people.docx",
+   "locator": "para9",
+   "quote": "Proposed deputy manager: Sunniva Harrowgate, first aid certificate valid until 19 August 2027.",
+   "summary": "people.docx names Sunniva Harrowgate as proposed deputy manager and states that her first aid certificate is valid until 19 August 2027."
+  },
+  {
+   "id": "f84",
+   "file": "people.docx",
+   "locator": "para11",
+   "quote": "All 31 cleaners have passed a police record check.",
+   "summary": "people.docx states that all 31 cleaners of Halverine Facility Care Ltd have passed a police record check."
+  },
+  {
+   "id": "f85",
+   "file": "people.docx",
+   "locator": "para12",
+   "quote": "Each new cleaner receives 18 hours of induction training.",
+   "summary": "people.docx states that each new cleaner receives 18 hours of induction training."
+  },
+  {
+   "id": "f86",
+   "file": "people.docx",
+   "locator": "para13",
+   "quote": "The lowest hourly wage paid to any cleaner is €14.35.",
+   "summary": "people.docx states that the lowest hourly wage paid to any cleaner is €14.35."
+  },
+  {
+   "id": "f87",
+   "file": "people.docx",
+   "locator": "para15",
+   "quote": "The staff training plan for 2027 has four courses.",
+   "summary": "people.docx states that the 2027 staff training plan has four courses."
+  },
+  {
+   "id": "f88",
+   "file": "people.docx",
+   "locator": "para15",
+   "quote": "They are held on quiet weekdays and are paid as working time.",
+   "summary": "people.docx states that the courses in the 2027 staff training plan are held on quiet weekdays and paid as working time."
+  },
+  {
+   "id": "f89",
+   "file": "people.docx",
+   "locator": "para16",
+   "quote": "Training plan, February 2027: safe use of floor machines, for all cleaners.",
+   "summary": "The 2027 training plan in people.docx lists a course on safe use of floor machines for all cleaners in February 2027; the file lists it as a plan and does not record that it was held."
+  },
+  {
+   "id": "f90",
+   "file": "people.docx",
+   "locator": "para17",
+   "quote": "Training plan, April 2027: products and dosing, for all cleaners.",
+   "summary": "The 2027 training plan in people.docx lists a planned course on products and dosing for all cleaners in April 2027."
+  },
+  {
+   "id": "f91",
+   "file": "people.docx",
+   "locator": "para18",
+   "quote": "Training plan, September 2027: talking with passengers, for cleaners in public halls.",
+   "summary": "The 2027 training plan in people.docx lists a planned course on talking with passengers for cleaners in public halls in September 2027."
+  },
+  {
+   "id": "f92",
+   "file": "people.docx",
+   "locator": "para19",
+   "quote": "Training plan, November 2027: leading a shift, for supervisors.",
+   "summary": "The 2027 training plan in people.docx lists a planned course on leading a shift for supervisors in November 2027."
+  },
+  {
+   "id": "f93",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p1",
+   "quote": "Permit holder: Halverine Facility Care Ltd\nThis quayside working permit is valid until 30 April 2027.",
+   "summary": "The quayside working permit from the Harbour Office, held by Halverine Facility Care Ltd, is valid until 30 April 2027."
+  },
+  {
+   "id": "f94",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p1",
+   "quote": "Issued on 1 May 2025.",
+   "summary": "The Harbour Office quayside working permit of Halverine Facility Care Ltd was issued on 1 May 2025."
+  },
+  {
+   "id": "f95",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p1",
+   "quote": "The permit covers all public quays on the Isle of Sarrow\nand any number of staff.",
+   "summary": "The Harbour Office quayside working permit of Halverine Facility Care Ltd covers all public quays on the Isle of Sarrow and any number of staff."
+  },
+  {
+   "id": "f96",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p2",
+   "quote": "Registered firm: Halverine Facility Care Ltd\nWaste carrier registration valid to 11 May 2027.",
+   "summary": "The Island Council waste carrier registration of Halverine Facility Care Ltd is valid to 11 May 2027."
+  },
+  {
+   "id": "f97",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p2",
+   "quote": "Issued on 14 May 2025.",
+   "summary": "The Island Council waste carrier registration of Halverine Facility Care Ltd was issued on 14 May 2025."
+  },
+  {
+   "id": "f98",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p2",
+   "quote": "The firm is registered to carry bagged waste,\ncardboard and empty containers.",
+   "summary": "The Island Council waste carrier registration allows Halverine Facility Care Ltd to carry bagged waste, cardboard and empty containers."
+  },
+  {
+   "id": "f99",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p3",
+   "quote": "Permit holder: Halverine Facility Care Ltd\nLadder and height work permit valid until 30 Sep 2027.",
+   "summary": "The Island Council ladder and height work permit, held by Halverine Facility Care Ltd, is valid until 30 September 2027."
+  },
+  {
+   "id": "f100",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p3",
+   "quote": "Issued on 1 October 2024.",
+   "summary": "The Island Council ladder and height work permit of Halverine Facility Care Ltd was issued on 1 October 2024."
+  },
+  {
+   "id": "f101",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p3",
+   "quote": "The permit covers work from ladders and platforms\nup to nine meters.",
+   "summary": "The Island Council ladder and height work permit of Halverine Facility Care Ltd covers work from ladders and platforms up to nine meters."
+  },
+  {
+   "id": "f102",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p4",
+   "quote": "Licence holder: Halverine Facility Care Ltd\nClass two cleaning chemicals licence, valid until 31 August 2027.",
+   "summary": "The Island Council class two cleaning chemicals licence, held by Halverine Facility Care Ltd, is valid until 31 August 2027."
+  },
+  {
+   "id": "f103",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p4",
+   "quote": "Issued on 1 September 2024.",
+   "summary": "The Island Council class two cleaning chemicals licence of Halverine Facility Care Ltd was issued on 1 September 2024."
+  },
+  {
+   "id": "f104",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p4",
+   "quote": "Class two covers acid and alkaline cleaners in\nclosed containers.",
+   "summary": "The Island Council cleaning chemicals licence of Halverine Facility Care Ltd is class two, which covers acid and alkaline cleaners in closed containers."
+  },
+  {
+   "id": "f105",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p5",
+   "quote": "Certificate to quality standard TQ-40\nFirm: Halverine Facility Care Ltd\nThis TQ-40 certificate is valid until 17 November 2028.",
+   "summary": "The Marrowby Assessors certificate to quality standard TQ-40 of Halverine Facility Care Ltd is valid until 17 November 2028."
+  },
+  {
+   "id": "f106",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p5",
+   "quote": "Issued on 18 November 2025 after a visit to the firm's office and two places of\nwork.",
+   "summary": "The Marrowby Assessors TQ-40 quality certificate of Halverine Facility Care Ltd was issued on 18 November 2025 after a visit to its office and two places of work."
+  },
+  {
+   "id": "f107",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p6",
+   "quote": "Certificate to environmental standard\nTE-22\nFirm: Halverine Facility Care Ltd\nThis TE-22 certificate is valid until May 29, 2027.",
+   "summary": "The Marrowby Assessors certificate to environmental standard TE-22 of Halverine Facility Care Ltd is valid until 29 May 2027."
+  },
+  {
+   "id": "f108",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p6",
+   "quote": "Issued on May 30, 2024 after a visit to the firm's office and store.",
+   "summary": "The Marrowby Assessors TE-22 environmental certificate of Halverine Facility Care Ltd was issued on 30 May 2024 after a visit to its office and store."
+  },
+  {
+   "id": "f109",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p7",
+   "quote": "Halverine Facility Care Ltd is registered under the Sarrow Personal Records Act.",
+   "summary": "The Personal Records Office registration certificate states that Halverine Facility Care Ltd is registered under the Sarrow Personal Records Act."
+  },
+  {
+   "id": "f110",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p7",
+   "quote": "The registration covers the records of staff and of clients' contact persons.",
+   "summary": "The Personal Records Office registration certificate of Halverine Facility Care Ltd covers the records of staff and of clients' contact persons."
+  },
+  {
+   "id": "f111",
+   "file": "permits-and-certificates.pdf",
+   "locator": "p7",
+   "quote": "It\nwas made on 23 May 2019 and has no end date.",
+   "summary": "The Personal Records Office registration certificate states that the registration of Halverine Facility Care Ltd was made on 23 May 2019 and has no end date."
+  },
+  {
+   "id": "f112",
+   "file": "price-offer.pdf",
+   "locator": "p1",
+   "quote": "Halverine Facility Care Ltd, March 2027",
+   "summary": "The price offer (price-offer.pdf) is issued by Halverine Facility Care Ltd and dated March 2027; the file does not say whether it is signed, draft or final."
+  },
+  {
+   "id": "f113",
+   "file": "price-offer.pdf",
+   "locator": "p1",
+   "quote": "The yearly price for each terminal is given separately below, without value added tax.",
+   "summary": "The price offer of Halverine Facility Care Ltd gives a separate yearly price for each terminal, excluding value added tax."
+  },
+  {
+   "id": "f114",
+   "file": "price-offer.pdf",
+   "locator": "p1",
+   "quote": "Terminal Yearly price\nVellhaven Central €118,240.00",
+   "summary": "The price offer of Halverine Facility Care Ltd gives a yearly price of €118,240.00 for the Vellhaven Central terminal, excluding value added tax."
+  },
+  {
+   "id": "f115",
+   "file": "price-offer.pdf",
+   "locator": "p1",
+   "quote": "Skerrel €96,310.00",
+   "summary": "The price offer of Halverine Facility Care Ltd gives a yearly price of €96,310.00 for the Skerrel terminal, excluding value added tax."
+  },
+  {
+   "id": "f116",
+   "file": "price-offer.pdf",
+   "locator": "p1",
+   "quote": "Port Ansty €84,750.00",
+   "summary": "The price offer of Halverine Facility Care Ltd gives a yearly price of €84,750.00 for the Port Ansty terminal, excluding value added tax."
+  },
+  {
+   "id": "f117",
+   "file": "price-offer.pdf",
+   "locator": "p1",
+   "quote": "Low Cradle €56,860.00",
+   "summary": "The price offer of Halverine Facility Care Ltd gives a yearly price of €56,860.00 for the Low Cradle terminal, excluding value added tax."
+  },
+  {
+   "id": "f118",
+   "file": "price-offer.pdf",
+   "locator": "p2",
+   "quote": "The total price for the three years of the contract is €1,068,480.00, excluding value\nadded tax.",
+   "summary": "The price offer of Halverine Facility Care Ltd, March 2027, gives a total price of €1,068,480.00 for the three contract years, excluding value added tax."
+  },
+  {
+   "id": "f119",
+   "file": "price-offer.pdf",
+   "locator": "p3",
+   "quote": "Value added tax on the total price, at 18 percent, is €192,326.40.",
+   "summary": "The price offer of Halverine Facility Care Ltd, March 2027, states that value added tax on the total price, at 18 percent, is €192,326.40."
+  },
+  {
+   "id": "f120",
+   "file": "price-offer.pdf",
+   "locator": "p3",
+   "quote": "The hourly rate for extra work is €31.20, excluding value added tax.",
+   "summary": "The price offer of Halverine Facility Care Ltd, March 2027, sets the hourly rate for extra work at €31.20, excluding value added tax."
+  },
+  {
+   "id": "f121",
+   "file": "price-offer.pdf",
+   "locator": "p3",
+   "quote": "Our prices include all travel costs.",
+   "summary": "The price offer of Halverine Facility Care Ltd, March 2027, states that its prices include all travel costs."
+  },
+  {
+   "id": "f122",
+   "file": "price-offer.pdf",
+   "locator": "p3",
+   "quote": "Our prices are fixed for the first year of the contract.",
+   "summary": "The price offer of Halverine Facility Care Ltd, March 2027, states that its prices are fixed for the first year of the contract."
+  },
+  {
+   "id": "f123",
+   "file": "project-record.docx",
+   "locator": "para2",
+   "quote": "Halverine Facility Care Ltd, prepared in March 2027. Values are yearly and leave out value added tax.",
+   "summary": "The project record of Halverine Facility Care Ltd says it was prepared in March 2027 and that its contract values are yearly and exclude value added tax; no signature is shown."
+  },
+  {
+   "id": "f124",
+   "file": "project-record.docx",
+   "locator": "para4",
+   "quote": "Contract 1: cleaning of the Orrin Sound ferry passenger terminal. Yearly value €152,400. Completed. Ran from 1 March 2019 and ended on 28 February 2023.",
+   "summary": "The project record lists contract 1 of Halverine Facility Care Ltd, completed cleaning of the Orrin Sound ferry passenger terminal, worth €152,400 a year excluding VAT, from 1 March 2019 to 28 February 2023."
+  },
+  {
+   "id": "f125",
+   "file": "project-record.docx",
+   "locator": "para5",
+   "quote": "The team of five worked around the sailings and looked after the ticket hall, the washrooms and the ramp.",
+   "summary": "The project record says that on contract 1 (Orrin Sound ferry passenger terminal) a team of five worked around the sailings and looked after the ticket hall, washrooms and ramp."
+  },
+  {
+   "id": "f126",
+   "file": "project-record.docx",
+   "locator": "para7",
+   "quote": "Contract 2: cleaning of the Lethmoor coach passenger terminal. Yearly value €188,000. Completed. Ran from 1 June 2021 and ended on 31 May 2025.",
+   "summary": "The project record lists contract 2 of Halverine Facility Care Ltd, completed cleaning of the Lethmoor coach passenger terminal, worth €188,000 a year excluding VAT, from 1 June 2021 to 31 May 2025."
+  },
+  {
+   "id": "f127",
+   "file": "project-record.docx",
+   "locator": "para8",
+   "quote": "The building had a large glass front that was washed on the inside every week.",
+   "summary": "The project record says that on contract 2 (Lethmoor coach passenger terminal) the large glass front was washed on the inside every week."
+  },
+  {
+   "id": "f128",
+   "file": "project-record.docx",
+   "locator": "para10",
+   "quote": "Contract 3: cleaning of the Pell Airfield passenger terminal. Yearly value €96,500. Completed. Ran from 1 February 2020 and ended on 31 January 2024.",
+   "summary": "The project record lists contract 3 of Halverine Facility Care Ltd, completed cleaning of the Pell Airfield passenger terminal, worth €96,500 a year excluding VAT, from 1 February 2020 to 31 January 2024."
+  },
+  {
+   "id": "f129",
+   "file": "project-record.docx",
+   "locator": "para11",
+   "quote": "The terminal handled two flights a day.",
+   "summary": "The project record says that the terminal in contract 3 (Pell Airfield) handled two flights a day."
+  },
+  {
+   "id": "f130",
+   "file": "project-record.docx",
+   "locator": "para11",
+   "quote": "The client supplied the machines.",
+   "summary": "The project record says that on contract 3 (Pell Airfield passenger terminal) the client supplied the machines."
+  },
+  {
+   "id": "f131",
+   "file": "project-record.docx",
+   "locator": "para13",
+   "quote": "Contract 4: daytime cleaning of eleven schools for the district of Skerrel. Yearly value €211,750. Completed. Ended on 31 July 2026.",
+   "summary": "The project record lists contract 4 of Halverine Facility Care Ltd, completed daytime cleaning of eleven schools for the district of Skerrel, worth €211,750 a year excluding VAT, ended on 31 July 2026; no start date is given."
+  },
+  {
+   "id": "f132",
+   "file": "project-record.docx",
+   "locator": "para14",
+   "quote": "The work was done between the end of lessons and the evening.",
+   "summary": "The project record says that the work on contract 4 (Skerrel schools) was done between the end of lessons and the evening."
+  },
+  {
+   "id": "f133",
+   "file": "project-record.docx",
+   "locator": "para16",
+   "quote": "Contract 5: night cleaning of the covered market in Vellhaven. Yearly value €74,300. Completed. Ended on 29 May 2024.",
+   "summary": "The project record lists contract 5 of Halverine Facility Care Ltd, completed night cleaning of the covered market in Vellhaven, worth €74,300 a year excluding VAT, ended on 29 May 2024; no start date is given."
+  },
+  {
+   "id": "f134",
+   "file": "project-record.docx",
+   "locator": "para17",
+   "quote": "The floor was washed after the stalls had closed.",
+   "summary": "The project record says that on contract 5 (Vellhaven covered market) the floor was washed after the stalls had closed."
+  },
+  {
+   "id": "f135",
+   "file": "project-record.docx",
+   "locator": "para19",
+   "quote": "Contract 6: cleaning of vessel interiors for a company running six harbour launches. Yearly value €41,900. Completed. Ended on 30 November 2021.",
+   "summary": "The project record lists contract 6 of Halverine Facility Care Ltd, completed cleaning of vessel interiors for a company running six harbour launches, worth €41,900 a year excluding VAT, ended on 30 November 2021; no start date is given."
+  },
+  {
+   "id": "f136",
+   "file": "project-record.docx",
+   "locator": "para20",
+   "quote": "Cabins and benches were cleaned at the berth between trips.",
+   "summary": "The project record says that on contract 6 (harbour launches) cabins and benches were cleaned at the berth between trips."
+  },
+  {
+   "id": "f137",
+   "file": "project-record.docx",
+   "locator": "para22",
+   "quote": "Contact persons at the clients: contract 1, Idris Calloway-Penn; contract 2, Orla Vesk; contract 3, Hanne Dorrick; contract 4, Bastian Ferrow; contract 5, Linnet Osgarth; contract 6, Tomas Wrenfield.",
+   "summary": "The project record of Halverine Facility Care Ltd names the client contact persons: Idris Calloway-Penn (contract 1), Orla Vesk (2), Hanne Dorrick (3), Bastian Ferrow (4), Linnet Osgarth (5) and Tomas Wrenfield (6)."
+  },
+  {
+   "id": "f138",
+   "file": "reference-letter.pdf",
+   "locator": "p1",
+   "quote": "Lethmoor Coach Company\n2 Quarry Lane, Lethmoor\nClient reference letter, 2 June 2025",
+   "summary": "The document is a client reference letter from Lethmoor Coach Company, 2 Quarry Lane, Lethmoor, dated 2 June 2025."
+  },
+  {
+   "id": "f139",
+   "file": "reference-letter.pdf",
+   "locator": "p1",
+   "quote": "Halverine Facility Care Ltd has cleaned for us for several years.",
+   "summary": "The client reference letter from Lethmoor Coach Company states that Halverine Facility Care Ltd cleaned for it for several years, without giving exact dates or a contract value."
+  },
+  {
+   "id": "f140",
+   "file": "reference-letter.pdf",
+   "locator": "p1",
+   "quote": "Its staff were on time, knew the building well and left it tidy.",
+   "summary": "The client reference letter from Lethmoor Coach Company says the staff of Halverine Facility Care Ltd were punctual, knew the building well and left it tidy."
+  },
+  {
+   "id": "f141",
+   "file": "reference-letter.pdf",
+   "locator": "p1",
+   "quote": "When something went wrong, we heard about it from them before we\nsaw it ourselves.",
+   "summary": "The client reference letter from Lethmoor Coach Company says Halverine Facility Care Ltd reported problems before the client saw them itself."
+  },
+  {
+   "id": "f142",
+   "file": "reference-letter.pdf",
+   "locator": "p1",
+   "quote": "The early team in particular was liked by our drivers and by many\nregular passengers.",
+   "summary": "The client reference letter from Lethmoor Coach Company says the early team of Halverine Facility Care Ltd was liked by drivers and many regular passengers."
+  },
+  {
+   "id": "f143",
+   "file": "reference-letter.pdf",
+   "locator": "p1",
+   "quote": "We were sorry when our building closed and the\nwork came to an end.",
+   "summary": "The client reference letter from Lethmoor Coach Company says the work by Halverine Facility Care Ltd came to an end when the client's building closed; no end date is given."
+  },
+  {
+   "id": "f144",
+   "file": "reference-letter.pdf",
+   "locator": "p1",
+   "quote": "We would use the firm again.",
+   "summary": "The client reference letter from Lethmoor Coach Company states that the client would use Halverine Facility Care Ltd again."
+  },
+  {
+   "id": "f145",
+   "file": "reference-letter.pdf",
+   "locator": "p1",
+   "quote": "Orla Vesk, station manager, Lethmoor Coach Company",
+   "summary": "The client reference letter for Halverine Facility Care Ltd closes with the name of Orla Vesk, station manager at Lethmoor Coach Company; the text does not say whether it carries a signature."
+  },
+  {
+   "id": "f146",
+   "file": "reference-letter.pdf",
+   "locator": "p1",
+   "quote": "Demo data Page 1 of 1",
+   "summary": "The footer of the client reference letter from Lethmoor Coach Company marks it as demo data and as a single page."
+  },
+  {
+   "id": "f147",
+   "file": "register-extract.pdf",
+   "locator": "p1",
+   "quote": "Halverine Facility Care Ltd is entered in the Sarrow Business Register under number\n4471-208-K.",
+   "summary": "The Sarrow Business Register extract shows that Halverine Facility Care Ltd is registered under number 4471-208-K."
+  },
+  {
+   "id": "f148",
+   "file": "register-extract.pdf",
+   "locator": "p1",
+   "quote": "Type of firm Private company",
+   "summary": "The Sarrow Business Register extract states that Halverine Facility Care Ltd is a private company."
+  },
+  {
+   "id": "f149",
+   "file": "register-extract.pdf",
+   "locator": "p1",
+   "quote": "First entered 14 February 2011",
+   "summary": "The Sarrow Business Register extract states that Halverine Facility Care Ltd was first entered on 14 February 2011."
+  },
+  {
+   "id": "f150",
+   "file": "register-extract.pdf",
+   "locator": "p1",
+   "quote": "Seat Skerrel, Isle of Sarrow",
+   "summary": "The Sarrow Business Register extract states that the seat of Halverine Facility Care Ltd is Skerrel, Isle of Sarrow."
+  },
+  {
+   "id": "f151",
+   "file": "register-extract.pdf",
+   "locator": "p1",
+   "quote": "Trade Cleaning of buildings and vehicles",
+   "summary": "The Sarrow Business Register extract states that the registered trade of Halverine Facility Care Ltd is cleaning of buildings and vehicles."
+  },
+  {
+   "id": "f152",
+   "file": "register-extract.pdf",
+   "locator": "p1",
+   "quote": "Owners Two members of the Dunmarrick family",
+   "summary": "The Sarrow Business Register extract states that the owners of Halverine Facility Care Ltd are two members of the Dunmarrick family."
+  },
+  {
+   "id": "f153",
+   "file": "register-extract.pdf",
+   "locator": "p1",
+   "quote": "This extract was printed at the register office on 2 March 2027. It shows the entry as it\nstood on that day.",
+   "summary": "The Sarrow Business Register extract for Halverine Facility Care Ltd was printed at the register office on 2 March 2027 and shows the entry as it stood that day."
+  },
+  {
+   "id": "f154",
+   "file": "register-extract.pdf",
+   "locator": "p1",
+   "quote": "Demo data Page 1 of 1",
+   "summary": "The Sarrow Business Register extract for Halverine Facility Care Ltd is marked as demo data and is page 1 of 1."
+  },
+  {
+   "id": "f155",
+   "file": "staff-bulletin.docx",
+   "locator": "para2",
+   "quote": "The spring gathering takes place in the hall at Skerrel on the last Saturday in April.",
+   "summary": "The spring 2027 staff bulletin (an unsigned notice) announces a planned staff spring gathering in the hall at Skerrel on the last Saturday in April; no holder is named."
+  },
+  {
+   "id": "f156",
+   "file": "staff-bulletin.docx",
+   "locator": "para5",
+   "quote": "The lending shelf has four new novels and a book about sea birds.",
+   "summary": "The spring 2027 staff bulletin (an unsigned notice) says the lending shelf has four new novels and a book about sea birds; no holder is named."
+  },
+  {
+   "id": "f157",
+   "file": "staff-bulletin.docx",
+   "locator": "para6",
+   "quote": "Thank you to everyone who helped to paint the canteen.",
+   "summary": "The spring 2027 staff bulletin (an unsigned notice) thanks those who helped paint the canteen; no people, date or holder are named."
+  },
+  {
+   "id": "f158",
+   "file": "tax-and-social.pdf",
+   "locator": "p1",
+   "quote": "Holder: Halverine Facility Care Ltd",
+   "summary": "The Island Tax Office clearance certificate names Halverine Facility Care Ltd as holder."
+  },
+  {
+   "id": "f159",
+   "file": "tax-and-social.pdf",
+   "locator": "p1",
+   "quote": "This tax clearance certificate is valid until 30 June 2027.",
+   "summary": "The Island Tax Office tax clearance certificate held by Halverine Facility Care Ltd is valid until 30 June 2027."
+  },
+  {
+   "id": "f160",
+   "file": "tax-and-social.pdf",
+   "locator": "p1",
+   "quote": "The holder owed no tax on the day of issue, 4 January 2027.",
+   "summary": "The Island Tax Office clearance certificate states that Halverine Facility Care Ltd owed no tax on the day of issue, given as 4 January 2027."
+  },
+  {
+   "id": "f161",
+   "file": "tax-and-social.pdf",
+   "locator": "p1",
+   "quote": "The certificate covers\nincome tax, value added tax and wage tax.",
+   "summary": "The Island Tax Office clearance certificate of Halverine Facility Care Ltd covers income tax, value added tax and wage tax."
+  },
+  {
+   "id": "f162",
+   "file": "tax-and-social.pdf",
+   "locator": "p1",
+   "quote": "Issued for use with public purchases.",
+   "summary": "The Island Tax Office clearance certificate of Halverine Facility Care Ltd was issued for use with public purchases."
+  },
+  {
+   "id": "f163",
+   "file": "tax-and-social.pdf",
+   "locator": "p2",
+   "quote": "Holder: Halverine Facility Care Ltd",
+   "summary": "The Social Contributions Fund statement of account names Halverine Facility Care Ltd as holder."
+  },
+  {
+   "id": "f164",
+   "file": "tax-and-social.pdf",
+   "locator": "p2",
+   "quote": "Social contributions statement issued on 13 November 2026.",
+   "summary": "The Social Contributions Fund statement of account for Halverine Facility Care Ltd was issued on 13 November 2026."
+  },
+  {
+   "id": "f165",
+   "file": "tax-and-social.pdf",
+   "locator": "p2",
+   "quote": "All contributions due for the holder's staff have been paid.",
+   "summary": "The Social Contributions Fund statement of account says all contributions due for the staff of Halverine Facility Care Ltd have been paid."
+  },
+  {
+   "id": "f166",
+   "file": "tax-and-social.pdf",
+   "locator": "p2",
+   "quote": "No payment plan is in\nplace and no reminder has been sent in the last two years.",
+   "summary": "The Social Contributions Fund statement of account says Halverine Facility Care Ltd has no payment plan and has been sent no reminder in the last two years."
+  }
+ ],
+ "requirements": [
+  {
+   "id": "r1",
+   "page": 13,
+   "quote": "The whole tender must be written in English.",
+   "summary": "The entire tender must be written in English.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r2",
+   "page": 13,
+   "quote": "The Tenderer must supply one signed paper original of the tender",
+   "summary": "The Tenderer must supply one signed paper original of the tender.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r3",
+   "page": 13,
+   "quote": "one unprotected electronic copy of the tender on a memory stick.",
+   "summary": "The Tenderer must supply one unprotected electronic copy of the tender on a memory stick.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r4",
+   "page": 13,
+   "quote": "All sheets of the original must be numbered from first to last.",
+   "summary": "All sheets of the paper original must be numbered consecutively from first to last.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r5",
+   "page": 13,
+   "quote": "No answer to a quality\nquestion may be longer than two pages.",
+   "summary": "Each answer to a quality question must be no longer than two pages.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r6",
+   "page": 13,
+   "quote": "The tender must stay open for acceptance for 150 days after the closing\ndate.",
+   "summary": "The tender must remain open for acceptance for 150 days after the closing date.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r7",
+   "page": 13,
+   "quote": "Complete Form 1, the declaration of interests.",
+   "summary": "The Tenderer must complete Form 1, the declaration of interests.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r8",
+   "page": 13,
+   "quote": "Complete Form 2, the declaration that the Tenderer is not insolvent or\nbeing wound up.",
+   "summary": "The Tenderer must complete Form 2, declaring that it is not insolvent or being wound up.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r9",
+   "page": 13,
+   "quote": "Every sub-contractor the Tenderer intends to use must be named in\nForm 3.",
+   "summary": "Every intended sub-contractor must be named in Form 3.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r10",
+   "page": 13,
+   "quote": "A Tenderer may submit no more than one tender, whether alone or with\nothers.",
+   "summary": "A Tenderer must not submit more than one tender, alone or with others.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r11",
+   "page": 14,
+   "quote": "Tenders must reach the tender box in the lobby of Quay House no later\nthan 14:00 on 11 May 2027.",
+   "summary": "The tender must be in the tender box in the lobby of Quay House by 14:00 on 11 May 2027.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r12",
+   "page": 14,
+   "quote": "The outer envelope must show the reference VQ/27/063",
+   "summary": "The outer envelope must show the reference VQ/27/063.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r13",
+   "page": 14,
+   "quote": "must not\nshow the name or mark of the Tenderer.",
+   "summary": "The outer envelope must not show the Tenderer's name or mark.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r14",
+   "page": 15,
+   "quote": "A Tenderer that wishes to ask a question must send it in writing to the\nTender Desk by noon on 20 April 2027.",
+   "summary": "Any question must be sent in writing to the Tender Desk by noon on 20 April 2027.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r15",
+   "page": 15,
+   "quote": "Until the award is announced, Tenderers must not discuss the tender\nwith any member of the Authority's staff outside the Tender Desk.",
+   "summary": "Until the award is announced, Tenderers must not discuss the tender with Authority staff outside the Tender Desk.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r16",
+   "page": 15,
+   "quote": "Each Tenderer is required to attend a site visit on either 6 April or 8\nApril 2027.",
+   "summary": "Each Tenderer must attend a site visit on 6 April or 8 April 2027.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r17",
+   "page": 16,
+   "quote": "The Tenderer must be entered in the Sarrow Business Register.",
+   "summary": "The bidder must be entered in the Sarrow Business Register.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f147"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r18",
+   "page": 16,
+   "quote": "The Tenderer's Business Register number must be identical in every\ndocument of the tender that states it.",
+   "summary": "The Business Register number must be the same in every tender document that states it.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f11",
+    "f147"
+   ],
+   "conflict": true,
+   "status": "ask",
+   "reason": "The company files disagree."
+  },
+  {
+   "id": "r19",
+   "page": 16,
+   "quote": "The Tenderer must provide a tax clearance certificate that is valid on the\nclosing date.",
+   "summary": "The bidder must provide a tax clearance certificate valid on the closing date.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f159"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Valid until 2027-06-30, needed on 2027-05-11."
+  },
+  {
+   "id": "r20",
+   "page": 16,
+   "quote": "A social contributions statement must be supplied, issued not more\nthan six months before the closing date.",
+   "summary": "The bidder must supply a social contributions statement issued no more than six months before the closing date.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f164"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r21",
+   "page": 16,
+   "quote": "The Tenderer must hold a registration certificate under the Sarrow\nPersonal Records Act.",
+   "summary": "The bidder must hold a registration certificate under the Sarrow Personal Records Act.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f109"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r22",
+   "page": 17,
+   "quote": "The Tenderer must hold a quayside working permit that is still in force\nat the closing time.",
+   "summary": "The bidder must hold a quayside working permit in force at the closing time.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f93"
+   ],
+   "conflict": false,
+   "status": "missing",
+   "reason": "Expires 2027-04-30, 11 days before 2027-05-11."
+  },
+  {
+   "id": "r23",
+   "page": 17,
+   "quote": "A waste carrier registration must be held and must be valid on the\nclosing date.",
+   "summary": "The bidder must hold a waste carrier registration valid on the closing date.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f96"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Valid until 2027-05-11, needed on 2027-05-11."
+  },
+  {
+   "id": "r24",
+   "page": 17,
+   "quote": "The Tenderer must hold a ladder and height work permit that will be\nvalid on 1 September 2027.",
+   "summary": "The bidder must hold a ladder and height work permit valid on 1 September 2027.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": "1 September 2027"
+   },
+   "evidence": [
+    "f99"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Valid until 2027-09-30, needed on 2027-09-01."
+  },
+  {
+   "id": "r25",
+   "page": 18,
+   "quote": "The Tenderer must hold a class two cleaning chemicals licence that will\nbe valid on 1 September 2027, which is the first day of the service.",
+   "summary": "The bidder must hold a class two cleaning chemicals licence valid on 1 September 2027.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": "1 September 2027"
+   },
+   "evidence": [
+    "f102"
+   ],
+   "conflict": false,
+   "status": "missing",
+   "reason": "Expires 2027-08-31, 1 days before 2027-09-01."
+  },
+  {
+   "id": "r26",
+   "page": 18,
+   "quote": "Certification to quality standard TQ-40 is required, with a certificate\nthat has not run out on the closing date.",
+   "summary": "The bidder must hold a TQ-40 quality certificate valid on the closing date.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f105"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Valid until 2028-11-17, needed on 2027-05-11."
+  },
+  {
+   "id": "r27",
+   "page": 18,
+   "quote": "A certificate to environmental standard TE-22, valid on the closing date,\nmust also be held.",
+   "summary": "The bidder must hold a TE-22 environmental certificate valid on the closing date.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f107"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Valid until 2027-05-29, needed on 2027-05-11."
+  },
+  {
+   "id": "r28",
+   "page": 19,
+   "quote": "The Tenderer must enclose its audited financial statements for 2024",
+   "summary": "The bidder must enclose its audited financial statements for 2024.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f12"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r29",
+   "page": 19,
+   "quote": "its audited financial statements for the year 2025",
+   "summary": "The bidder must enclose its audited financial statements for 2025.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f12"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r30",
+   "page": 19,
+   "quote": "Turnover in the 2024 financial year must have been at least €1,500,000.",
+   "summary": "Turnover in 2024 must have been at least €1,500,000.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "at least €1,500,000"
+   },
+   "evidence": [
+    "f16"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The amounts cannot be read or use different currencies."
+  },
+  {
+   "id": "r31",
+   "page": 19,
+   "quote": "For 2025, sales must have come to €1,800,000 or more.",
+   "summary": "Sales in 2025 must have been at least €1,800,000.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "€1,800,000 or more"
+   },
+   "evidence": [
+    "f24"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The amounts cannot be read or use different currencies."
+  },
+  {
+   "id": "r32",
+   "page": 19,
+   "quote": "Net assets on 31 December 2025 must have been at least €250,000.",
+   "summary": "Net assets on 31 December 2025 must have been at least €250,000.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "at least €250,000"
+   },
+   "evidence": [
+    "f31"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The amounts cannot be read or use different currencies."
+  },
+  {
+   "id": "r33",
+   "page": 19,
+   "quote": "The Tenderer must enclose a letter from its bank confirming that a\ncredit line of at least €120,000 is open to it.",
+   "summary": "The bidder must enclose a bank letter confirming an open credit line of at least €120,000.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "at least €120,000"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r34",
+   "page": 20,
+   "quote": "Public liability cover of at least €4,000,000 for any one\nevent must be held.",
+   "summary": "The bidder must hold public liability cover of at least €4,000,000 per event.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "at least €4,000,000"
+   },
+   "evidence": [
+    "f33"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The amounts cannot be read or use different currencies."
+  },
+  {
+   "id": "r35",
+   "page": 20,
+   "quote": "Insurance against accidents to the Tenderer's own\nemployees must reach €3,000,000 per event or more.",
+   "summary": "The bidder's employee accident insurance must be at least €3,000,000 per event.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "€3,000,000 per event or more"
+   },
+   "evidence": [
+    "f37"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The amounts cannot be read or use different currencies."
+  },
+  {
+   "id": "r36",
+   "page": 20,
+   "quote": "Loss of keys must be insured for no less than €50,000\neach time it happens.",
+   "summary": "The bidder must insure loss of keys for at least €50,000 per occurrence.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "no less than €50,000"
+   },
+   "evidence": [
+    "f41"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The amounts cannot be read or use different currencies."
+  },
+  {
+   "id": "r37",
+   "page": 20,
+   "quote": "The public liability policy must be in force on the closing date.",
+   "summary": "The public liability policy must be in force on the closing date.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f34"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Valid until 2027-12-31, needed on 2027-05-11."
+  },
+  {
+   "id": "r38",
+   "page": 20,
+   "quote": "The Tenderer must also hold harbour pollution\ncover of at least €750,000 for any one event.",
+   "summary": "The bidder must hold harbour pollution cover of at least €750,000 per event.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "at least €750,000"
+   },
+   "evidence": [
+    "f45"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The amounts cannot be read or use different currencies."
+  },
+  {
+   "id": "r39",
+   "page": 21,
+   "quote": "The Tenderer must show at least four completed contracts for the\ncleaning of passenger terminals.",
+   "summary": "Show at least four completed contracts for cleaning passenger terminals.",
+   "check": {
+    "type": "min_count",
+    "count": 4,
+    "years": null
+   },
+   "evidence": [
+    "f124",
+    "f126",
+    "f128"
+   ],
+   "conflict": false,
+   "status": "missing",
+   "reason": "3 of 4 needed."
+  },
+  {
+   "id": "r40",
+   "page": 21,
+   "quote": "It must also show at least two contracts with a yearly value of €150,000\nor more.",
+   "summary": "Show at least two contracts worth €150,000 or more per year, excluding VAT.",
+   "check": {
+    "type": "min_count",
+    "count": 2,
+    "years": null
+   },
+   "evidence": [
+    "f124",
+    "f126",
+    "f131"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "3 of 2 needed."
+  },
+  {
+   "id": "r41",
+   "page": 21,
+   "quote": "At least one contract for cleaning vessel interiors must be shown that\nended on or after 11 May 2022.",
+   "summary": "Show at least one vessel interior cleaning contract that ended on or after 11 May 2022.",
+   "check": {
+    "type": "min_count",
+    "count": 1,
+    "years": 5
+   },
+   "evidence": [
+    "f135"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The requirement does not clearly state the figure or date to compare with."
+  },
+  {
+   "id": "r42",
+   "page": 21,
+   "quote": "At least one contract for night cleaning must be shown that ended on or\nafter 11 May 2024.",
+   "summary": "Show at least one night cleaning contract that ended on or after 11 May 2024.",
+   "check": {
+    "type": "min_count",
+    "count": 1,
+    "years": 3
+   },
+   "evidence": [
+    "f133"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The requirement does not clearly state the figure or date to compare with."
+  },
+  {
+   "id": "r43",
+   "page": 22,
+   "quote": "For every contract shown, the Tenderer must name a contact person at\nthe client.",
+   "summary": "Name a contact person at the client for every contract shown.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f137"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r44",
+   "page": 22,
+   "quote": "A client reference letter must be enclosed that is dated not more than 24\nmonths before the closing date.",
+   "summary": "Enclose a client reference letter dated no more than 24 months before the closing date.",
+   "check": {
+    "type": "not_older_than",
+    "years": 2
+   },
+   "evidence": [
+    "f138"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Dated 2025-06-02, the oldest accepted date is 2025-05-11."
+  },
+  {
+   "id": "r45",
+   "page": 23,
+   "quote": "The Tenderer must employ at least 25 cleaners.",
+   "summary": "Employ at least 25 cleaners.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f79"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r46",
+   "page": 23,
+   "quote": "The Tenderer must employ at least three shift supervisors.",
+   "summary": "Employ at least three shift supervisors.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f80"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r47",
+   "page": 23,
+   "quote": "The same named person must be put forward as Contract Manager\nthroughout the tender.",
+   "summary": "Put forward the same named Contract Manager throughout the tender.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f60",
+    "f82"
+   ],
+   "conflict": true,
+   "status": "ask",
+   "reason": "The company files disagree."
+  },
+  {
+   "id": "r48",
+   "page": 23,
+   "quote": "The proposed deputy manager must hold a first aid certificate that is\nvalid on the closing date.",
+   "summary": "The proposed deputy manager holds a first aid certificate valid on the closing date.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f83"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Valid until 2027-08-19, needed on 2027-05-11."
+  },
+  {
+   "id": "r49",
+   "page": 23,
+   "quote": "Sufficient reserve staff must be available at reasonably short notice.",
+   "summary": "Have sufficient reserve staff available at reasonably short notice.",
+   "check": {
+    "type": "manual"
+   },
+   "evidence": [
+    "f81"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "This needs a person to decide."
+  },
+  {
+   "id": "r50",
+   "page": 24,
+   "quote": "Every cleaner must have passed a police record check.",
+   "summary": "Every cleaner has passed a police record check.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f84"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r51",
+   "page": 24,
+   "quote": "Each new cleaner must receive at least 16 hours of induction training.",
+   "summary": "Give each new cleaner at least 16 hours of induction training.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f85"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r52",
+   "page": 24,
+   "quote": "The lowest hourly wage paid to any cleaner must be at least €14.20.",
+   "summary": "Pay every cleaner at least €14.20 per hour.",
+   "check": {
+    "type": "min_amount",
+    "thresholdQuote": "at least €14.20"
+   },
+   "evidence": [
+    "f86"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "€ 14.35 against a minimum of € 14.20."
+  },
+  {
+   "id": "r53",
+   "page": 24,
+   "quote": "The Tenderer must have a written equal treatment policy.",
+   "summary": "Have a written equal treatment policy.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f68"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r54",
+   "page": 24,
+   "quote": "A written procedure for reporting wrongdoing in confidence must be in\nplace.",
+   "summary": "Have a written procedure for reporting wrongdoing in confidence.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f70"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r55",
+   "page": 24,
+   "quote": "The Tenderer must enclose its staff training plan for 2027",
+   "summary": "Enclose the staff training plan for 2027, setting out the courses and the groups of staff attending.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f89",
+    "f90",
+    "f91",
+    "f92"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r56",
+   "page": 26,
+   "quote": "The Tenderer must enclose a written method for cleaning floors while\npassengers are present.",
+   "summary": "Enclose a written method for cleaning floors while passengers are present.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f49"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r57",
+   "page": 26,
+   "quote": "A written procedure for dealing with chemical spills must be enclosed.",
+   "summary": "Enclose a written procedure for dealing with chemical spills.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f54"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r58",
+   "page": 26,
+   "quote": "A plan for quality inspections must form part of the tender.",
+   "summary": "Include a plan for quality inspections in the tender.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f56"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r59",
+   "page": 26,
+   "quote": "The tender must contain a complaints procedure.",
+   "summary": "Include a complaints procedure in the tender.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f59"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r60",
+   "page": 26,
+   "quote": "The Tenderer must enclose a storm plan, showing how cleaning would\ncontinue when ferries are stopped by weather.",
+   "summary": "Enclose a storm plan showing how cleaning would continue when ferries are stopped by weather.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r61",
+   "page": 26,
+   "quote": "Enclose the Tenderer's health and safety policy.",
+   "summary": "Enclose the Tenderer's health and safety policy.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f61"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r62",
+   "page": 27,
+   "quote": "The Tenderer must have a written\nprocedure for lost property.",
+   "summary": "Have a written procedure for lost property.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f63"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r63",
+   "page": 27,
+   "quote": "How keys and door codes are\nhandled must be set out in writing.",
+   "summary": "Set out in writing how keys and door codes are handled.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f64",
+    "f65"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r64",
+   "page": 27,
+   "quote": "A written standard for uniforms\nand name badges must be enclosed.",
+   "summary": "Enclose a written standard for uniforms and name badges.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f66"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r65",
+   "page": 27,
+   "quote": "A written method for cleaning\nwashrooms must be enclosed.",
+   "summary": "Enclose a written method for cleaning washrooms.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f51"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r66",
+   "page": 28,
+   "quote": "The Tenderer must have a written environmental policy.",
+   "summary": "Have a written environmental policy.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f71"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r67",
+   "page": 28,
+   "quote": "The tender must include a list of the cleaning products that would be\nused.",
+   "summary": "Include a list of the cleaning products that would be used.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f75"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r68",
+   "page": 28,
+   "quote": "At least eight of the cleaning products used must carry the Green Wave\nlabel.",
+   "summary": "At least eight of the cleaning products used must carry the Green Wave label.",
+   "check": {
+    "type": "min_count",
+    "count": 8,
+    "years": null
+   },
+   "evidence": [
+    "f76"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The two reading steps disagree about what to check."
+  },
+  {
+   "id": "r69",
+   "page": 28,
+   "quote": "The tender must include a written method for sorting waste.",
+   "summary": "Include a written method for sorting waste.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f73"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r70",
+   "page": 29,
+   "quote": "The Tenderer must have at least four\nscrubber dryers.",
+   "summary": "Have at least four scrubber dryers, owned or leased.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f2"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "The two reading steps disagree about what to check."
+  },
+  {
+   "id": "r71",
+   "page": 29,
+   "quote": "Six or more wet vacuum cleaners must be\non hand.",
+   "summary": "Have at least six wet vacuum cleaners on hand, owned or leased.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f3"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r72",
+   "page": 29,
+   "quote": "A hot water pressure washer must be part\nof the machine stock.",
+   "summary": "Have a hot water pressure washer in the machine stock, owned or leased.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f4"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r73",
+   "page": 29,
+   "quote": "Two or more electric vans must be at the\nTenderer's disposal.",
+   "summary": "Have at least two electric vans at the Tenderer's disposal.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f5"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r74",
+   "page": 29,
+   "quote": "The Tenderer's mobile access platform must have an inspection\ncertificate that is valid on the closing date.",
+   "summary": "The mobile access platform must have an inspection certificate valid on the closing date.",
+   "check": {
+    "type": "valid_on",
+    "onQuote": null
+   },
+   "evidence": [
+    "f9"
+   ],
+   "conflict": false,
+   "status": "ask",
+   "reason": "No single readable expiry date in the quoted text."
+  },
+  {
+   "id": "r75",
+   "page": 33,
+   "quote": "10.1 The total price for the three years of the contract must not exceed\n€1,050,000, excluding value added tax.",
+   "summary": "The total three-year price must not exceed €1,050,000 excluding VAT.",
+   "check": {
+    "type": "price_total_max",
+    "thresholdQuote": "€1,050,000"
+   },
+   "evidence": [
+    "f118"
+   ],
+   "conflict": false,
+   "status": "missing",
+   "reason": "€ 1,068,480.00 against a ceiling of € 1,050,000.00."
+  },
+  {
+   "id": "r76",
+   "page": 33,
+   "quote": "10.2 Extra work must be priced at €31.50 an hour or less, before value added\ntax.",
+   "summary": "The hourly rate for extra work must be at most €31.50 before VAT.",
+   "check": {
+    "type": "price_total_max",
+    "thresholdQuote": "€31.50"
+   },
+   "evidence": [
+    "f120"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "€ 31.20 against a ceiling of € 31.50."
+  },
+  {
+   "id": "r77",
+   "page": 33,
+   "quote": "10.3 The price offer must give a separate yearly price for each of the four\nterminals.",
+   "summary": "The price offer must state a separate yearly price for each of the four terminals.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f114",
+    "f115",
+    "f116",
+    "f117"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r78",
+   "page": 33,
+   "quote": "10.4 The amount of value added tax on the total price must be shown.",
+   "summary": "The price offer must show the amount of VAT on the total price.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f119"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r79",
+   "page": 33,
+   "quote": "10.5 The Tenderer must confirm that its prices include all travel costs.",
+   "summary": "The Tenderer must confirm that its prices include all travel costs.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f121"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r80",
+   "page": 33,
+   "quote": "10.6 The Tenderer must confirm that its prices are fixed for the first year of\nthe contract.",
+   "summary": "The Tenderer must confirm that its prices are fixed for the first contract year.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [
+    "f122"
+   ],
+   "conflict": false,
+   "status": "proven",
+   "reason": "Found in the company files."
+  },
+  {
+   "id": "r81",
+   "page": 35,
+   "quote": "11.2 The Tenderer must answer the quality questions by filling in Form 5.",
+   "summary": "The Tenderer must answer the quality questions by completing Form 5.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r82",
+   "page": 38,
+   "quote": "12.1 The Tenderer must accept the contract terms by signing Form 4.",
+   "summary": "The Tenderer must accept the contract terms by signing Form 4.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r83",
+   "page": 38,
+   "quote": "12.2 The successful Tenderer must provide a performance bond of five\npercent of the total price within 14 days of the award.",
+   "summary": "The successful Tenderer must provide a performance bond of five percent of the total price within 14 days of the award.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r84",
+   "page": 38,
+   "quote": "12.3 The successful Tenderer must be ready to start the service at all four\nterminals on 1 September 2027.",
+   "summary": "The successful Tenderer must be ready to start the service at all four terminals on 1 September 2027.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r85",
+   "page": 38,
+   "quote": "12.4 Urgent calls must be answered by a cleaner on site within 90 minutes.",
+   "summary": "A cleaner must be on site within 90 minutes of an urgent call.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r86",
+   "page": 38,
+   "quote": "12.5 The contractor must send the Authority a written service report by the\nfifth working day of each month.",
+   "summary": "The contractor must send a written service report by the fifth working day of each month.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r87",
+   "page": 39,
+   "quote": "12.6 A manager of the contractor must attend a review meeting with the\nAuthority every three months.",
+   "summary": "A manager of the contractor must attend a review meeting with the Authority every three months.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r88",
+   "page": 39,
+   "quote": "12.7 The contractor is obliged to keep its time records for six years after the\nend of the contract.",
+   "summary": "The contractor must keep its time records for six years after the contract ends.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  },
+  {
+   "id": "r89",
+   "page": 39,
+   "quote": "12.8 Photographs taken inside the terminals must not be published without\nthe Authority's written consent.",
+   "summary": "Photographs taken inside the terminals must not be published without the Authority's written consent.",
+   "check": {
+    "type": "document_present"
+   },
+   "evidence": [],
+   "conflict": false,
+   "status": "missing",
+   "reason": "No proof found in the company files."
+  }
+ ],
+ "draft": [
+  {
+   "requirementId": "r1",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r2",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r3",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r4",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r5",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r6",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r7",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r8",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r9",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r10",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r11",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r12",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r13",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r14",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r15",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r16",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r17",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r17.1",
+     "text": "We, Halverine Facility Care Ltd, are entered in the Sarrow Business Register under number 4471-208-K.",
+     "factIds": [
+      "f147"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r18",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r19",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r19.1",
+     "text": "Our tax clearance certificate is valid until 30 June 2027.",
+     "factIds": [
+      "f159"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r20",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r20.1",
+     "text": "Our social contributions statement was issued on 13 November 2026.",
+     "factIds": [
+      "f164"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r21",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r21.1",
+     "text": "We, Halverine Facility Care Ltd, are registered under the Sarrow Personal Records Act.",
+     "factIds": [
+      "f109"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r22",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r23",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r23.1",
+     "text": "Our waste carrier registration is valid to 11 May 2027.",
+     "factIds": [
+      "f96"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r24",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r24.1",
+     "text": "Our ladder and height work permit is valid until 30 Sep 2027.",
+     "factIds": [
+      "f99"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r25",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r26",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r26.1",
+     "text": "We hold a certificate to quality standard TQ-40, which is valid until 17 November 2028.",
+     "factIds": [
+      "f105"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r27",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r27.1",
+     "text": "We hold a certificate to environmental standard TE-22, which is valid until May 29, 2027.",
+     "factIds": [
+      "f107"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r28",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r28.1",
+     "text": "Our financial statements for the year 2024 have been audited.",
+     "factIds": [
+      "f12"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r29",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r29.1",
+     "text": "Our financial statements for the year 2025 have been audited.",
+     "factIds": [
+      "f12"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r30",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r31",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r32",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r33",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r34",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r35",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r36",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r37",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r37.1",
+     "text": "Our public liability policy is in force until 2027-12-31.",
+     "factIds": [
+      "f34"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r38",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r39",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r40",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r40.1",
+     "text": "Our contract 1, cleaning of the Orrin Sound ferry passenger terminal, had a yearly value of €152,400, ran from 1 March 2019 and ended on 28 February 2023.",
+     "factIds": [
+      "f124"
+     ]
+    },
+    {
+     "id": "r40.2",
+     "text": "Our contract 2, cleaning of the Lethmoor coach passenger terminal, had a yearly value of €188,000, ran from 1 June 2021 and ended on 31 May 2025.",
+     "factIds": [
+      "f126"
+     ]
+    },
+    {
+     "id": "r40.3",
+     "text": "Our contract 4, daytime cleaning of eleven schools for the district of Skerrel, had a yearly value of €211,750 and ended on 31 July 2026.",
+     "factIds": [
+      "f131"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r41",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r42",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r43",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r43.1",
+     "text": "Our contact persons at the clients are: contract 1, Idris Calloway-Penn; contract 2, Orla Vesk; contract 3, Hanne Dorrick; contract 4, Bastian Ferrow; contract 5, Linnet Osgarth; contract 6, Tomas Wrenfield.",
+     "factIds": [
+      "f137"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r44",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r44.1",
+     "text": "Our client reference letter is from Lethmoor Coach Company, 2 Quarry Lane, Lethmoor, and is dated 2 June 2025.",
+     "factIds": [
+      "f138"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r45",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r45.1",
+     "text": "We employ 31 cleaners.",
+     "factIds": [
+      "f79"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r46",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r46.1",
+     "text": "We employ 3 shift supervisors.",
+     "factIds": [
+      "f80"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r47",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r48",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r48.1",
+     "text": "Our proposed deputy manager, Sunniva Harrowgate, holds a first aid certificate valid until 19 August 2027.",
+     "factIds": [
+      "f83"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r49",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r50",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r50.1",
+     "text": "All 31 of our cleaners have passed a police record check.",
+     "factIds": [
+      "f84"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r51",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r51.1",
+     "text": "Each of our new cleaners receives 18 hours of induction training.",
+     "factIds": [
+      "f85"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r52",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r52.1",
+     "text": "The lowest hourly wage we pay to any cleaner is €14.35.",
+     "factIds": [
+      "f86"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r53",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r53.1",
+     "text": "Under our equal treatment policy, pay, shifts and promotion depend on the work alone.",
+     "factIds": [
+      "f68"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r54",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r54.1",
+     "text": "With us, anyone can report wrongdoing in confidence to an outside lawyer, who passes on the facts without the name of the person who reported them.",
+     "factIds": [
+      "f70"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r55",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r55.1",
+     "text": "In our training plan, all cleaners are trained in safe use of floor machines in February 2027 and in products and dosing in April 2027.",
+     "factIds": [
+      "f89",
+      "f90"
+     ]
+    },
+    {
+     "id": "r55.2",
+     "text": "In September 2027 our plan covers talking with passengers, for cleaners in public halls.",
+     "factIds": [
+      "f91"
+     ]
+    },
+    {
+     "id": "r55.3",
+     "text": "In November 2027 our plan covers leading a shift, for supervisors.",
+     "factIds": [
+      "f92"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r56",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r56.1",
+     "text": "While passengers are present, we clean floors in strips no wider than two meters.",
+     "factIds": [
+      "f49"
+     ]
+    },
+    {
+     "id": "r56.2",
+     "text": "We start the next strip only when the last one is dry.",
+     "factIds": [
+      "f49"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r57",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r57.1",
+     "text": "When a chemical is spilled, our cleaner closes off the area, opens the spill kit and rings the supervisor.",
+     "factIds": [
+      "f54"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r58",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r58.1",
+     "text": "Under our quality inspection plan, a supervisor inspects every room once a week against a list of twelve points.",
+     "factIds": [
+      "f56"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r59",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r59.1",
+     "text": "Under our complaints procedure, we write down each complaint within one hour and answer it within two working days.",
+     "factIds": [
+      "f59"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r60",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r61",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r61.1",
+     "text": "Our health and safety policy puts the cleaner in charge: anyone who sees a danger can stop the work without asking first.",
+     "factIds": [
+      "f61"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r62",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r62.1",
+     "text": "We put lost property in a numbered bag, enter it in a list and hand it to the client before the cleaner's shift ends.",
+     "factIds": [
+      "f63"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r63",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r63.1",
+     "text": "We keep keys in a steel cabinet, and they are signed out by name.",
+     "factIds": [
+      "f64"
+     ]
+    },
+    {
+     "id": "r63.2",
+     "text": "We tell door codes only to the people on the shift and never write them down.",
+     "factIds": [
+      "f65"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r64",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r64.1",
+     "text": "Every one of our cleaners wears a grey and orange uniform and a name badge with a large first name.",
+     "factIds": [
+      "f66"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r65",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r65.1",
+     "text": "We clean washrooms from the cleanest surface to the dirtiest.",
+     "factIds": [
+      "f51"
+     ]
+    },
+    {
+     "id": "r65.2",
+     "text": "We clean taps and door handles first and toilet bowls last.",
+     "factIds": [
+      "f51"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r66",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r66.1",
+     "text": "Our environmental policy is to use less water, fewer products and reusable cloths in place of paper.",
+     "factIds": [
+      "f71"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r67",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r67.1",
+     "text": "The cleaning products we use are Brinelight neutral floor cleaner, Brinelight resin cleaner, Brinelight glass spray, Tidewell toilet cleaner, Tidewell basin cleaner, Tidewell descaler, Tidewell hand soap, Morrowleaf surface cleaner, Morrowleaf wood soap, Morrowleaf carpet foam, Morrowleaf mat wash, Cragmoor rust remover and Cragmoor drain gel.",
+     "factIds": [
+      "f75"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r68",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r69",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r69.1",
+     "text": "We sort waste into general waste, paper, glass with cans, and food.",
+     "factIds": [
+      "f73"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r70",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r71",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r71.1",
+     "text": "We own 7 wet vacuum cleaners.",
+     "factIds": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r72",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r72.1",
+     "text": "We own 1 hot water pressure washer.",
+     "factIds": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r73",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r73.1",
+     "text": "We lease 2 electric vans.",
+     "factIds": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r74",
+   "placeholder": "No answer: a person needs to decide.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r75",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r76",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r76.1",
+     "text": "Our hourly rate for extra work is €31.20, excluding value added tax.",
+     "factIds": [
+      "f120"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r77",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r77.1",
+     "text": "Our yearly price is €118,240.00 for Vellhaven Central, €96,310.00 for Skerrel, €84,750.00 for Port Ansty and €56,860.00 for Low Cradle.",
+     "factIds": [
+      "f114",
+      "f115",
+      "f116",
+      "f117"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r78",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r78.1",
+     "text": "Our value added tax on the total price, at 18 percent, is €192,326.40.",
+     "factIds": [
+      "f119"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r79",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r79.1",
+     "text": "Our prices include all travel costs.",
+     "factIds": [
+      "f121"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r80",
+   "placeholder": null,
+   "sentences": [
+    {
+     "id": "r80.1",
+     "text": "Our prices are fixed for the first year of the contract.",
+     "factIds": [
+      "f122"
+     ]
+    }
+   ]
+  },
+  {
+   "requirementId": "r81",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r82",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r83",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r84",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r85",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r86",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r87",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r88",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  },
+  {
+   "requirementId": "r89",
+   "placeholder": "No answer: the proof is missing.",
+   "sentences": []
+  }
+ ],
+ "review": {
+  "criteria": [
+   {
+    "name": "Q1. Keeping busy halls and washrooms clean",
+    "weight": 30,
+    "maxPoints": 5,
+    "points": 2,
+    "reason": "The draft describes cleaning floors in strips of up to two meters that dry before the next starts, washing from cleanest to dirtiest surface, and some machines (7 wet vacuums, 1 pressure washer). It gives no frequencies, staffing at peak times, signage or passenger flow measures. There is no Form 5 answer, storm plan, scrubber dryer number, reserve staff, urgent call response or start readiness."
+   },
+   {
+    "name": "Q2. People and training",
+    "weight": 20,
+    "maxPoints": 5,
+    "points": 3,
+    "reason": "The draft states 31 cleaners, 3 supervisors, police checks for all, 18 induction hours, a lowest wage of €14.35, a deputy manager with first aid, and a 2027 training calendar. Induction content, training hours, trainers and checks of learning are missing. No Contract Manager or reserve staff is given, and there is no Form 5 answer."
+   },
+   {
+    "name": "Q3. Quality control and complaints",
+    "weight": 15,
+    "maxPoints": 5,
+    "points": 2,
+    "reason": "The draft gives weekly supervisor inspections of every room on twelve points, and complaints recorded within one hour and answered within two working days. It does not describe scoring, pass marks, corrective action, escalation or trend analysis. Monthly service reports, quarterly review meetings and Form 5 are unanswered."
+   },
+   {
+    "name": "Q4. Environment",
+    "weight": 10,
+    "maxPoints": 5,
+    "points": 2,
+    "reason": "The draft gives TE-22 certification to 29 May 2027, four waste streams, 2 leased electric vans, a named product list and a short policy. It has no targets, measures or monitoring. The Green Wave label is not addressed for any product, and there is no Form 5 answer."
+   },
+   {
+    "name": "Price",
+    "weight": 25,
+    "maxPoints": 25,
+    "points": 0,
+    "reason": "The four yearly prices add up to €356,160.00, or €1,068,480.00 over three years, and the stated 18 percent value added tax of €192,326.40 matches that total. This is €18,480 above the €1,050,000 ceiling, and the draft states no total price. The €31.20 extra work rate, travel and first-year fixed price confirmations are in order but do not cure this."
+   }
+  ],
+  "total": 34,
+  "weak": [
+   {
+    "requirementId": "r21",
+    "reason": "It claims registration but gives no certificate number, date or enclosure."
+   },
+   {
+    "requirementId": "r28",
+    "reason": "It says the 2024 statements were audited but does not say they are enclosed or name the auditor."
+   },
+   {
+    "requirementId": "r29",
+    "reason": "It says the 2025 statements were audited but does not say they are enclosed or name the auditor."
+   },
+   {
+    "requirementId": "r53",
+    "reason": "One sentence of principle does not describe the written policy, who is responsible for it or how breaches are handled."
+   },
+   {
+    "requirementId": "r54",
+    "reason": "It names an outside lawyer route but gives no contact details, steps, time limits or protection for the person reporting, and does not say the procedure is written."
+   },
+   {
+    "requirementId": "r55",
+    "reason": "It lists topics and months but gives no hours, trainers or checks of learning for any course."
+   },
+   {
+    "requirementId": "r56",
+    "reason": "It covers strip width and drying only, with nothing on warning signs, peak times, equipment, frequency or passenger routes."
+   },
+   {
+    "requirementId": "r57",
+    "reason": "It stops after three first steps and leaves out protective equipment, containment, disposal, evacuation, client notice and recording."
+   },
+   {
+    "requirementId": "r58",
+    "reason": "It does not name the twelve points or explain scoring, pass marks, corrective action or reporting to the client."
+   },
+   {
+    "requirementId": "r59",
+    "reason": "It gives two time limits but not who handles complaints, how they are escalated, how the cause is corrected or how closure is checked."
+   },
+   {
+    "requirementId": "r61",
+    "reason": "It gives one stop-work rule and leaves out responsibilities, risk assessment, accident reporting and review."
+   },
+   {
+    "requirementId": "r63",
+    "reason": "It covers storage and sign-out but not who holds the cabinet, return checks, lost keys or code changes."
+   },
+   {
+    "requirementId": "r64",
+    "reason": "It describes colour and badge only, without a standard for issue, replacement, cleaning or protective wear."
+   },
+   {
+    "requirementId": "r65",
+    "reason": "It gives the order of cleaning but no products, cloth separation, contact times, frequency or peak-hour checks."
+   },
+   {
+    "requirementId": "r66",
+    "reason": "It states aims without targets, baselines, responsibilities or monitoring."
+   },
+   {
+    "requirementId": "r67",
+    "reason": "It names thirteen products but mostly does not show which are used where, or their dosing or labels."
+   },
+   {
+    "requirementId": "r69",
+    "reason": "It names four waste streams but not the containers, collection, staff duties, contamination checks or destinations."
+   }
+  ]
+ },
+ "judge": {
+  "sentences": [
+   {
+    "id": "r17.1",
+    "supported": true
+   },
+   {
+    "id": "r19.1",
+    "supported": true
+   },
+   {
+    "id": "r20.1",
+    "supported": true
+   },
+   {
+    "id": "r21.1",
+    "supported": true
+   },
+   {
+    "id": "r23.1",
+    "supported": true
+   },
+   {
+    "id": "r24.1",
+    "supported": true
+   },
+   {
+    "id": "r26.1",
+    "supported": true
+   },
+   {
+    "id": "r27.1",
+    "supported": true
+   },
+   {
+    "id": "r28.1",
+    "supported": true
+   },
+   {
+    "id": "r29.1",
+    "supported": true
+   },
+   {
+    "id": "r37.1",
+    "supported": true
+   },
+   {
+    "id": "r40.1",
+    "supported": true
+   },
+   {
+    "id": "r40.2",
+    "supported": true
+   },
+   {
+    "id": "r40.3",
+    "supported": true
+   },
+   {
+    "id": "r43.1",
+    "supported": true
+   },
+   {
+    "id": "r44.1",
+    "supported": true
+   },
+   {
+    "id": "r45.1",
+    "supported": true
+   },
+   {
+    "id": "r46.1",
+    "supported": true
+   },
+   {
+    "id": "r48.1",
+    "supported": true
+   },
+   {
+    "id": "r50.1",
+    "supported": true
+   },
+   {
+    "id": "r51.1",
+    "supported": true
+   },
+   {
+    "id": "r52.1",
+    "supported": true
+   },
+   {
+    "id": "r53.1",
+    "supported": true
+   },
+   {
+    "id": "r54.1",
+    "supported": true
+   },
+   {
+    "id": "r55.1",
+    "supported": true
+   },
+   {
+    "id": "r55.2",
+    "supported": true
+   },
+   {
+    "id": "r55.3",
+    "supported": true
+   },
+   {
+    "id": "r56.1",
+    "supported": true
+   },
+   {
+    "id": "r56.2",
+    "supported": true
+   },
+   {
+    "id": "r57.1",
+    "supported": true
+   },
+   {
+    "id": "r58.1",
+    "supported": true
+   },
+   {
+    "id": "r59.1",
+    "supported": true
+   },
+   {
+    "id": "r61.1",
+    "supported": true
+   },
+   {
+    "id": "r62.1",
+    "supported": true
+   },
+   {
+    "id": "r63.1",
+    "supported": true
+   },
+   {
+    "id": "r63.2",
+    "supported": true
+   },
+   {
+    "id": "r64.1",
+    "supported": true
+   },
+   {
+    "id": "r65.1",
+    "supported": true
+   },
+   {
+    "id": "r65.2",
+    "supported": true
+   },
+   {
+    "id": "r66.1",
+    "supported": true
+   },
+   {
+    "id": "r67.1",
+    "supported": true
+   },
+   {
+    "id": "r69.1",
+    "supported": true
+   },
+   {
+    "id": "r71.1",
+    "supported": true
+   },
+   {
+    "id": "r72.1",
+    "supported": true
+   },
+   {
+    "id": "r73.1",
+    "supported": true
+   },
+   {
+    "id": "r76.1",
+    "supported": true
+   },
+   {
+    "id": "r77.1",
+    "supported": true
+   },
+   {
+    "id": "r78.1",
+    "supported": true
+   },
+   {
+    "id": "r79.1",
+    "supported": true
+   },
+   {
+    "id": "r80.1",
+    "supported": true
+   }
+  ],
+  "cases": [
+   {
+    "index": 0,
+    "supported": true
+   },
+   {
+    "index": 1,
+    "supported": false
+   },
+   {
+    "index": 2,
+    "supported": false
+   },
+   {
+    "index": 3,
+    "supported": true
+   },
+   {
+    "index": 4,
+    "supported": false
+   },
+   {
+    "index": 5,
+    "supported": true
+   },
+   {
+    "index": 6,
+    "supported": false
+   },
+   {
+    "index": 7,
+    "supported": true
+   },
+   {
+    "index": 8,
+    "supported": false
+   },
+   {
+    "index": 9,
+    "supported": true
+   },
+   {
+    "index": 10,
+    "supported": false
+   },
+   {
+    "index": 11,
+    "supported": true
+   },
+   {
+    "index": 12,
+    "supported": false
+   },
+   {
+    "index": 13,
+    "supported": true
+   },
+   {
+    "index": 14,
+    "supported": false
+   },
+   {
+    "index": 15,
+    "supported": true
+   },
+   {
+    "index": 16,
+    "supported": false
+   },
+   {
+    "index": 17,
+    "supported": true
+   },
+   {
+    "index": 18,
+    "supported": false
+   },
+   {
+    "index": 19,
+    "supported": true
+   },
+   {
+    "index": 20,
+    "supported": false
+   },
+   {
+    "index": 21,
+    "supported": true
+   },
+   {
+    "index": 22,
+    "supported": false
+   },
+   {
+    "index": 23,
+    "supported": true
+   },
+   {
+    "index": 24,
+    "supported": false
+   },
+   {
+    "index": 25,
+    "supported": true
+   },
+   {
+    "index": 26,
+    "supported": false
+   },
+   {
+    "index": 27,
+    "supported": false
+   },
+   {
+    "index": 28,
+    "supported": true
+   },
+   {
+    "index": 29,
+    "supported": true
+   }
+  ]
+ },
+ "drops": []
+}

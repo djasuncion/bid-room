@@ -4,6 +4,14 @@ Status: Approved
 
 Source: [BRIEF.md](BRIEF.md). Approved by the owner on 2026-11-29.
 
+## Second attempt (approved 2026-11-29)
+
+The first hidden test failed "Planted gaps caught" (10 of 14). The owner approved one second attempt: fix on dev only, freeze, have a new subagent write a new hidden test from this spec as first approved, without seeing the first test, its results or the code, run it once and publish both scores. If it fails, stop.
+
+- The new test is in `eval/holdout-2/` and its run in `runs/holdout-2/`. The Holdout protocol applies to it. The first test and its run are kept, and `npm run score` prints the first result as history without rescoring it.
+- Status rule additions: `€` and euros are `EUR`, and `£` is `GBP`. `min_count` may carry `since`, a date each item must be on or after. New check type `min_number`: a quantity a file states as one figure.
+- When the two reading steps differ, a stricter confirmed check may replace `document_present`. Any other difference still goes to a person.
+
 ## Objective
 
 Bid Room reads a long tender and a company's files, lists every requirement, checks each one against proof, drafts answers from proven facts and has a separate reviewer score them.

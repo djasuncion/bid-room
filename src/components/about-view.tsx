@@ -17,7 +17,11 @@ export function AboutView({ demo }: { demo: DemoData }) {
         <p>
           The buyer, the company, the people and every document are invented. The test data, the app and the checking model all come from Claude models, so the scores show how it does on invented tenders, not on real ones.
         </p>
-        <ScoreTable title="Hidden test: the headline score" scores={demo.scores.holdout} empty="The hidden test has not been run yet." />
+        <p>
+          There were two hidden tests, and each ran once. The first failed one mark. The causes were then fixed using only the development test, the code was frozen, and a second test was written without sight of the first one, its results or the code.
+        </p>
+        <ScoreTable title="Second hidden test" scores={demo.scores.second} empty="The second hidden test has not been run yet." />
+        <ScoreTable title="First hidden test" scores={demo.scores.first} empty="No saved first result." />
         <ScoreTable title="Development test, used while building" scores={demo.scores.dev} empty="No saved development score." />
         <p>
           <a className="underline" href={REPOSITORY} target="_blank" rel="noreferrer">
